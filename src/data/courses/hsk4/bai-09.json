@@ -1,0 +1,788 @@
+{
+  "id": 9,
+  "title": "遇见你，刚刚好",
+  "sections": [
+    {
+      "id": "khoa-1",
+      "title": "课文1",
+      "vocab": [
+        {
+          "id": 1,
+          "hanzi": "祝",
+          "pinyin": "zhù",
+          "pos": "động từ",
+          "meaning": "chúc",
+          "examples": ["祝你好运。", "祝你生日快乐！", "祝大家周末愉快。"],
+          "notes": [
+            "Từghép mởrộng",
+            "1. 祝福zhùfú – lời chúc, chúc phúc",
+            "2. 祝贺zhùhè – chúc mừng",
+            "3. 庆祝qìngzhù – ăn mừng, tổchức kỷniệm",
+            "4. 祝愿zhùyuàn – chúc, mong ước"
+          ]
+        },
+        {
+          "id": 2,
+          "hanzi": "巧克力",
+          "pinyin": "qiǎokèlì",
+          "pos": "danh từ",
+          "meaning": "sô cô la",
+          "examples": ["送你一块巧克力。", "这盒巧克力很好吃。"],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "hanzi": "感动",
+          "pinyin": "gǎndòng",
+          "pos": "tính từ/động từ",
+          "meaning": "cảm động; làm cảm động",
+          "examples": ["我内心很感动。", "这个故事让人感动。"],
+          "notes": []
+        },
+        {
+          "id": 4,
+          "hanzi": "浪漫",
+          "pinyin": "làngmàn",
+          "pos": "tính từ",
+          "meaning": "lãng mạn",
+          "examples": ["这个夜晚很浪漫。", "这是一个浪漫的故事。"],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "hanzi": "幽默",
+          "pinyin": "yōumò",
+          "pos": "tính từ",
+          "meaning": "hài hước",
+          "examples": ["小王是个幽默的人。", "我喜欢幽默的电影。"],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "hanzi": "耐心",
+          "pinyin": "nàixīn",
+          "pos": "tính từ/danh từ",
+          "meaning": "kiên nhẫn; sự kiên nhẫn",
+          "examples": ["我们要有耐心。", "做这件事需要耐心。"],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "hanzi": "吸引",
+          "pinyin": "xīyǐn",
+          "pos": "động từ",
+          "meaning": "thu hút",
+          "examples": ["这本书很吸引我。", "这里的美景很吸引人。"],
+          "notes": []
+        },
+        {
+          "id": 8,
+          "hanzi": "当时",
+          "pinyin": "dāngshí",
+          "pos": "danh từ",
+          "meaning": "lúc đó",
+          "examples": ["当时天气不好。", "当时我还不认识他。"],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "hanzi": "错过",
+          "pinyin": "cuòguò",
+          "pos": "động từ",
+          "meaning": "bỏ lỡ",
+          "examples": ["我错过公交车了。", "不要错过这个机会。"],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "hanzi": "幸运",
+          "pinyin": "xìngyùn",
+          "pos": "tính từ/danh từ",
+          "meaning": "may mắn; vận may",
+          "examples": ["他是幸运的人。", "我很幸运遇到你。", "幸运的是，我没迟到。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "李文",
+          "text": "家月，给你的，祝你生日快乐！"
+        },
+        {
+          "speaker": "白家月",
+          "text": "啊，好漂亮的花！还有巧克力！你怎么知道我喜欢这个巧克力？"
+        },
+        {
+          "speaker": "李文",
+          "text": "上次咱们去超市，看你拿起来看了看又放下了，我就记住了。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "好感动！我不说你也懂我在想什么，你真是细心又浪漫。其实刚认识不久，你的幽默与耐心就很吸引我，不过我当时也只把你当普通朋友。如果你没有一直找我聊天儿，我们可能就错过了。"
+        },
+        {
+          "speaker": "李文",
+          "text": "我终于遇见了对的人，哪能错过呢？"
+        },
+        {
+          "speaker": "白家月",
+          "text": "遇见你，我也觉得很幸运。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "紧缩复句“不……也……”",
+          "titleVi": "",
+          "examples": [
+            "我不说你也懂我在想什么。",
+            "他不复习也能考出好成绩。",
+            "我很清楚他为什么生气，不问我也知道。",
+            "确定的。口语中常用。"
+          ],
+          "pattern": "不……也……",
+          "ruleZh": "",
+          "ruleVi": "TCâu phức rút gọn “不……也……” diễn tả rằng ngay cả khi điều kiện phủ định xảy ra, kết quả phía sau vẫn chắc chắc chắn (danh từ) Cách nói này thường được dùng trong khẩu ngữ tiếng Trung. × √"
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A：昨天你怎么没吃晚饭？\nB：我中午吃得太饱了，晚上___也不饿。",
+          "answers": ["不吃饭"]
+        },
+        {
+          "prompt": "A：你不用查一下地址吗？\nB：___，我上个月刚去过，还记得。",
+          "answers": ["不查也能找到"]
+        },
+        {
+          "prompt": "A：你中午不休息一会儿吗？\nB：我早上喝了一杯咖啡，___。",
+          "answers": ["不休息也行"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "白家月过生日时，李文送了什么生日礼物？",
+          "options": ["水果", "生日蛋糕", "花和巧克力", "什么都没送"],
+          "answer": 2
+        },
+        {
+          "question": "白家月认为李文是个什么样的人？",
+          "options": ["非常负责", "没有耐心", "喜欢运动", "特别幽默"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "李文是怎么知道白家月喜欢那个巧克力的？",
+          "answer": "上次去超市，看到白家月拿起来看了看又放下了就记住了。"
+        },
+        {
+          "question": "白家月是怎么被李文吸引住的？",
+          "answer": "被李文的幽默与耐心吸引住的。"
+        }
+      ],
+      "retell": "白家月时，李文给她买了和。李文告诉她，上次时，看到白家月拿起了这个巧克力，他就记住了。白家月特别，觉得自己不说李文也，他真是个的人。白家月告诉李文，其实刚认识不久，李文的就很吸引她，不过她当时也只把李文如果李文没有，他们可能。李文认为自己终于？遇见李文，白家月也生日花巧克力去超市又放下感动知道浪漫又细心耐心与幽默当成普通朋友一直找白家月聊天错过了遇见了对的人哪能错过觉得很幸运"
+    },
+    {
+      "id": "khoa-2",
+      "title": "课文2",
+      "vocab": [
+        {
+          "id": 11,
+          "hanzi": "幸福",
+          "pinyin": "xìngfú",
+          "pos": "tính từ/danh từ",
+          "meaning": "hạnh phúc; niềm hạnh phúc",
+          "examples": ["我感到很幸福。", "我们是幸福的一家人。"],
+          "notes": []
+        },
+        {
+          "id": 12,
+          "hanzi": "尽管",
+          "pinyin": "jǐnguǎn",
+          "pos": "liên từ",
+          "meaning": "mặc dù",
+          "examples": ["尽管很忙，但是我还要学习。", "尽管下雨，但是我们还要外出。"],
+          "notes": []
+        },
+        {
+          "id": 13,
+          "hanzi": "性格",
+          "pinyin": "xìnggé",
+          "pos": "danh từ",
+          "meaning": "tính cách",
+          "examples": ["他的性格很好。", "他性格开朗，朋友很多。"],
+          "notes": [
+            "Từ/cụm từmởrộng",
+            "1. 性格开朗– tính cách cởi mở, vui vẻ",
+            "2. 性格温柔– tính cách dịu dàng",
+            "3. 性格活泼– tính cách năng động, hoạt bát",
+            "4. 性格内向– tính cách hướng nội",
+            "5. 性格外向– tính cách hướng ngoại"
+          ]
+        },
+        {
+          "id": 14,
+          "hanzi": "共同",
+          "pinyin": "gòngtóng",
+          "pos": "tính từ",
+          "meaning": "chung",
+          "examples": ["他是我们共同的朋友", "我们俩有共同的爱好。"],
+          "notes": [
+            "Từ/cụm từmởrộng",
+            "1. 共同努力– cùng nhau nỗlực",
+            "2. 共同生活– cùng chung sống",
+            "3. 共同目标– mục tiêu chung",
+            "4. 共同语言– tiếng nói chung / điểm chung"
+          ]
+        },
+        {
+          "id": 15,
+          "hanzi": "责任",
+          "pinyin": "zérèn",
+          "pos": "danh từ",
+          "meaning": "trách nhiệm",
+          "examples": ["他对工作很负责任。", "保护环境是我们的责任。"],
+          "notes": [
+            "Từ/cụm từmởrộng",
+            "1. 负责任– có trách nhiệm",
+            "2. 承担责任– gánh chịu / đảm nhận trách nhiệm",
+            "3. 履行责任– thực hiện trách nhiệm",
+            "4. 责任感– tinh thần trách nhiệm",
+            "5. 推卸责任– trốn tránh, đùn đẩy trách nhiệm"
+          ]
+        },
+        {
+          "id": 16,
+          "hanzi": "相互",
+          "pinyin": "xiānghù",
+          "pos": "phó từ",
+          "meaning": "lẫn nhau; tương hỗ",
+          "examples": ["朋友之间要相互帮助。", "家人之间应该相互理解。"],
+          "notes": []
+        },
+        {
+          "id": 17,
+          "hanzi": "理解",
+          "pinyin": "lǐjiě",
+          "pos": "động từ",
+          "meaning": "hiểu",
+          "examples": ["我理解你的想法。", "希望你可以理解我。"],
+          "notes": []
+        },
+        {
+          "id": 18,
+          "hanzi": "支持",
+          "pinyin": "zhīchí",
+          "pos": "động từ",
+          "meaning": "ủng hộ",
+          "examples": ["朋友们都很支持我。", "我支持你做这件事。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "王一雪",
+          "text": "看到一飞和同乐结婚后这么幸福，我这个介绍人也特别开心。"
+        },
+        {
+          "speaker": "刘明",
+          "text": "是啊，同乐是你的好朋友，一飞是你妹妹，你都很了解。"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "嗯，他们尽管性格不同，但是有很多共同爱好。特别是同乐人好，性格也好，很有责任感。"
+        },
+        {
+          "speaker": "刘明",
+          "text": "是的，一飞也算在对的时间遇到了对的人。后边的路还很长，希望他们能一直相互理解、相互支持。"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "我了解同乐，更了解一飞，相信他们会一直走下去的。"
+        },
+        {
+          "speaker": "刘明",
+          "text": "祝他们越来越幸福。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "转折复句“尽管……，但是/可是……”",
+          "titleVi": "",
+          "examples": [
+            "他们尽管性格不同，但是有很多共同爱好。",
+            "尽管时间紧张、压力很大，但是他们还是完成了任务。",
+            "尽管她已经很累了，可是还是很耐心地给女儿读睡前故事。"
+          ],
+          "pattern": "尽管……，但是/可是……",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A：今天和老同学的聚餐怎么样？\nB：尽管很久没见了，___。",
+          "answers": ["但是大家还是感觉很熟悉"]
+        },
+        {
+          "prompt": "A：你们坐上飞机了吧？\nB：是的，___，但是我们最后还是坐上了飞机。",
+          "answers": ["尽管时间有一些紧张"]
+        },
+        {
+          "prompt": "A：你最后买那台电脑了吗？\nB：___，___。",
+          "answers": ["尽管我很喜欢那台电脑", "但是最后还是没有买"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "王一飞和杨同乐结婚后怎么样？",
+          "options": ["比较高兴", "不太适应", "非常幸福", "不太开心"],
+          "answer": 2
+        },
+        {
+          "question": "刘明对王一飞和杨同乐有什么希望？",
+          "options": ["互相学习", "相互理解与支持", "有更多共同爱好", "把爱情放在第一位"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "杨同乐和王一飞为什么能成为夫妻？",
+          "answer": "有很多共同爱好而且同乐人好，性格也好，很有责任感。"
+        },
+        {
+          "question": "王一雪为什么说她相信杨同乐和王一飞“会一直走下去的”？",
+          "answer": "因为王一雪很了解同乐，更了解一飞。"
+        }
+      ],
+      "retell": ""
+    },
+    {
+      "id": "khoa-3",
+      "title": "课文3",
+      "vocab": [
+        {
+          "id": 19,
+          "hanzi": "印象",
+          "pinyin": "yìnxiàng",
+          "pos": "danh từ",
+          "meaning": "ấn tượng",
+          "examples": ["她给我留下了好印象。", "我对这座城市的印象很好。"],
+          "notes": [
+            "Từ/cụm từmởrộng",
+            "1. 第一印象– ấn tượng đầu tiên",
+            "2. 好印象– ấn tượng tốt",
+            "3. 坏印象– ấn tượng xấu",
+            "4. 留下印象– đểlại ấn tượng",
+            "5. 印象深刻– ấn tượng sâu sắc",
+            "6. 对……有印象– có ấn tượng về…"
+          ]
+        },
+        {
+          "id": 20,
+          "hanzi": "实在",
+          "pinyin": "shízài",
+          "pos": "tính từ/phó từ",
+          "meaning": "thật thà; đáng tin cậy; thực sự",
+          "examples": ["他是个实在人。", "你这人说话不实在。"],
+          "notes": []
+        },
+        {
+          "id": 21,
+          "hanzi": "阳光",
+          "pinyin": "yángguāng",
+          "pos": "tính từ/danh từ",
+          "meaning": "tươi sáng, năng động; ánh nắng",
+          "examples": ["她的性格很阳光。", "他是很阳光的年轻人。"],
+          "notes": []
+        },
+        {
+          "id": 22,
+          "hanzi": "负责",
+          "pinyin": "fùzé",
+          "pos": "adj./v.",
+          "meaning": "có trách nhiệm; chịu trách nhiệm về",
+          "examples": ["他负责这个工作。", "你要对自己负责。"],
+          "notes": []
+        },
+        {
+          "id": 23,
+          "hanzi": "积极",
+          "pinyin": "jījí",
+          "pos": "tính từ",
+          "meaning": "tích cực",
+          "examples": ["他吃饭很积极。", "她平时工作很积极。"],
+          "notes": []
+        },
+        {
+          "id": 24,
+          "hanzi": "此",
+          "pinyin": "cǐ",
+          "pos": "đại từ",
+          "meaning": "này",
+          "examples": ["到此一游", "此人很聪明。", "此时此刻大家都很开心。"],
+          "notes": [
+            "Từ/cụm từmởrộng",
+            "1. 此时– lúc này, vào lúc này",
+            "2. 此外– ngoài ra, hơn nữa",
+            "3. 因此– vì vậy, do đó",
+            "4. 此次– lần này",
+            "5. 此地– nơi này",
+            "6. 如此– như vậy, như thế"
+          ]
+        },
+        {
+          "id": 25,
+          "hanzi": "从此",
+          "pinyin": "cóngcǐ",
+          "pos": "phó từ",
+          "meaning": "từ đó trở đi; từ nay trở đi",
+          "examples": ["从此我们成为好朋友。", "从此他开始认真学习。"],
+          "notes": []
+        },
+        {
+          "id": 26,
+          "hanzi": "产生",
+          "pinyin": "chǎnshēng",
+          "pos": "động từ",
+          "meaning": "nảy sinh; tạo ra",
+          "examples": ["我们产生了新想法。", "他们慢慢产生了感情。"],
+          "notes": []
+        },
+        {
+          "id": 27,
+          "hanzi": "爱情",
+          "pinyin": "àiqíng",
+          "pos": "danh từ",
+          "meaning": "tình yêu",
+          "examples": ["爱情让生活更幸福。", "他们拥有浪漫的爱情。"],
+          "notes": []
+        },
+        {
+          "id": 28,
+          "hanzi": "间",
+          "pinyin": "jiān",
+          "pos": "danh từ",
+          "meaning": "khoảng cách ở giữa",
+          "examples": ["同学之间要互相帮助。", "两个房间之间有一道门。"],
+          "notes": []
+        },
+        {
+          "id": 29,
+          "hanzi": "友情",
+          "pinyin": "yǒuqíng",
+          "pos": "danh từ",
+          "meaning": "tình bạn",
+          "examples": ["友情对我很重要。", "我们的友情很珍贵。"],
+          "notes": []
+        },
+        {
+          "id": 30,
+          "hanzi": "美好",
+          "pinyin": "měihǎo",
+          "pos": "tính từ",
+          "meaning": "tốt đẹp",
+          "examples": ["我们有着美好的回忆。", "这是一段美好的时光。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "王一雪比杨同乐更早进入公司。杨同乐刚来不久，王一雪对他印象就非常好：人很实在，性格阳光，工作负责，表现积极……后来他们一起出了次差，此次出差，让两人熟悉了起来，从此成了好朋友。一次聊天儿时，王一雪了解到杨同乐还没女朋友，正好自己的妹妹王一飞也没有男朋友，于是王一雪就把王一飞介绍给了他。杨同乐和王一飞认识后，很聊得来，两人之间慢慢产生了爱情，最后成了夫妻。杨同乐说自己很幸运，和王一雪这份同事间的友情，给他带来了美好的爱情。"
+      ],
+      "grammar": [
+        {
+          "title": "指示代词“此”",
+          "titleVi": "",
+          "examples": [
+            "此次出差，让两人熟悉了起来，从此成了好朋友。",
+            "此人聪明、有能力，一定能顺利完成任务。",
+            "此材料很重要，必须直接交给他。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "此项（xiàng）工作交给你，___。（负责）",
+          "answers": ["希望你能对此负责"]
+        },
+        {
+          "prompt": "很幸运此生___，___。（错过）",
+          "answers": ["能遇见你", "我一定不会错过你"]
+        },
+        {
+          "prompt": "___地点是校图书馆。（活动）",
+          "answers": ["此次活动的"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "杨同乐是什么时候认识王一雪的？",
+          "options": ["打篮球时", "看电影时", "来公司后", "来公司前"],
+          "answer": 2
+        },
+        {
+          "question": "王一雪和杨同乐是怎么熟悉起来的？",
+          "options": ["一起开会", "一起出差", "一起做项目", "一起吃午饭"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "杨同乐进入公司后，王一雪对他的印象怎么样？",
+          "answer": "非常好：人很实在，性格阳光，工作负责，表现积极。"
+        },
+        {
+          "question": "杨同乐为什么感觉自己很幸运？",
+          "answer": "和王一雪这份同事间的友情，给他带来了美好的爱情。"
+        }
+      ],
+      "retell": "王一雪比杨同乐             。杨同乐刚来不久，王一雪对他             ：人       ，性格      ，工作     ，      积极……后来他们一起          ，此次出差，让两人           ，从此。一次聊天儿时，王一雪了解到                 ，正好自己的妹妹王一飞              ，于是王一雪就                   。杨同乐和王一飞认识后，         ，两人之间                ，最后。杨同乐说           ，和王一雪这份             ，给他带来了           。更早进入公司印象就非常好很实在阳光负责表现出了次差熟悉了起来成了好朋友杨同乐还没女朋友也没有男朋友把王一飞介绍给了他很聊得来慢慢产生了爱情成了夫妻自己很幸运同事间的友情美好的爱情"
+    },
+    {
+      "id": "khoa-4",
+      "title": "课文4",
+      "vocab": [
+        {
+          "id": 31,
+          "hanzi": "人生",
+          "pinyin": "rénshēng",
+          "pos": "danh từ",
+          "meaning": "cuộc đời",
+          "examples": ["人生会遇到很多事情。", "我希望拥有快乐的人生。"],
+          "notes": []
+        },
+        {
+          "id": 32,
+          "hanzi": "精彩",
+          "pinyin": "jīngcǎi",
+          "pos": "tính từ",
+          "meaning": "tuyệt vời",
+          "examples": ["这部电影很精彩。", "他讲了一个精彩的故事。"],
+          "notes": []
+        },
+        {
+          "id": 33,
+          "hanzi": "感情",
+          "pinyin": "gǎnqíng",
+          "pos": "danh từ",
+          "meaning": "tình cảm; tình yêu",
+          "examples": ["我们很重视这份感情。", "他们慢慢产生了感情。"],
+          "notes": []
+        },
+        {
+          "id": 34,
+          "hanzi": "深",
+          "pinyin": "shēn",
+          "pos": "tính từ",
+          "meaning": "thân thiết; sâu sắc",
+          "examples": ["这个湖里的水很深", "我和朋友感情很深。"],
+          "notes": [
+            "Từ/cụm từ mở rộng",
+            "1. 很深 – rất sâu",
+            "2. 深刻 – sâu sắc",
+            "3. 深厚 – sâu đậm, sâu sắc",
+            "4. 深入了解 – tìm hiểu sâu",
+            "5. 深受欢迎 – rất được yêu thích",
+            "6. 深夜 – đêm khuya"
+          ]
+        },
+        {
+          "id": 35,
+          "hanzi": "经营",
+          "pinyin": "jīngyíng",
+          "pos": "động từ",
+          "meaning": "vun đắp và duy trì",
+          "examples": ["他经营一家小店。", "我们要好好经营自己的生活。"],
+          "notes": []
+        },
+        {
+          "id": 36,
+          "hanzi": "对方",
+          "pinyin": "duìfāng",
+          "pos": "danh từ",
+          "meaning": "đối phương",
+          "examples": ["我们要相信对方。", "你要多听听对方的想法。"],
+          "notes": []
+        },
+        {
+          "id": 37,
+          "hanzi": "感受",
+          "pinyin": "gǎnshòu",
+          "pos": "danh từ/động từ",
+          "meaning": "cảm nhận; cảm thấy",
+          "examples": ["我想知道你的感受。", "我感受到了你的关心。"],
+          "notes": []
+        },
+        {
+          "id": 38,
+          "hanzi": "尤其",
+          "pinyin": "yóuqí",
+          "pos": "phó từ",
+          "meaning": "đặc biệt là",
+          "examples": ["我尤其喜欢读书。", "这件事尤其重要。", "我尤其不爱吃米饭。"],
+          "notes": []
+        },
+        {
+          "id": 39,
+          "hanzi": "日子",
+          "pinyin": "rìzi",
+          "pos": "danh từ",
+          "meaning": "cuộc sống; ngày tháng",
+          "examples": ["好日子马上就到了。", "日子一天一天过去了。"],
+          "notes": []
+        },
+        {
+          "id": 40,
+          "hanzi": "从来",
+          "pinyin": "cónglái",
+          "pos": "phó từ",
+          "meaning": "luôn luôn",
+          "examples": ["我从来没吃过北京烤鸭。", "我们从来没有去过那里。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "李文在校园里遇见白家月，从此，他们的人生变得更加精彩；王一飞和杨同乐通过王一雪介绍认识后，感情越来越深，最后两人幸福地走到了一起。",
+        "在我看来，遇见爱情的方式并不重要，重要的是在合适的时间遇到了合适的人。遇见你，刚刚好。不过美好的遇见只是爱的开始，爱更需要经营。在一段感情中，两个人要多关注对方的感受，尤其是结婚后，更要共同经营好家庭，日子才能越过越好。爱，从来都是相互尊重、理解与支持，不是吗？"
+      ],
+      "grammar": [
+        {
+          "title": "时间副词“从来”",
+          "titleVi": "",
+          "examples": [
+            "我从来没见过这个颜色的花，它叫什么名字啊？",
+            "我从来不喜欢一个人旅游，每次都要和家人或朋友一起去。",
+            "爱，从来都是相互尊重、理解与支持，不是吗？"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "她性格很好，___。",
+          "answers": ["从来不因为小事生气"]
+        },
+        {
+          "prompt": "我住的地方离公司很近，___。",
+          "answers": ["所以从来都不迟到"]
+        },
+        {
+          "prompt": "这个习惯他一直坚持到现在，___。",
+          "answers": ["从来没有停过"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "李文是在哪儿遇见白家月的？",
+          "options": ["饭馆里", "超市里", "校园里", "书店外"],
+          "answer": 2
+        },
+        {
+          "question": "“遇见你，刚刚好”是什么意思？",
+          "options": [
+            "刚刚才认识你",
+            "遇到你时天气刚刚好",
+            "在合适的地点遇见你",
+            "在合适的时间遇到合适的人"
+          ],
+          "answer": 3
+        }
+      ],
+      "readingQa": [],
+      "retell": ""
+    }
+  ],
+  "wordBanks": [
+    {
+      "title": "选词填空（1–5）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["祝", "尤其", "性格", "吸引", "负责"],
+      "items": [
+        {
+          "prompt": "这次比赛___了很多同学参加，大家都表现得非常积极。",
+          "answer": "吸引"
+        },
+        {
+          "prompt": "我特别喜欢吃水果，___喜欢吃香蕉。",
+          "answer": "尤其"
+        },
+        {
+          "prompt": "今天是妈妈的生日，我和爸爸给她买了生日蛋糕，一起给她唱生日歌，___  她永远（yǒngyuǎn）年轻、美丽。",
+          "answer": "祝"
+        },
+        {
+          "prompt": "人要对自己说过的话___，说到就一定要做到。",
+          "answer": "负责"
+        },
+        {
+          "prompt": "这位新同事做事积极，___也很好，大家都很喜欢她。",
+          "answer": "性格"
+        }
+      ]
+    },
+    {
+      "title": "选词填空（6–10）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["日子", "感受", "感情", "深", "爱情"],
+      "items": [
+        {
+          "prompt": "A：他们夫妻两人的___一直特别好。\nB：是的，他们家真是一个幸福的家庭。",
+          "answer": "感情"
+        },
+        {
+          "prompt": "A：你结婚的___定（dìng, set）了吗？\nB：嗯，定在了下周六，到时候你一定要来啊！",
+          "answer": "日子"
+        },
+        {
+          "prompt": "A：我希望自己遇见的___ 简单、美好，你呢？\nB：我的想法和你一样，我也希望遇到简单的人，结婚后过简单的日子。",
+          "answer": "爱情"
+        },
+        {
+          "prompt": "A：我记得第一次看这个电影时，我都感动得哭了。\nB：嗯，我对它的印象也很___。",
+          "answer": "深"
+        },
+        {
+          "prompt": "A：看完刚才的足球比赛，你有什么___？\nB：我觉得球员们踢得很精彩，尤其是8号，表现特别好",
+          "answer": "感受"
+        }
+      ]
+    }
+  ],
+  "paragraphFill": {
+    "prompt": [
+      "去年，我刷短视频（shìpín, video clip）时看到有个人发了很多老照片，照片里有个女孩儿特别像我妈妈。我给妈妈看了这个视频，",
+      "，说那就是她。原来那些照片是她和她以前的好朋友小江一起拍的。她们从小一起长大，",
+      "，从此就慢慢失去了联系。我跟发视频的人联系了一下，对方马上向我要了妈妈的微信号，",
+      "。从此，她们常在网上聊天儿，好像回到了年轻时。妈妈说，",
+      "，但是她们还能联系上，而且美好的友情还在，她觉得很幸运。"
+    ],
+    "options": ["于是她们加了微信", "后来去了不同城市上大学", "尽管这么多年过去了", "她看了好一会"],
+    "answers": [3, 1, 0, 2]
+  },
+  "makeSentences": [
+    {
+      "word": "精彩",
+      "hint": "Đặt câu với từ này",
+      "answer": "篮球比赛非常精彩。"
+    },
+    {
+      "word": "友情",
+      "hint": "Đặt câu với từ này",
+      "answer": "她们三个的友情很深。"
+    },
+    {
+      "word": "错过",
+      "hint": "Đặt câu với từ này",
+      "answer": "他起晚了，所以错过了飞机。"
+    }
+  ],
+  "writing": {
+    "titleVi": "Viết (写作)",
+    "prompt": "Dựa vào nội dung các bài khóa trong bài học này, viết một đoạn văn ngắn trình bày quan điểm của bạn về tình yêu hoặc tình bạn, ít nhất 120 chữ."
+  }
+}

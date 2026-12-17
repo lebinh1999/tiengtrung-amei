@@ -1,0 +1,844 @@
+{
+  "id": 10,
+  "title": "南方不懂北方的冷",
+  "sections": [
+    {
+      "id": "khoa-1",
+      "title": "课文1",
+      "vocab": [
+        {
+          "id": 1,
+          "hanzi": "小伙子",
+          "pinyin": "xiǎohuǒzi",
+          "pos": "danh từ",
+          "meaning": "chàng trai",
+          "examples": ["那个小伙子很帅。", "那边的小伙子是我的同学。"],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "hanzi": "气温",
+          "pinyin": "qìwēn",
+          "pos": "danh từ",
+          "meaning": "nhiệt độ",
+          "examples": ["明天气温会下降。", "北京冬天的气温非常低。"],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "hanzi": "零下",
+          "pinyin": "língxià",
+          "pos": "",
+          "meaning": "dưới 0 độ",
+          "examples": ["夜里气温降到零下了。", "北京冬天常常到零下十度。"],
+          "notes": []
+        },
+        {
+          "id": 4,
+          "hanzi": "度",
+          "pinyin": "dù",
+          "pos": "lượng từ",
+          "meaning": "độ",
+          "examples": ["今天零下十五度，非常冷。", "昨天最高温度是二十五度。"],
+          "notes": [
+            "Từngữmởrộng",
+            "1. 温度– nhiệt độ",
+            "2. 高度– độcao",
+            "3. 角度– góc, góc độ",
+            "4. 程度– mức độ"
+          ]
+        },
+        {
+          "id": 5,
+          "hanzi": "冻",
+          "pinyin": "dòng",
+          "pos": "động từ",
+          "meaning": "cảm thấy rất lạnh; đóng băng",
+          "examples": ["不穿外套会冻感冒的。", "昨天夜里可把我冻坏了。"],
+          "notes": [
+            "Từngữmởrộng",
+            "1. 冻坏– bịlạnh cóng / bịđông hỏng",
+            "2. 冻住– bị đóng băng, đông cứng",
+            "3. 冻冰– đông thành đá",
+            "4. 冷冻– đông lạnh",
+            "5. 冻得发抖– lạnh đến mức run lên"
+          ]
+        },
+        {
+          "id": 6,
+          "hanzi": "后悔",
+          "pinyin": "hòuhuǐ",
+          "pos": "động từ",
+          "meaning": "hối hận",
+          "examples": ["我后悔没有早点回家。", "她后悔考试之前没有好好学习。"],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "hanzi": "就是",
+          "pinyin": "jiùshì",
+          "pos": "phó từ",
+          "meaning": "đúng vậy; chính là",
+          "examples": ["他就是我跟你说的那个人。", "就是这样，你说得没错。"],
+          "notes": [
+            "Từngữmởrộng",
+            "1. 就是这样– chính là như vậy",
+            "2. 就是因为– chính là bởi vì",
+            "3. 就是这个– chính là cái này",
+            "4. 就是说– tức là, nói cách khác"
+          ]
+        },
+        {
+          "id": 8,
+          "hanzi": "温度",
+          "pinyin": "wēndù",
+          "pos": "danh từ",
+          "meaning": "nhiệt độ",
+          "examples": ["房间的温度刚刚好。", "这里夏天的温度很高。"],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "hanzi": "差别",
+          "pinyin": "chābié",
+          "pos": "danh từ",
+          "meaning": "sự khác biệt",
+          "examples": ["这两件事没什么差别。", "这两件衣服的差别很小。"],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "hanzi": "厚",
+          "pinyin": "hòu",
+          "pos": "tính từ",
+          "meaning": "dày",
+          "examples": ["冬天我买了一件厚外套。", "这本书很厚，有三百多页。"],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "hanzi": "广州",
+          "pinyin": "Guǎngzhōu",
+          "pos": "",
+          "meaning": "Quảng Châu",
+          "examples": ["我打算寒假去广州旅行。", "广州是一座很漂亮的城市。"],
+          "notes": []
+        },
+        {
+          "id": 12,
+          "hanzi": "哈尔滨",
+          "pinyin": "Hā'ěrbīn",
+          "pos": "",
+          "meaning": "Cáp Nhĩ Tân",
+          "examples": ["哈尔滨冬天的雪景很美。", "我从来没有去过哈尔滨。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "王一雪",
+          "text": "你看，这个小伙子从广州去哈尔滨出差，没想到哈尔滨的气温降到了零下二十几度，把他冻坏了。"
+        },
+        {
+          "speaker": "刘明",
+          "text": "就是呢，冬天北方和南方的温度差别还是很大的。"
+        },
+        {
+          "speaker": "刘明",
+          "text": "所以冬天来北方，尤其是东北，一定要提前查好目的地的天气，看看下不下雪，气温怎么样。"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "他一定后悔自己穿少了吧？"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "是啊，这就叫南方不懂北方的冷。"
+        },
+        {
+          "speaker": "刘明",
+          "text": "对。更重要的是，说什么也得穿上厚一点儿的衣服。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "固定格式“说什么/怎么（着）也得×”",
+          "titleVi": "",
+          "examples": [
+            "更重要的是，说什么也得穿上厚一点儿的衣服。",
+            "假期还有两天就结束了，我明天说什么也得把作业做完了。",
+            "我很后悔上次没参加这个活动，这次怎么着也得去。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "được dùng trong khẩu ngữ tiếng Trung. cụm động từ"
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A：你要出去跑步吗？\nB：是的，我已经好几天没运动了，今天___。",
+          "answers": ["说什么也得出去活动活动"]
+        },
+        {
+          "prompt": "A：我这个蛋糕做得不好吃，你别吃了。\nB：那怎么行？这是你专门为我做的，___。",
+          "answers": ["我怎么着也得尝尝"]
+        },
+        {
+          "prompt": "A：火车票和飞机票都卖完了，我们只能坐汽车回家过年了。\nB：那也行。我们平时没时间，过年___。",
+          "answers": ["怎么着也得回家"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "小伙子去哈尔滨出差，那里的气温降到了多少度？（）",
+          "options": ["零下二十几度", "零下十几度", "十几度", "二十度"],
+          "answer": 0
+        },
+        {
+          "question": "“南方不懂北方的冷”是什么意思？（）",
+          "options": [
+            "南方人比北方人更怕冷",
+            "南方人不知道北方天天下雪",
+            "南方人不知道北方的冬天有多冷",
+            "南方人不了解北方的冬天有多长"
+          ],
+          "answer": 2
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "小伙子为什么后悔自己穿少了？",
+          "answer": "去哈尔滨出差把自己冻坏了。"
+        },
+        {
+          "question": "南方人冬天来北方，尤其是东北，刘明和王一雪有什么建议？",
+          "answer": "提前查好目的地的天气，看看下不下雪，气温怎么样；一定要穿厚一点的衣服。"
+        }
+      ],
+      "retell": "刘明和王一雪说他在网上看到的一条信息：一个小伙子从广州去，没想到降到了，把他。王一雪说，小伙子一定后悔。刘明说这就叫不懂。王一雪认为，冬天北方和南方的温度。所以，刘明建议，冬天来北方，一定要提前查好。王一雪也说，更重要的是，说什么也得穿上哈尔滨出差哈尔滨的气温零下二十几度冻坏了自己穿少了南方北方的冷差别还是很大的尤其是东北目的地的天气厚一点儿的衣服"
+    },
+    {
+      "id": "khoa-2",
+      "title": "课文2",
+      "vocab": [
+        {
+          "id": 13,
+          "hanzi": "寒假",
+          "pinyin": "hánjià",
+          "pos": "danh từ",
+          "meaning": "kỳ nghỉ đông",
+          "examples": ["寒假我打算去北方旅行。", "很多学生寒假会回家过年。"],
+          "notes": []
+        },
+        {
+          "id": 14,
+          "hanzi": "暖和",
+          "pinyin": "nuǎnhuo",
+          "pos": "tính từ/động từ",
+          "meaning": "ấm áp; trở nên ấm lên",
+          "examples": ["屋子里很暖和。", "南方的冬天比北方暖和很多。"],
+          "notes": []
+        },
+        {
+          "id": 15,
+          "hanzi": "低于",
+          "pinyin": "dīyú",
+          "pos": "động từ",
+          "meaning": "thấp hơn; dưới",
+          "examples": ["今天气温低于五度。", "考试低于60分就是不合格。"],
+          "notes": []
+        },
+        {
+          "id": 16,
+          "hanzi": "摄氏度",
+          "pinyin": "shèshìdù",
+          "pos": "lượng từ",
+          "meaning": "độ C",
+          "examples": ["现在是多少摄氏度？", "今天气温二十摄氏度。"],
+          "notes": []
+        },
+        {
+          "id": 17,
+          "hanzi": "受不了",
+          "pinyin": "shòubuliǎo",
+          "pos": "động từ",
+          "meaning": "không chịu nổi",
+          "examples": ["外面太冷了，我真的受不了。", "他说话的声音很大，我受不了。"],
+          "notes": []
+        },
+        {
+          "id": 18,
+          "hanzi": "举办",
+          "pinyin": "jǔbàn",
+          "pos": "động từ",
+          "meaning": "tổ chức; đăng cai",
+          "examples": ["学校下个月要举办运动会。", "我们班打算举办一次晚会。"],
+          "notes": [
+            "Từngữmởrộng",
+            "1. 举办活动– tổchức hoạt động / sự kiện",
+            "2. 举办比赛– tổchức cuộc thi",
+            "3. 举办会议– tổchức hội nghị/ cuộc họp",
+            "4. 举办展览– tổchức triển lãm",
+            "5. 举办婚礼– tổchức đám cưới"
+          ]
+        },
+        {
+          "id": 19,
+          "hanzi": "各种",
+          "pinyin": "gèzhǒng",
+          "pos": "đại từ",
+          "meaning": "nhiều loại; đa dạng",
+          "examples": ["商店里有各种各样的食物。", "旅行的时候会遇到各种问题。"],
+          "notes": []
+        },
+        {
+          "id": 20,
+          "hanzi": "植物",
+          "pinyin": "zhíwù",
+          "pos": "danh từ",
+          "meaning": "thực vật; cây",
+          "examples": ["房间里放一些植物会很好看。", "植物园里有各种各样的植物。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "王一飞",
+          "text": "没问题，受得了，我有的是厚衣服。我去哈尔滨主要是想看雪，听说春节时那里会举办很多活动。"
+        },
+        {
+          "speaker": "陈天中",
+          "text": "寒假你们打算做什么呢？"
+        },
+        {
+          "speaker": "陈天中",
+          "text": "我们刚刚还说呢，家月春节时要去广州，我计划去哈尔滨。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "我想在广州过年，那里冬天比较暖和。而且我喜欢看花，听说广州的鲜花市场很有名，里面有各种植物。"
+        },
+        {
+          "speaker": "王一飞",
+          "text": "那时候广州暖和，但哈尔滨特别冷，气温一般都低于零下十摄氏度甚至零下二十摄氏度，这么低的温度你受不了吧？"
+        },
+        {
+          "speaker": "王一飞",
+          "text": "真不错！听你们这么一说，我也想外出旅游了。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "固定短语“有的是”",
+          "titleVi": "",
+          "examples": [
+            "没问题，受得了，我有的是厚衣服。",
+            "过年时，家里有的是好吃的、好喝的，孩子们特别开心。",
+            "这个市场特别大，有的是水果和菜，你想买什么菜都能买到。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A：今天上午你能陪孩子出去玩吗？\nB：没问题，我___。",
+          "answers": ["有的是时间"]
+        },
+        {
+          "prompt": "A：我的房子都一个多月了还没租出去呢。\nB：别急，你的房子位置好，一定___。",
+          "answers": ["有的是人想租"]
+        },
+        {
+          "prompt": "A：我这次没有申请到出国交流的机会。\nB：没事，___。",
+          "answers": ["以后有的是机会"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "白家月春节时打算做什么？",
+          "options": ["去广州看花", "去广州看海", "去哈尔滨过年", "去哈尔滨看雪"],
+          "answer": 0
+        },
+        {
+          "question": "陈天中春节时去哈尔滨，王一飞担心他什么？",
+          "options": [
+            "受不了那里的雪",
+            "受不了那里的气温",
+            "不爱吃那里的食物",
+            "听不懂那里的人说话"
+          ],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "春节时，陈天中为什么要去哈尔滨？",
+          "answer": "主要是想看雪，听说春节时那里会举办很多活动。"
+        },
+        {
+          "question": "听完陈天中和白家月的计划，王一飞有什么想法？",
+          "answer": "王一飞听完计划也想外出旅游了。"
+        }
+      ],
+      "retell": ""
+    },
+    {
+      "id": "khoa-3",
+      "title": "课文3",
+      "vocab": [
+        {
+          "id": 21,
+          "hanzi": "公里",
+          "pinyin": "gōnglǐ",
+          "pos": "lượng từ",
+          "meaning": "ki-lô-mét (km)",
+          "examples": ["我每天跑步五公里。", "从这里到车站大约三公里。"],
+          "notes": []
+        },
+        {
+          "id": 22,
+          "hanzi": "气候",
+          "pinyin": "qìhòu",
+          "pos": "danh từ",
+          "meaning": "khí hậu",
+          "examples": ["这座城市的气候很舒服。", "这里的气候适合植物生长。"],
+          "notes": []
+        },
+        {
+          "id": 23,
+          "hanzi": "而",
+          "pinyin": "ér",
+          "pos": "liên từ",
+          "meaning": "nhưng; tuy nhiên; và",
+          "examples": [
+            "南方暖和，而北方很冷。",
+            "他喜欢安静，而我爱热闹。",
+            "这件衣服好看而便宜。"
+          ],
+          "notes": []
+        },
+        {
+          "id": 24,
+          "hanzi": "此外",
+          "pinyin": "cǐwài",
+          "pos": "liên từ",
+          "meaning": "ngoài ra; thêm vào đó",
+          "examples": ["这里冬天很冷，此外风也很大。", "这个城市风景很美，此外美食也很多。"],
+          "notes": []
+        },
+        {
+          "id": 25,
+          "hanzi": "方言",
+          "pinyin": "fāngyán",
+          "pos": "danh từ",
+          "meaning": "phương ngữ; tiếng địa phương",
+          "examples": ["有些老人只会说方言。", "中国很多地方有不同的方言。"],
+          "notes": []
+        },
+        {
+          "id": 26,
+          "hanzi": "普通话",
+          "pinyin": "pǔtōnghuà",
+          "pos": "danh từ",
+          "meaning": "tiếng Phổ thông",
+          "examples": ["我的普通话说得不太好。", "上课的时候我们要说普通话。"],
+          "notes": []
+        },
+        {
+          "id": 27,
+          "hanzi": "较",
+          "pinyin": "jiào",
+          "pos": "phó từ",
+          "meaning": "tương đối; khá",
+          "examples": ["比较", "冬天温度差别较大。", "这座城市的物价较高。"],
+          "notes": []
+        },
+        {
+          "id": 28,
+          "hanzi": "使用",
+          "pinyin": "shǐyòng",
+          "pos": "động từ",
+          "meaning": "sử dụng",
+          "examples": ["这个应该如何使用？", "我们要正确使用它。"],
+          "notes": []
+        },
+        {
+          "id": 29,
+          "hanzi": "引起",
+          "pinyin": "yǐnqǐ",
+          "pos": "động từ",
+          "meaning": "gây ra; dẫn đến",
+          "examples": ["这件事引起了大火。", "这个消息引起大家的注意。"],
+          "notes": []
+        },
+        {
+          "id": 30,
+          "hanzi": "误会",
+          "pinyin": "wùhuì",
+          "pos": "danh từ/động từ",
+          "meaning": "sự hiểu lầm; hiểu lầm",
+          "examples": ["你误会我的意思了。", "这只是一个小小的误会。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "广州和哈尔滨，一个在南方，一个在北方，两个城市之间的距离有三千多公里，气候也大不相同。广州基本上没有冬天，而哈尔滨的冬天一般会从十月开始，到第二年的三四月才结束。广州四季开满鲜花，所以又叫“花城”；哈尔滨冬天冰雪多，所以也叫“冰城”。",
+        "此外，两地的方言也不一样。哈尔滨方言和普通话听起来比较像，而广州方言和普通话差别较大。如果广州人和哈尔滨人都只使用自己的方言，那么交流就很困难，甚至还可能引起误会。其实，中国很多地方都有自己的方言，所以，为了顺利交流，中国人从小都要学习普通话。"
+      ],
+      "grammar": [
+        {
+          "title": "连词“而”",
+          "titleVi": "",
+          "examples": [
+            "十月开始，到第二年的三四月才结束。",
+            "我们都走出教室，为运动员们加油。",
+            "冬天，这个城市因为天气暖和而吸引了很多游客。",
+            "（3）表示事理上前后相因。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "今天___特别高，___，下午三点才结束。（气温）",
+          "answers": ["气温", "而我们还要在外面参加活动"]
+        },
+        {
+          "prompt": "他___，客户对他非常满意。（表现）",
+          "answers": ["表现得热情而积极"]
+        },
+        {
+          "prompt": "热闹的校园因为放寒假___。（安静）",
+          "answers": ["而变得十分安静"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "广州和哈尔滨之间有多远？（）",
+          "options": ["三千公里", "三千多公里", "坐飞机要三个小时", "坐高铁要三个小时"],
+          "answer": 1
+        },
+        {
+          "question": "关于广州和哈尔滨，可以知道什么？",
+          "options": ["广州冬天很长", "广州人才学普通话", "人们讲相同的方言", "哈尔滨冬天经常下雪"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "广州和哈尔滨都有哪些不同？",
+          "answer": "气候不同，方言不同。"
+        },
+        {
+          "question": "中国人为什么从小都要学习普通话？",
+          "answer": "为了各地方顺利交流。"
+        }
+      ],
+      "retell": "广州和哈尔滨，一个在，一个在，两个城市之间的距离有，气候。广州基本上，而哈尔滨的冬天一般会，到才结束。广州四季所以又叫“花城”；哈尔滨冬天，所以也叫“冰城”。此外，也不一样。哈尔滨方言和普通话，而广州方言和普通话。如果广州人和哈尔滨人都只使用，那么交流，甚至还。其实，中国很多地方所以，为了，中国人从小都要南方北方三千多公里也大不相同没有冬天从十月开始第二年的三四月开满鲜花冰雪多两地的方言听起来比较像差别较大自己的方言就很困难可能引起误会都有自己的方言顺利交流学习普通话"
+    },
+    {
+      "id": "khoa-4",
+      "title": "课文4",
+      "vocab": [
+        {
+          "id": 31,
+          "hanzi": "亲爱",
+          "pinyin": "qīnài",
+          "pos": "tính từ",
+          "meaning": "thân mến; yêu quý",
+          "examples": ["亲爱的朋友们，你们好！", "亲爱的家人们，我想你们了。"],
+          "notes": []
+        },
+        {
+          "id": 32,
+          "hanzi": "再次",
+          "pinyin": "zàicì",
+          "pos": "phó từ",
+          "meaning": "một lần nữa; lại",
+          "examples": ["欢迎再次来到中国。", "我希望再次见到你。"],
+          "notes": []
+        },
+        {
+          "id": 33,
+          "hanzi": "开展",
+          "pinyin": "kāizhǎn",
+          "pos": "động từ",
+          "meaning": "phát động; triển khai",
+          "examples": ["我们班开展了读书比赛。", "这里经常开展各种活动。"],
+          "notes": [
+            "1. 开展活动(kāizhǎn huódòng) – tổchức hoạt động",
+            "2. 开展工作(kāizhǎn gōngzuò) – triển khai công việc",
+            "3. 开展调查(kāizhǎn diàochá) – tiến hành điều tra",
+            "4. 开展研究(kāizhǎn yánjiū) – tiến hành nghiên cứu",
+            "5. 开展合作(kāizhǎn hézuò) – triển khai hợp tác"
+          ]
+        },
+        {
+          "id": 34,
+          "hanzi": "绿色",
+          "pinyin": "lǜsè",
+          "pos": "tính từ",
+          "meaning": "thân thiện với môi trường",
+          "examples": ["我们要绿色出行。", "这座城市提倡绿色生活。"],
+          "notes": []
+        },
+        {
+          "id": 35,
+          "hanzi": "环保",
+          "pinyin": "huánbǎo",
+          "pos": "danh từ/tính từ",
+          "meaning": "bảo vệ môi trường; thân thiện với môi trường",
+          "examples": ["这个咖啡杯很环保。", "我们每个人都要重视环保。"],
+          "notes": []
+        },
+        {
+          "id": 36,
+          "hanzi": "拒绝",
+          "pinyin": "jùjué",
+          "pos": "động từ",
+          "meaning": "từ chối",
+          "examples": ["他拒绝明天加班。", "他拒绝了这个要求。"],
+          "notes": []
+        },
+        {
+          "id": 37,
+          "hanzi": "浪费",
+          "pinyin": "làngfèi",
+          "pos": "động từ",
+          "meaning": "lãng phí",
+          "examples": ["浪费钱", "请不要浪费水。", "不要浪费宝贵的时间。"],
+          "notes": [
+            "1. 浪费时间– lãng phí thời gian",
+            "2. 浪费金钱– lãng phí tiền bạc",
+            "3. 浪费资源– lãng phí tài nguyên",
+            "4. 浪费粮食– lãng phí lương thực",
+            "5. 浪费机会– lãng phí cơ hội"
+          ]
+        },
+        {
+          "id": 38,
+          "hanzi": "节约",
+          "pinyin": "jiéyuē",
+          "pos": "động từ",
+          "meaning": "tiết kiệm; bảo tồn",
+          "examples": ["我们要节约每一滴水。", "大家要学会节约用电。"],
+          "notes": [
+            "1. Cụm từmởrộng thường gặp:",
+            "1. 节约时间– tiết kiệm thời gian",
+            "2. 节约用水– tiết kiệm nước",
+            "3. 节约用电– tiết kiệm điện",
+            "4. 节约能源– tiết kiệm năng lượng",
+            "5. 节约开支– tiết kiệm chi tiêu"
+          ]
+        },
+        {
+          "id": 39,
+          "hanzi": "资源",
+          "pinyin": "zīyuán",
+          "pos": "danh từ",
+          "meaning": "tài nguyên",
+          "examples": ["地球上的资源是宝贵的。", "我们要好好保护自然资源。"],
+          "notes": []
+        },
+        {
+          "id": 40,
+          "hanzi": "光",
+          "pinyin": "guāng",
+          "pos": "tính từ",
+          "meaning": "hết sạch; dùng hết",
+          "examples": ["光盘行动", "碗里的饭全部吃光了。", "不要把钱全部花光。"],
+          "notes": []
+        },
+        {
+          "id": 41,
+          "hanzi": "垃圾",
+          "pinyin": "lājī",
+          "pos": "danh từ",
+          "meaning": "rác; rác thải",
+          "examples": ["垃圾箱垃圾桶", "请不要乱扔垃圾。", "不要把垃圾丢在路边。"],
+          "notes": [
+            "1. 垃圾桶– thùng rác",
+            "2. 垃圾分类– phân loại rác",
+            "3. 垃圾袋– túi đựng rác",
+            "4. 垃圾处理– xửlý rác"
+          ]
+        },
+        {
+          "id": 42,
+          "hanzi": "分类",
+          "pinyin": "fēnlèi",
+          "pos": "động từ",
+          "meaning": "phân loại",
+          "examples": ["我们要学会给垃圾分类。", "请把这些书本分类放好。"],
+          "notes": []
+        },
+        {
+          "id": 43,
+          "hanzi": "日常",
+          "pinyin": "rìcháng",
+          "pos": "tính từ",
+          "meaning": "hằng ngày",
+          "examples": ["垃圾分类是日常小事。", "环保就在我们的日常生活里。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "亲爱的同学们：",
+        "今年的“世界环境日”，我们再次开展“绿色生活”活动，希望同学们做到：",
+        "一、绿色出行",
+        "绿色一小步，环保一大步。根据距离选择绿色交通方式。距离短时可以走路或者骑自行车，距离长时多乘坐公交车或者地铁。二、拒绝浪费",
+        "节约资源，坚持一水多用、人走灯关、餐餐都“光盘”。三、垃圾分类",
+        "积极参加校园、小区环保活动，学习垃圾分类知识，从小事做起，做好垃圾分类。",
+        "保护环境是每一个人的责任。同学们，让我们共同努力，让绿色生活成为我们的日常习惯！",
+        "2026年6月5日"
+      ],
+      "grammar": [
+        {
+          "title": "频率副词“再次”",
+          "titleVi": "",
+          "examples": [
+            "今年的“世界环境日”，我们再次开展“绿色生活”活动。",
+            "今年冬天，我计划再次去哈尔滨看雪。",
+            "再次感谢您的支持与关心！"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        },
+        {
+          "title": "我们再次开展“绿色生活”",
+          "titleVi": "",
+          "examples": ["再次感谢您的支持与关心！"],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "欢迎您___。",
+          "answers": ["再次来我们这里旅游"]
+        },
+        {
+          "prompt": "___老同学，大家都特别高兴。",
+          "answers": ["再次见到"]
+        },
+        {
+          "prompt": "他出门前___，看看东西都带好了没有。",
+          "answers": ["再次检查了一下行李"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "“世界环境日”时，校学生会再次开展：（）",
+          "options": ["“保护环境”活动", "“垃圾分类”活动", "“绿色生活”活动", "“节约水资源”活动"],
+          "answer": 2
+        },
+        {
+          "question": "下列哪项不是课文中说的节约资源的方法？",
+          "options": ["人走灯关", "少开空调", "一水多用", "餐餐“光盘”"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [],
+      "retell": ""
+    }
+  ],
+  "wordBanks": [
+    {
+      "title": "选词填空（1–5）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["此外", "节约", "引起", "厚", "举办"],
+      "items": [
+        {
+          "prompt": "这个时候你还是不要乱说话，否则可能会___更大的误会。",
+          "answer": "引起"
+        },
+        {
+          "prompt": "为了保护环境，我们学校每年都___垃圾分类活动。",
+          "answer": "举办"
+        },
+        {
+          "prompt": "老师说我们一定要学好知识、打好基础，___，还要多出去走走，了解市场情况。",
+          "answer": "此外"
+        },
+        {
+          "prompt": "这本书太___了，一个星期都看不完。",
+          "answer": "厚"
+        },
+        {
+          "prompt": "每个人平时都应该注意___用水，不要浪费。",
+          "answer": "节约"
+        }
+      ]
+    },
+    {
+      "title": "选词填空（6–10）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["受不了", "环保", "普通话", "就是", "摄氏度"],
+      "items": [
+        {
+          "prompt": "A：老师今天怎么一直咳嗽？\nB：___啊，是不是感冒了？",
+          "answer": "就是"
+        },
+        {
+          "prompt": "A：北京那天只有零下五___，你们还是去了长城？\nB：是的，我们去爬了长城。虽然温度低，但风不大，不觉得冷。",
+          "answer": "摄氏度"
+        },
+        {
+          "prompt": "A：你怎么回来了？\nB：那里太冷了，我实在___那儿的气候。",
+          "answer": "受不了"
+        },
+        {
+          "prompt": "A：不好意思，我___说得不太好。\nB：没有啊，我觉得您说得挺好的。",
+          "answer": "普通话"
+        },
+        {
+          "prompt": "A：这些垃圾不能放在一起，不___。\nB：好的，我们马上就把它们分好类。",
+          "answer": "环保"
+        }
+      ]
+    }
+  ],
+  "paragraphFill": {
+    "prompt": [
+      "现在，",
+      "，越来越多生活在北方，特别是东北的老年人就会到南方生活一段时间。这是因为冬天的北方比较冷，",
+      "，很暖和，特别是云南、海南的一些城市，",
+      "，很适合老年人。除了气候，在南方城市的生活和北方没有很大差别，老人平时可以去家附近的公园活动活动，",
+      "。冬天结束后，老人们才回到自己北方的家。"
+    ],
+    "options": [
+      "温度能达到二十几度",
+      "而南方的气候比较好",
+      "还可以去超市买新鲜的水果和蔬菜等",
+      "一到冬天"
+    ],
+    "answers": [2, 1, 0, 3]
+  },
+  "makeSentences": [
+    {
+      "word": "暖和",
+      "hint": "Đặt câu với từ này",
+      "answer": "天气越来越暖和了，花都开了。"
+    },
+    {
+      "word": "浪费",
+      "hint": "Đặt câu với từ này",
+      "answer": "他把饭都倒了，这样很浪费。"
+    },
+    {
+      "word": "后悔",
+      "hint": "Đặt câu với từ này",
+      "answer": "她很后悔没有好好学习，做作业时很多题都不会做。"
+    }
+  ],
+  "writing": {
+    "titleVi": "Viết (写作)",
+    "prompt": "Môi trường tự nhiên gắn bó mật thiết với cuộc sống con người, vì vậy việc bảo vệ môi trường có ý nghĩa vô cùng quan trọng. Hãy viết một đoạn văn không dưới 120 chữ về tầm quan trọng của việc bảo vệ môi trường và những biện pháp cụ thể có thể thực hiện (danh từ)"
+  }
+}

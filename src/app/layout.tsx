@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
+import { AppShell } from '@/components/layout/app-shell';
 import { siteConfig } from '@/config/site';
+import { getCourseSummaries } from '@/data/courses';
 import './globals.css';
 
 const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin', 'vietnamese'] });
@@ -43,7 +45,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
         >
           Bỏ qua điều hướng
         </a>
-        {children}
+        <AppShell courses={getCourseSummaries()}>{children}</AppShell>
       </body>
     </html>
   );

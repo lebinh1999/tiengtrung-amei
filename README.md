@@ -7,20 +7,20 @@ Nền tảng ôn tập Tiếng Trung HSK, xây dựng bằng Next.js (App Router
 ```bash
 nvm use            # Node 22
 cp .env.example .env.local
-npm install        # tự cài husky hooks qua "prepare"
-npm run dev
+pnpm install      # tự cài husky hooks qua "prepare"
+pnpm dev
 ```
 
 ## Scripts
 
-| Lệnh                              | Mô tả                           |
-| --------------------------------- | ------------------------------- |
-| `npm run lint` / `lint:fix`       | ESLint                          |
-| `npm run format` / `format:check` | Prettier                        |
-| `npm run typecheck`               | TypeScript                      |
-| `npm test` / `test:watch`         | Vitest + Testing Library        |
-| `npm run analyze`                 | Phân tích bundle                |
-| `npm run validate`                | lint + typecheck + test + build |
+| Lệnh                           | Mô tả                           |
+| ------------------------------ | ------------------------------- |
+| `pnpm lint` / `lint:fix`       | ESLint                          |
+| `pnpm format` / `format:check` | Prettier                        |
+| `pnpm typecheck`               | TypeScript                      |
+| `pnpm test` / `test:watch`     | Vitest + Testing Library        |
+| `pnpm analyze`                 | Phân tích bundle                |
+| `pnpm validate`                | lint + typecheck + test + build |
 
 ## Git hooks (Husky)
 

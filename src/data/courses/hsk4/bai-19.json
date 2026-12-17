@@ -1,0 +1,884 @@
+{
+  "id": 19,
+  "title": "他们都很棒",
+  "sections": [
+    {
+      "id": "khoa-1",
+      "title": "课文1",
+      "intro": "在家里，王一雪和刘小雪谈小雪学校艺术节节目排练情况。",
+      "vocab": [
+        {
+          "hanzi": "话剧",
+          "pinyin": "huàjù",
+          "pos": "n.",
+          "meaning": "kịch nói",
+          "examples": [
+            "周末我想去剧院看一场话剧。",
+            "这部话剧很受年轻人欢迎。",
+            "他们班准备在毕业晚会上演话剧。"
+          ],
+          "notes": ["Cụm từ thường gặp: 话剧 / 看话剧 / 看一场话剧"],
+          "id": 1
+        },
+        {
+          "hanzi": "排",
+          "pinyin": "pái",
+          "pos": "v.",
+          "meaning": "tập dượt, diễn tập",
+          "examples": [
+            "我们正在排一个新节目。",
+            "这出话剧排了一个多月才排好。",
+            "他们排得很认真，每天都练习。"
+          ],
+          "notes": ["Cụm từ thường gặp: 排 / 排节目 / 排一个新节目"],
+          "id": 2
+        },
+        {
+          "hanzi": "艺术",
+          "pinyin": "yìshù",
+          "pos": "n.",
+          "meaning": "nghệ thuật",
+          "examples": ["她从小就喜欢艺术。", "京剧是中国传统艺术。", "我们学校每年都举办艺术节。"],
+          "notes": ["Cụm từ thường gặp: 艺术 / 艺术节 / 学校艺术节"],
+          "id": 3
+        },
+        {
+          "hanzi": "内心",
+          "pinyin": "nèixīn",
+          "pos": "n.",
+          "meaning": "nội tâm, trong lòng",
+          "examples": [
+            "听到这个消息，我内心很高兴。",
+            "他表面很平静，内心却有些紧张。",
+            "这首歌说出了很多人的内心感受。"
+          ],
+          "notes": ["Cụm từ thường gặp: 内心 / 内心紧张 / 内心很感动"],
+          "id": 4
+        },
+        {
+          "hanzi": "自信",
+          "pinyin": "zìxìn",
+          "pos": "adj./n./v.",
+          "meaning": "tự tin; sự tự tin",
+          "examples": [
+            "她在台上显得非常自信。",
+            "你要对自己有自信。",
+            "多练习几次，你就会更自信。"
+          ],
+          "notes": ["Cụm từ thường gặp: 自信 / 很自信 / 对自己很自信"],
+          "id": 5
+        },
+        {
+          "hanzi": "少年",
+          "pinyin": "shàonián",
+          "pos": "n.",
+          "meaning": "thiếu niên, chàng trai trẻ",
+          "examples": [
+            "这个少年唱歌特别好听。",
+            "他是班里最小的少年演员。",
+            "少年时期，他住在北京。"
+          ],
+          "notes": ["Cụm từ thường gặp: 少年 / 少年歌手 / 一位少年歌手"],
+          "id": 6
+        },
+        {
+          "hanzi": "歌手",
+          "pinyin": "gēshǒu",
+          "pos": "n.",
+          "meaning": "ca sĩ",
+          "examples": [
+            "我最喜欢的歌手要来开演唱会了。",
+            "他从小就想当歌手。",
+            "这位歌手的新歌很好听。"
+          ],
+          "notes": ["Cụm từ thường gặp: 歌手 / 年轻歌手 / 喜欢的歌手"],
+          "id": 7
+        },
+        {
+          "hanzi": "歌声",
+          "pinyin": "gēshēng",
+          "pos": "n.",
+          "meaning": "tiếng hát",
+          "examples": [
+            "教室里传出好听的歌声。",
+            "她的歌声让大家都安静了下来。",
+            "我被他的歌声吸引住了。"
+          ],
+          "notes": ["Cụm từ thường gặp: 歌声 / 美妙的歌声 / 动听的歌声"],
+          "id": 8
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "王一雪",
+          "text": "小雪，你们的话剧排好了吗？"
+        },
+        {
+          "speaker": "刘小雪",
+          "text": "差不多了，妈妈。艺术节周五下午开始，我内心还是有些紧张，有时候不是忘词，就是忘记做动作。"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "没事，妈妈相信你一定可以。放松些，再自信些！"
+        },
+        {
+          "speaker": "刘小雪",
+          "text": "好的，我同学演少年歌手，他的歌声美极了。我演他的妈妈，不知道像不像呢。"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "没问题的，努力做最好的自己就好。演出时，我和你爸爸都去给你加油。"
+        },
+        {
+          "speaker": "刘小雪",
+          "text": "好的，谢谢妈妈！"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Cấu trúc câu ghép “不是……，就是……”",
+          "titleVi": "",
+          "examples": [
+            "有时候不是忘词，就是忘记做动作。→ Có lúc thì quên lời thoại, có lúc thì quên động tác.",
+            "周末的时候，小文不是在家看书，就是出去看演出。→ Cuối tuần, Tiểu Văn không ở nhà đọc sách thì ra ngoài xem biểu diễn.",
+            "杨同乐最近很忙，不是去外地出差，就是在公司加班。→ Dương Đồng Nhạc dạo này rất bận, không đi công tác ở tỉnh khác thì cũng tăng ca ở công ty."
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Biểu thị quan hệ lựa chọn: chỉ có hai khả năng, nếu không phải vế trước thì là vế sau. Hai vế thường là hai thành phần cùng loại (động từ, cụm động từ, danh từ…). Cấu trúc: 不是+ A ，就是+ B"
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A：明天天气看起来不太好啊。\nB：是啊，估计___，就是下雨。",
+          "answers": ["不是刮风"]
+        },
+        {
+          "prompt": "A：听说老张病好了以后，开始天天锻炼身体了。\nB：是的，他___。",
+          "answers": ["不是跑步，就是打球"]
+        },
+        {
+          "prompt": "A：你明天去哪儿？\nB：我明天___。",
+          "answers": ["不是去看电影，就是去逛街"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "小雪和同学们的话剧排得怎么样了？",
+          "options": ["排好了", "还差很多", "还没开始排", "基本上排好了"],
+          "answer": 3
+        },
+        {
+          "question": "小雪的同学唱歌怎么样？",
+          "options": ["很爱忘词", "比较一般", "很有感情", "特别好听"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "小雪紧张时会怎么样？",
+          "answer": "小雪紧张时，有时候不是忘词，就是忘记做动作。"
+        },
+        {
+          "question": "小雪演出时，妈妈和爸爸会去看吗？",
+          "answer": "会。演出时，妈妈和爸爸都会去给小雪加油。"
+        }
+      ],
+      "retell": "王一雪问小雪他们的……。小雪说……，艺术节……开始，她现在……，有时候不是……，就是……。王一雪鼓励小雪，……，再……。小雪说，她的同学演……，同学的歌声……。她演妈妈，不知道……。王一雪继续鼓励小雪，努力……。演出时，她和小雪的爸爸都……。"
+    },
+    {
+      "id": "khoa-2",
+      "title": "课文2",
+      "intro": "周六，李文和白家月、安妮、陈天中视频通话。",
+      "vocab": [
+        {
+          "hanzi": "度假",
+          "pinyin": "dùjià",
+          "pos": "v.",
+          "meaning": "đi nghỉ mát, đi nghỉ dưỡng",
+          "examples": [
+            "暑假我们全家去海边度假。",
+            "他请了一周假，打算去云南度假。",
+            "度假的时候，我什么工作都不想做。"
+          ],
+          "notes": ["Cụm từ thường gặp: 度假 / 去度假 / 去海边度假"],
+          "id": 9
+        },
+        {
+          "hanzi": "演员",
+          "pinyin": "yǎnyuán",
+          "pos": "n.",
+          "meaning": "diễn viên",
+          "examples": ["这位演员演得特别好。", "他从小就想当演员。", "演员们正在后台化妆。"],
+          "notes": ["Cụm từ thường gặp: 演员 / 京剧演员 / 优秀的演员"],
+          "id": 10
+        },
+        {
+          "hanzi": "演唱",
+          "pinyin": "yǎnchàng",
+          "pos": "v.",
+          "meaning": "biểu diễn hát, trình bày ca khúc",
+          "examples": [
+            "她演唱的歌很受欢迎。",
+            "明天晚上有一场演唱会。",
+            "他在晚会上演唱了一首中文歌。"
+          ],
+          "notes": ["Cụm từ thường gặp: 演唱 / 演唱会 / 演唱歌曲"],
+          "id": 11
+        },
+        {
+          "hanzi": "留下",
+          "pinyin": "liúxià",
+          "pos": "v.",
+          "meaning": "để lại, lưu lại",
+          "examples": [
+            "那次旅行给我留下了很美的回忆。",
+            "请把你的电话号码留下。",
+            "他走的时候留下了一封信。"
+          ],
+          "notes": ["Cụm từ thường gặp: 留下 / 留下印象 / 留下深刻的印象"],
+          "id": 12
+        },
+        {
+          "hanzi": "青年",
+          "pinyin": "qīngnián",
+          "pos": "n.",
+          "meaning": "thanh niên",
+          "examples": ["这些青年都很有理想。", "他是一位很有名的青年作家。", "青年人应该多读书。"],
+          "notes": ["Cụm từ thường gặp: 青年 / 青年演员 / 优秀青年演员"],
+          "id": 13
+        },
+        {
+          "hanzi": "观众",
+          "pinyin": "guānzhòng",
+          "pos": "n.",
+          "meaning": "khán giả",
+          "examples": [
+            "观众们给演员们热烈的掌声。",
+            "今天来看演出的观众特别多。",
+            "这个节目很受观众欢迎。"
+          ],
+          "notes": ["Cụm từ thường gặp: 观众 / 现场观众 / 现场观众很多"],
+          "id": 14
+        },
+        {
+          "hanzi": "功课",
+          "pinyin": "gōngkè",
+          "pos": "n.",
+          "meaning": "bài tập; sự chuẩn bị bài",
+          "examples": [
+            "去旅行以前，我先做了功课。",
+            "今天的功课已经做完了。",
+            "老师说要提前做功课，了解这个城市。"
+          ],
+          "notes": ["Cụm từ thường gặp: 功课 / 做功课 / 提前做功课"],
+          "id": 15
+        },
+        {
+          "hanzi": "转发",
+          "pinyin": "zhuǎnfā",
+          "pos": "v.",
+          "meaning": "chuyển tiếp, chia sẻ lại",
+          "examples": [
+            "请把这条消息转发给大家。",
+            "我看到好文章就会转发。",
+            "他把照片转发到了朋友圈。"
+          ],
+          "notes": ["Cụm từ thường gặp: 转发 / 转发信息 / 转发给朋友"],
+          "id": 16
+        },
+        {
+          "hanzi": "入口",
+          "pinyin": "rùkǒu",
+          "pos": "n.",
+          "meaning": "lối vào, cổng vào",
+          "examples": ["我们在地铁站入口等你。", "电影院的入口在东边。", "请从入口处进去。"],
+          "notes": ["Cụm từ thường gặp: 入口 / 大门入口 / 在入口见面"],
+          "id": 17
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "李文",
+          "text": "下周六晚上，我请大家去国家大剧院看京剧，怎么样？"
+        },
+        {
+          "speaker": "安妮",
+          "text": "好啊。我小时候在加拿大度假时，在宾馆的电视上看过一次，是梅兰芳等演员演的，演员们都非常棒，他们演唱得好极了，给我留下的印象特别深。"
+        },
+        {
+          "speaker": "李文",
+          "text": "梅兰芳先生是中国著名京剧艺术家。咱们要看的这个京剧是青年演员们演的，要去看的观众也特别多。"
+        },
+        {
+          "speaker": "陈天中",
+          "text": "不知道我们能不能看懂。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "咱们先做做功课，提前了解一下，能懂一点儿是一点儿。"
+        },
+        {
+          "speaker": "陈天中",
+          "text": "对，我先去网上查资料，查完后也转发给你们。"
+        },
+        {
+          "speaker": "安妮",
+          "text": "谢谢天中！"
+        },
+        {
+          "speaker": "李文",
+          "text": "那我就在网上订票了，到时候咱们在大剧院入口见。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Cấu trúc cố định “动词＋一×是一×”",
+          "titleVi": "",
+          "examples": [
+            "咱们先做做功课，提前了解一下，能懂一点儿是一点儿。→ Chúng ta chuẩn bị bài trước, tìm hiểu trước, hiểu được chút nào hay chút ấy.",
+            "虽然这本书很厚，但是我还是要看，看一页是一页，最后一定能看完。→ Tuy cuốn sách này rất dày, tôi vẫn phải đọc, đọc được trang nào hay trang đó, cuối cùng nhất định sẽ đọc xong.",
+            "你能多吃一点儿是一点儿，这样身体才能好起来。→ Bạn ăn được thêm chút nào hay chút ấy, như vậy cơ thể mới khỏe lên được."
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Nhấn mạnh trong điều kiện nhất định thì cố gắng làm hết khả năng: làm được bao nhiêu hay bấy nhiêu. Cấu trúc: V + 一+ lượng từ + 是+ 一+ lượng từ (VD: 看一页是一页, 能懂一 点儿是一点儿)"
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A：我们___，最后一定都能学会。\nB：是的，现在就开始吧。",
+          "answers": ["学一个是一个"]
+        },
+        {
+          "prompt": "A：事情实在太多了，你能做完吗？\nB：慢慢做，___。",
+          "answers": ["做一件是一件"]
+        },
+        {
+          "prompt": "A：这么多问题能解决完吗？\nB：___，___。",
+          "answers": ["解决一个是一个", "总能解决完"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "下周六晚上，李文请大家去做什么？",
+          "options": ["散步", "聚餐", "看电影", "看京剧"],
+          "answer": 3
+        },
+        {
+          "question": "白家月说的“做功课”最可能是什么意思？",
+          "options": ["提前了解", "完成作业", "翻译内容", "学唱京剧"],
+          "answer": 0
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "在加拿大时安妮就看过京剧，她觉得怎么样？",
+          "answer": "她觉得演员们都非常棒，演唱得好极了，给她留下的印象特别深。"
+        },
+        {
+          "question": "李文最后说他要去做什么？",
+          "answer": "他说他要在网上订票。"
+        }
+      ],
+      "retell": ""
+    },
+    {
+      "id": "khoa-3",
+      "title": "课文3",
+      "intro": "精彩的演出",
+      "vocab": [
+        {
+          "hanzi": "入",
+          "pinyin": "rù",
+          "pos": "v.",
+          "meaning": "vào, đi vào",
+          "examples": [
+            "请大家按座位号入座。",
+            "演出马上开始，观众开始入场。",
+            "他不小心走入了别人的房间。"
+          ],
+          "notes": ["Cụm từ thường gặp: 入 / 入座 / 请入座"],
+          "id": 18
+        },
+        {
+          "hanzi": "指",
+          "pinyin": "zhǐ",
+          "pos": "v.",
+          "meaning": "chỉ, chỉ vào",
+          "examples": [
+            "他指着地图告诉我怎么走。",
+            "老师指了指黑板上的字。",
+            "她指着远处的山说：“那就是黄山。”"
+          ],
+          "notes": ["Cụm từ thường gặp: 指 / 指着 / 指着地图"],
+          "id": 19
+        },
+        {
+          "hanzi": "功夫",
+          "pinyin": "gōngfu",
+          "pos": "n.",
+          "meaning": "công phu, trình độ rèn luyện",
+          "examples": [
+            "这位演员的功夫很深。",
+            "学好一门语言要下功夫。",
+            "他练了十年，功夫越来越好。"
+          ],
+          "notes": ["Cụm từ thường gặp: 功夫 / 功夫很深 / 下功夫"],
+          "id": 20
+        },
+        {
+          "hanzi": "获奖",
+          "pinyin": "huòjiǎng",
+          "pos": "v.",
+          "meaning": "đoạt giải",
+          "examples": [
+            "她的小说去年获奖了。",
+            "这是一部获奖的作品。",
+            "获奖的同学可以得到一本书。"
+          ],
+          "notes": ["Cụm từ thường gặp: 获奖 / 获奖作品 / 获奖的演员"],
+          "id": 21
+        },
+        {
+          "hanzi": "奖",
+          "pinyin": "jiǎng",
+          "pos": "n.",
+          "meaning": "giải thưởng",
+          "examples": [
+            "他得了一个大奖。",
+            "这个奖是给最努力的学生的。",
+            "她在比赛中拿到了第一名的奖。"
+          ],
+          "notes": ["Cụm từ thường gặp: 奖 / 得奖 / 得了大奖"],
+          "id": 22
+        },
+        {
+          "hanzi": "期待",
+          "pinyin": "qīdài",
+          "pos": "v.",
+          "meaning": "mong đợi",
+          "examples": [
+            "我很期待明天的演出。",
+            "大家都期待着他的新作品。",
+            "孩子们期待暑假快点儿到来。"
+          ],
+          "notes": ["Cụm từ thường gặp: 期待 / 期待演出 / 特别期待"],
+          "id": 23
+        },
+        {
+          "hanzi": "鼓掌",
+          "pinyin": "gǔzhǎng",
+          "pos": "v.",
+          "meaning": "vỗ tay",
+          "examples": [
+            "演出结束后，大家一起鼓掌。",
+            "观众们为他热烈地鼓掌。",
+            "他讲完以后，教室里响起了鼓掌声。"
+          ],
+          "notes": ["Cụm từ thường gặp: 鼓掌 / 鼓掌欢迎 / 不断鼓掌"],
+          "id": 24
+        },
+        {
+          "hanzi": "邀请",
+          "pinyin": "yāoqǐng",
+          "pos": "v.",
+          "meaning": "mời",
+          "examples": [
+            "朋友邀请我去他家做客。",
+            "我收到了一份演出邀请。",
+            "我想邀请你参加我的生日晚会。"
+          ],
+          "notes": ["Cụm từ thường gặp: 邀请 / 邀请朋友 / 邀请他参加"],
+          "id": 25
+        },
+        {
+          "hanzi": "庆祝",
+          "pinyin": "qìngzhù",
+          "pos": "v.",
+          "meaning": "chúc mừng, ăn mừng",
+          "examples": [
+            "我们一起去饭店庆祝他的生日。",
+            "为了庆祝比赛成功，大家唱起了歌。",
+            "春节时，人们用各种方式庆祝。"
+          ],
+          "notes": ["Cụm từ thường gặp: 庆祝 / 庆祝生日 / 一起庆祝"],
+          "id": 26
+        },
+        {
+          "hanzi": "点头",
+          "pinyin": "diǎntóu",
+          "pos": "v.",
+          "meaning": "gật đầu",
+          "examples": [
+            "听完我的话，他笑着点头。",
+            "她对我点头，表示同意。",
+            "大家都点头同意这个办法。"
+          ],
+          "notes": ["Cụm từ thường gặp: 点头 / 笑着点头 / 点头同意"],
+          "id": 27
+        }
+      ],
+      "passage": [
+        "周六晚上，李文等四人来到国家大剧院观看京剧演出。入座后，李文指着节目表说：“这些演员很专业，功夫很深，在京剧比赛中获过很多奖，有的还是国家、国际大奖。我特别期待这场演出。”",
+        "演出开始后，他们看到演员们做的动作很难，但是做得都特别好，观众们不断鼓掌。因为李文他们提前把故事了解了一遍，所以差不多都看懂了。演出结束后，演员们邀请观众和他们一起庆祝演出成功。",
+        "回来的路上，大家特别激动，觉得京剧很有意思，演员演得很精彩。李文点头说：“是啊，以后咱们还来看。”"
+      ],
+      "grammar": [
+        {
+          "title": "Câu chữ “把”",
+          "titleVi": "+ bổ ngữ động lượng",
+          "examples": [
+            "因为李文他们提前把故事了解了一遍，所以差不多都看懂了。→ Vì nhóm Lý Văn đã tìm hiểu câu chuyện trước một lượt nên gần như đều xem hiểu.",
+            "他把这个动作做了好几次，最后终于做对了。→ Anh ấy làm động tác này mấy lần, cuối cùng cũng làm đúng.",
+            "白家月又把这本书看了几遍，越看越喜欢。→ Bạch Gia Nguyệt lại đọc cuốn sách này mấy lượt, càng đọc càng thích."
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Câu chữ “把” nhấn mạnh số lần / tần suất hành động tác động lên tân ngữ. “Bổ ngữ động lượng” có cấu trúc số từ + động lượng từ (一遍, 几次, 几遍…), đứng sau động từ. Cấu trúc: 主语+ 把+ 宾语+ 动词+ 数词+ 动量词"
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "他们小组特别认真，___，最后才定下来。（讨论）",
+          "answers": ["把这个问题讨论了好几次"]
+        },
+        {
+          "prompt": "我___，还是不满意。（计划书）",
+          "answers": ["把计划书改了三遍"]
+        },
+        {
+          "prompt": "我们___，最后所有人都记住了。（排）",
+          "answers": ["把这个节目排了五遍"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "李文很期待那场演出，因为：",
+          "options": ["演员很专业", "故事有意思", "音乐很好听", "内容很幽默"],
+          "answer": 0
+        },
+        {
+          "question": "演出结束后，演员们邀请观众一起做什么？",
+          "options": ["回答问题", "学京剧动作", "继续节目", "庆祝演出成功"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "京剧演员们的表演怎么样？",
+          "answer": "京剧演员们很专业，功夫很深，做的动作很难，但是做得特别好。"
+        },
+        {
+          "question": "李文为什么说以后还来看京剧演出？",
+          "answer": "因为他觉得京剧很有意思，演员演得很精彩。"
+        }
+      ],
+      "retell": "周六晚上，李文等四人来到国家大剧院……。入座后，李文……说：“这些演员很专业，……，在京剧比赛中……，有的还是……。”演出开始后，他们看到演员们做的动作……，但是做得……，观众们……。因为李文他们提前……，所以差不多……。演出结束后，演员们邀请观众……。回来的路上，大家……，觉得……，演员……。李文点头说：“以后……。”"
+    },
+    {
+      "id": "khoa-4",
+      "title": "课文4",
+      "intro": "白家月的日记",
+      "vocab": [
+        {
+          "hanzi": "作品",
+          "pinyin": "zuòpǐn",
+          "pos": "n.",
+          "meaning": "tác phẩm",
+          "examples": ["这是他最新的作品。", "美术馆里有很多艺术作品。", "她的作品获了奖。"],
+          "notes": ["Cụm từ thường gặp: 作品 / 文学作品 / 优秀作品"],
+          "id": 28
+        },
+        {
+          "hanzi": "作者",
+          "pinyin": "zuòzhě",
+          "pos": "n.",
+          "meaning": "tác giả",
+          "examples": [
+            "这篇文章的作者是一位老师。",
+            "你知道这本书的作者是谁吗？",
+            "作者在书里介绍了很多旅行故事。"
+          ],
+          "notes": ["Cụm từ thường gặp: 作者 / 书的作者 / 这本书的作者"],
+          "id": 29
+        },
+        {
+          "hanzi": "世纪",
+          "pinyin": "shìjì",
+          "pos": "n.",
+          "meaning": "thế kỷ",
+          "examples": ["现在是21世纪。", "这座桥是上个世纪建的。", "这个故事发生在13世纪。"],
+          "notes": ["Cụm từ thường gặp: 世纪 / 21世纪 / 上个世纪"],
+          "id": 30
+        },
+        {
+          "hanzi": "读者",
+          "pinyin": "dúzhě",
+          "pos": "n.",
+          "meaning": "độc giả",
+          "examples": [
+            "这本杂志有很多年轻读者。",
+            "读者们很喜欢这位作家。",
+            "作为读者，我想对作者说声谢谢。"
+          ],
+          "notes": ["Cụm từ thường gặp: 读者 / 年轻读者 / 读者来信"],
+          "id": 31
+        },
+        {
+          "hanzi": "作家",
+          "pinyin": "zuòjiā",
+          "pos": "n.",
+          "meaning": "nhà văn",
+          "examples": [
+            "他想成为一名作家。",
+            "这位作家写了很多小说。",
+            "我今天见到了一位著名作家。"
+          ],
+          "notes": ["Cụm từ thường gặp: 作家 / 青年作家 / 著名作家"],
+          "id": 32
+        },
+        {
+          "hanzi": "版",
+          "pinyin": "bǎn",
+          "pos": "n.",
+          "meaning": "ấn bản, bản in",
+          "examples": [
+            "我买了一本中文版的小说。",
+            "这本词典出了新版。",
+            "这本书有英文版和中文版。"
+          ],
+          "notes": ["Cụm từ thường gặp: 版 / 中文版 / 新版"],
+          "id": 33
+        },
+        {
+          "hanzi": "文章",
+          "pinyin": "wénzhāng",
+          "pos": "n.",
+          "meaning": "bài văn, bài viết",
+          "examples": [
+            "我昨天读了一篇很有意思的文章。",
+            "他每个星期都写文章。",
+            "这篇文章写得很好。"
+          ],
+          "notes": ["Cụm từ thường gặp: 文章 / 写文章 / 一篇文章"],
+          "id": 34
+        },
+        {
+          "hanzi": "全部",
+          "pinyin": "quánbù",
+          "pos": "n.",
+          "meaning": "toàn bộ, tất cả",
+          "examples": ["作业全部做完了。", "他把全部的钱都花光了。", "我们班全部同学都来了。"],
+          "notes": ["Cụm từ thường gặp: 全部 / 全部完成 / 全部整理好"],
+          "id": 35
+        },
+        {
+          "hanzi": "整理",
+          "pinyin": "zhěnglǐ",
+          "pos": "v.",
+          "meaning": "sắp xếp, chỉnh lý",
+          "examples": ["周末我要整理房间。", "请把这些资料整理一下。", "她整理好行李就出发了。"],
+          "notes": ["Cụm từ thường gặp: 整理 / 整理房间 / 整理资料"],
+          "id": 36
+        },
+        {
+          "hanzi": "文字",
+          "pinyin": "wénzì",
+          "pos": "n.",
+          "meaning": "chữ viết, văn tự; câu chữ",
+          "examples": [
+            "这本书的文字很简单。",
+            "汉字是一种很古老的文字。",
+            "这篇文章的文字很优美。"
+          ],
+          "notes": ["Cụm từ thường gặp: 文字 / 文字作品 / 文字和图片"],
+          "id": 37
+        },
+        {
+          "hanzi": "图片",
+          "pinyin": "túpiàn",
+          "pos": "n.",
+          "meaning": "hình ảnh, tranh ảnh",
+          "examples": ["请把图片发给我。", "这本书里有很多图片。", "他在网上找了几张图片。"],
+          "notes": ["Cụm từ thường gặp: 图片 / 一张图片 / 精美的图片"],
+          "id": 38
+        },
+        {
+          "hanzi": "报考",
+          "pinyin": "bàokǎo",
+          "pos": "v.",
+          "meaning": "đăng ký dự thi",
+          "examples": [
+            "她打算报考北京的大学。",
+            "今年有很多人报考这个专业。",
+            "我想报考中文专业。"
+          ],
+          "notes": ["Cụm từ thường gặp: 报考 / 报考大学 / 报考研究生"],
+          "id": 39
+        },
+        {
+          "hanzi": "文学",
+          "pinyin": "wénxué",
+          "pos": "n.",
+          "meaning": "văn học",
+          "examples": ["他很喜欢中国文学。", "她在大学学习文学。", "这是一部有名的文学作品。"],
+          "notes": ["Cụm từ thường gặp: 文学 / 中国文学 / 文学作品"],
+          "id": 40
+        }
+      ],
+      "passage": [
+        "马可·波罗是意大利旅行家，在1275年和家人来到中国，在中国大约生活了17年，最后完成了一部作品——《马可·波罗游记》。在这部影响很大的作品中，作者向世界介绍了13世纪时的中国。",
+        "作为读者，读完这部作品后，我也很想成为作家，更想来中国看看。来到中国后，我发现现在的中国和书里的中国已有很大不同。",
+        "前两天，我去书店看到了中文版的《马可·波罗游记》，马上买了一本，到家后又把这本书看了两天。看完后，我决定把自己来中国后写的文章、日记等全部整理出来，完成一部文字加图片的作品——《东方旅行日记》，再次把中国介绍给世界。同时我也想继续学习中文和中国文化，报考中国语言文学专业的研究生。"
+      ],
+      "grammar": [
+        {
+          "title": "Câu chữ “把”",
+          "titleVi": "+ bổ ngữ thời lượng",
+          "examples": [
+            "（我）到家后又把这本书看了两天。→ (Tôi) về đến nhà lại đọc cuốn sách này thêm hai ngày.",
+            "王老师把这个问题又讲了十分钟，大家才明白。→ Thầy Vương giảng vấn đề này thêm mười phút, mọi người mới hiểu.",
+            "陈天中把这个动作又练了一小时。→ Trần Thiên Trung lại luyện động tác này thêm một tiếng."
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Nhấn mạnh khoảng thời gian chủ ngữ làm hành động kéo dài trên tân ngữ. Từ chỉ khoảng thời gian (两天, 十分钟, 一小时…) đứng sau động từ làm “bổ ngữ thời lượng”. Cấu trúc: 主语+ 把+ 宾语+ 动词+ 时量补语"
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "桌子上的东西太多、太乱了，___。",
+          "answers": ["我把它们整理了半个小时"]
+        },
+        {
+          "prompt": "同学们___，终于都会写了。",
+          "answers": ["把这些字练了一个小时"]
+        },
+        {
+          "prompt": "这本历史书太厚了，___才看完。",
+          "answers": ["我把它看了一个星期"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "《马可·波罗游记》介绍了什么内容？",
+          "options": ["中国的经济", "中国的教育", "现在的中国", "13世纪的中国"],
+          "answer": 3
+        },
+        {
+          "question": "白家月看完中文版的《马可·波罗游记》之后打算做什么？",
+          "options": ["去意大利玩", "把它翻译给家人", "完成自己的作品", "再买一本送给朋友"],
+          "answer": 2
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "马可·波罗写的游记怎么样？",
+          "answer": "这部作品影响很大，作者向世界介绍了13世纪时的中国。"
+        },
+        {
+          "question": "来到中国后，白家月有什么发现？她后来决定读什么专业？",
+          "answer": "她发现现在的中国和书里的中国已有很大不同；她决定报考中国语言文学专业的研究生。"
+        }
+      ],
+      "retell": ""
+    }
+  ],
+  "wordBanks": [
+    {
+      "title": "选词填空（1–6）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["文字", "留下", "内心", "艺术", "自信", "邀请"],
+      "items": [
+        {
+          "prompt": "那部作品写得很棒，给我们___了很深的印象。",
+          "answer": "留下"
+        },
+        {
+          "prompt": "收到演出___后，他们马上就开始排新节目。",
+          "answer": "邀请"
+        },
+        {
+          "prompt": "今年的___节，刘小雪参加了话剧表演。",
+          "answer": "艺术"
+        },
+        {
+          "prompt": "虽然没说什么，但是我___很感动。",
+          "answer": "内心"
+        },
+        {
+          "prompt": "妈妈总是鼓励我要___，相信自己一定能做好。",
+          "answer": "自信"
+        },
+        {
+          "prompt": "这部小说（xiǎoshuō, novel）的___很美，我都看了好几遍了。",
+          "answer": "文字"
+        }
+      ]
+    },
+    {
+      "title": "选词填空（7–12）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["作家", "文章", "点头", "庆祝", "度假", "转发"],
+      "items": [
+        {
+          "prompt": "A：女儿马上放假了，今年咱们全家去哪儿___？\nB：郊区怎么样？那儿风景好，交通也方便。",
+          "answer": "度假"
+        },
+        {
+          "prompt": "A：我已经把它读了好几遍了，还是记不住。\nB：你理解这篇（piān, for articles）___的意思了吗？你要在理解的基础上记忆。",
+          "answer": "文章"
+        },
+        {
+          "prompt": "A：报纸上说，在这个国家，“___”是“不”的意思。\nB：是吗？我还是第一次听说。这就是文化上的不同啊！",
+          "answer": "点头"
+        },
+        {
+          "prompt": "A：小赵，这个项目咱们怎么做？\nB：听经理的吧。经理给我发了几条信息，我把他的信息___给你。",
+          "answer": "转发"
+        },
+        {
+          "prompt": "A：下周五是妈妈的生日，咱们给她买个礼物吧。\nB：好啊，我再给她做几个她爱吃的菜，一起___一下。",
+          "answer": "庆祝"
+        },
+        {
+          "prompt": "A：我读过这本书，挺有意思的。\nB：是啊，这个作者是现在最受欢迎的青年___。",
+          "answer": "作家"
+        }
+      ]
+    }
+  ],
+  "paragraphFill": {
+    "prompt": [
+      "朱华从小就喜欢读书。",
+      "，她写的作文（zuòwén, composition）总会受到老师的表扬，老师经常把她的作文读给同学们听。",
+      "，让朱华更加自信，也更加努力。上高中后，她开始写小说。十几年后，",
+      "。她常说，那时候写文章、写小说并不是为了当作家，",
+      "，就坚持下来了。"
+    ],
+    "options": ["老师的鼓励", "上学后", "只是觉得有趣", "她成为了一名优秀作家"],
+    "answers": [1, 0, 3, 2]
+  },
+  "makeSentences": [
+    {
+      "word": "观众",
+      "hint": "Đặt câu với từ này",
+      "answer": "观众们看到精彩的地方，都热烈地鼓掌。"
+    },
+    {
+      "word": "度假",
+      "hint": "Đặt câu với từ này",
+      "answer": "他们在海边度假，躺在椅子上很放松。"
+    },
+    {
+      "word": "演唱",
+      "hint": "Đặt câu với từ này",
+      "answer": "她在台 上演唱了一首好听的歌。"
+    }
+  ],
+  "writing": {
+    "titleVi": "Viết (写作)",
+    "prompt": "表演 三至五人一组，选择一个与本课话题有关的主题，排一个五分钟左右的小节目，可以是小话剧、对话表演、 朗诵等。每位同学都要参加，并尽量使用本课学过的词语和语言点。排完后在全班进行表演。 Làm nhóm 3–5 người, chọn một chủ đề liên quan đến chủ đề bài học, chuẩn bị một tiết mục khoảng 5 phút (kịch ngắn, biểu diễn hội thoại, ngâm/đọc diễn cảm…). Mỗi bạn đều phải tham gia và cố gắng dùng từ vựng, điểm ngữ pháp đã học. Chuẩn bị xong thì biểu diễn trước lớp. 写作 请介绍一部你喜欢的小说，描述一下主要故事情节，不少于140字。 Hãy giới thiệu một cuốn tiểu thuyết bạn thích, mô tả cốt truyện chính, không ít hơn 140 chữ. 可用：作品· 作者· 作家· 文学· 文章· 文字· 读者· 世纪· 期待· 留下"
+  }
+}

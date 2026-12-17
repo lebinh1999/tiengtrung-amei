@@ -1,0 +1,748 @@
+{
+  "id": 7,
+  "title": "在工作中学习",
+  "sections": [
+    {
+      "id": "khoa-1",
+      "title": "课文1",
+      "vocab": [
+        {
+          "id": 1,
+          "hanzi": "打扰",
+          "pinyin": "dǎrǎo",
+          "pos": "v.",
+          "meaning": "làm phiền; quấy rầy",
+          "examples": ["请勿打扰！", "不好意思，打扰你了。", "请不要打扰我们休息。"],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "hanzi": "市场",
+          "pinyin": "shìchǎng",
+          "pos": "n.",
+          "meaning": "thị trường",
+          "examples": ["菜市场", "我们明天去做市场调查。", "服装市场", "这个产品很受市场的欢迎。"],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "hanzi": "调查",
+          "pinyin": "diàochá",
+          "pos": "v.",
+          "meaning": "điều tra; khảo sát",
+          "examples": ["问卷调查", "警察正在调查这件事。", "我们需要调查客户的想法。"],
+          "notes": []
+        },
+        {
+          "id": 4,
+          "hanzi": "计划",
+          "pinyin": "jìhuà",
+          "pos": "danh từ/động từ",
+          "meaning": "Kế hoạch; lên kế hoạch",
+          "examples": ["学习计划工作计划", "我们计划周末回家。", "我完成了这周的学习计划。"],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "hanzi": "内容",
+          "pinyin": "nèiróng",
+          "pos": "n.",
+          "meaning": "Nội dung",
+          "examples": ["主要内容", "今天会议的内容很多。", "我不知道内容是什么。"],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "hanzi": "改",
+          "pinyin": "gǎi",
+          "pos": "v.",
+          "meaning": "thay đổi; sửa đổi; sửa chữa",
+          "examples": ["改作业", "请你改一下时间。", "这个内容不需要改。"],
+          "notes": [
+            "1. Từghép mởrộng",
+            "改正→ sửa chữa, sửa cho đúng",
+            "修改→ sửa đổi, chỉnh sửa",
+            "改变→ thay đổi",
+            "改进→ cải tiến, cải thiện"
+          ]
+        },
+        {
+          "id": 7,
+          "hanzi": "细心",
+          "pinyin": "xìxīn",
+          "pos": "adj.",
+          "meaning": "cẩn thận; chu đáo",
+          "examples": ["做工作一定要细心。", "细心的她发现了问题。"],
+          "notes": []
+        },
+        {
+          "id": 8,
+          "hanzi": "客户",
+          "pinyin": "kèhù",
+          "pos": "n.",
+          "meaning": "Khách hàng",
+          "examples": ["老客户", "客户很满意。", "他是我们的大客户。"],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "hanzi": "真正",
+          "pinyin": "zhēnzhèng",
+          "pos": "tính từ/phó từ",
+          "meaning": "thật; thực sự",
+          "examples": ["真正目的", "这才是真正的原因。", "我真正明白了这句话。"],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "hanzi": "想法",
+          "pinyin": "xiǎngfǎ",
+          "pos": "n.",
+          "meaning": "ý kiến; ý tưởng",
+          "examples": ["个人想法", "我有一个新的想法。", "我想听一听你的想法。"],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "hanzi": "任务",
+          "pinyin": "rènwù",
+          "pos": "n.",
+          "meaning": "Nhiệm vụ",
+          "examples": ["工作任务", "这个任务有点难。", "我已经完成今天的任务。"],
+          "notes": []
+        },
+        {
+          "id": 12,
+          "hanzi": "及时",
+          "pinyin": "jíshí",
+          "pos": "phó từ/tính từ",
+          "meaning": "kịp thời; đúng lúc",
+          "examples": ["及时处理", "幸好你及时告诉我。", "我们要及时解决问题。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "王一雪",
+          "text": "经理，打扰您一下。市场调查的计划我昨天发到您邮箱了。在内容方面，您觉得有需要改的吗？"
+        },
+        {
+          "speaker": "同事",
+          "text": "行。做调查的时候要细心，注意了解客户真正的想法。"
+        },
+        {
+          "speaker": "同事",
+          "text": "明白了，我会认真准备，按时完成任务。"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "我看过了，写的不错，就是调查的地方只有超市，不太够。"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "嗯，如果遇到什么问题，及时跟我联系。"
+        },
+        {
+          "speaker": "同事",
+          "text": "好的，那我再加一些网店。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "固定格式“在……方面”",
+          "titleVi": "",
+          "examples": [
+            "在内容方面，您觉得有需要改的吗？",
+            "在时间安排方面，你可以再想一想。",
+            "他才来中国两个月，在生活方面，还不太习惯。"
+          ],
+          "pattern": "在……方面",
+          "ruleZh": "",
+          "ruleVi": "TCụm từ cố định “在……方面” được dùng để giới hạn phạm vi hoặc lĩnh vực đang thảo luận.."
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A:你建议我去医院的国际部看病吗？\nB:___。",
+          "answers": ["国际部在价格方面太贵了，我不建议你去"]
+        },
+        {
+          "prompt": "A:为什么现在很多人都喜欢骑电动车？\nB:___。",
+          "answers": ["在出行方面，电动车比汽车方便"]
+        },
+        {
+          "prompt": "A:老师，我儿子最近在学校的表现怎么样？\nB:___。",
+          "answers": ["在学习方面，他在学校很认真"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "除了超市，同事还打算在哪儿进行调查?",
+          "options": ["网店", "大学", "菜市场", "国际公司"],
+          "answer": 0
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "同事交的计划书有什么问题？",
+          "answer": "调查的地点只有超市，不太够。"
+        },
+        {
+          "question": "王一雪建议调查的时候要怎么做？",
+          "answer": "做调查的时候要细心，注意了解客户真正的想法。"
+        }
+      ],
+      "retell": "昨天同事把发到，并请她看看。王一雪觉得，就是同事说她会再加，并认真准备，按时。王一雪建议她做调查的时候要，注意了解，如果遇到什么问题，市场调查的计划王一雪的邮箱内容方面需不需要改调查的地方不太够一些网店完成任务细心客户真正的想法及时跟我联系"
+    },
+    {
+      "id": "khoa-2",
+      "title": "课文2",
+      "vocab": [
+        {
+          "id": 13,
+          "hanzi": "出差",
+          "pinyin": "chūchāi",
+          "pos": "v.",
+          "meaning": "Đi công tác",
+          "examples": ["去中国出差", "爸爸下周去出差。", "经理要出差一段时间。"],
+          "notes": []
+        },
+        {
+          "id": 14,
+          "hanzi": "经验",
+          "pinyin": "jīng yàn",
+          "pos": "n.",
+          "meaning": "Kinh nghiệm",
+          "examples": ["生活经验学习经验", "请问你有相关经验吗？", "我们需要积累工作经验。"],
+          "notes": []
+        },
+        {
+          "id": 15,
+          "hanzi": "采访",
+          "pinyin": "cǎi fǎng",
+          "pos": "v.",
+          "meaning": "Phỏng vấn; phỏng vấn, tác nghiệp",
+          "examples": ["他拒接接受采访。", "随机采访一位观众。"],
+          "notes": []
+        },
+        {
+          "id": 16,
+          "hanzi": "产品",
+          "pinyin": "chǎn pǐn",
+          "pos": "n.",
+          "meaning": "Sản phẩm",
+          "examples": ["这家公司的产品很好用。", "我买了华为新出的电子产品。"],
+          "notes": []
+        },
+        {
+          "id": 17,
+          "hanzi": "看法",
+          "pinyin": "kàn fǎ",
+          "pos": "n.",
+          "meaning": "Quan điểm, cách nhìn nhận",
+          "examples": ["个人看法", "我说说我的看法。", "每个人看法不一样。"],
+          "notes": []
+        },
+        {
+          "id": 18,
+          "hanzi": "提前",
+          "pinyin": "tí qián",
+          "pos": "v.",
+          "meaning": "Trước thời hạn, làm trước",
+          "examples": ["提前出发", "明天可以提前下班。", "提前到达", "记得提前完成作业。"],
+          "notes": []
+        },
+        {
+          "id": 19,
+          "hanzi": "便于",
+          "pinyin": "biàn yú",
+          "pos": "v.",
+          "meaning": "Thuận tiện cho, có lợi cho",
+          "examples": ["便于交流便于保存", "这个包很小，便于旅行。", "空间太小，不便于活动。"],
+          "notes": []
+        },
+        {
+          "id": 20,
+          "hanzi": "既然",
+          "pinyin": "jì rán",
+          "pos": "conj.",
+          "meaning": "Đã… thì…, nếu đã… thì…",
+          "examples": ["既然来了，就坐一会儿吧。", "既然时间不多，我们现在就去吧。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "杨同乐",
+          "text": "杨哥，经理让我下周去上海出差，做市场调查，你有这方面的经验吗？"
+        },
+        {
+          "speaker": "同事",
+          "text": "那你要提前准备好问题，便于和客户交流。"
+        },
+        {
+          "speaker": "同事",
+          "text": "好的，我已经准备了一些问题。"
+        },
+        {
+          "speaker": "杨同乐",
+          "text": "你要去几天？主要调查什么内容？"
+        },
+        {
+          "speaker": "杨同乐",
+          "text": "很好。既然出差时间不长，就要安排好时间，多获得有用的信息。"
+        },
+        {
+          "speaker": "同事",
+          "text": "去四天，打算采访一些客户，了解他们对新产品的看法。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "因果复句“既然……，就……”",
+          "titleVi": "",
+          "examples": [
+            "既然出差时间不长，就要安排好时间，多获得有用的信息。",
+            "既然大家都同意，我们就这么做吧。",
+            "既然你们已经决定了，就不要再改了。",
+            "前一分句说明前提，后一分句说明根据这个前提推出的结论。"
+          ],
+          "pattern": "既然……，就……",
+          "ruleZh": "",
+          "ruleVi": "Vế câu thứ nhất nêu tiền đề, còn vế thứ hai nêu kết luận được suy ra từ tiền đề đó."
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A：老师，我有点儿不舒服。\nB：___，___。",
+          "answers": ["既然不舒服", "就好好休息吧"]
+        },
+        {
+          "prompt": "A：外面下雨了，咱们还出去吗？\nB：___，___。",
+          "answers": ["既然外面下雨了", "咱们就不出去了"]
+        },
+        {
+          "prompt": "A：我觉得这个工作没什么发展机会。\nB：___，___。",
+          "answers": ["既然觉得没发展机会", "就辞职吧"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "同事要去上海做什么？",
+          "options": ["出差", "旅游", "购物", "看朋友"],
+          "answer": 0
+        },
+        {
+          "question": "同事已经准备好什么了？()",
+          "options": ["行李", "新产品", "要问的问题", "给客户的礼物"],
+          "answer": 2
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "同事要调查什么内容？",
+          "answer": "采访一些客户，了解他们对新产品的看法。"
+        },
+        {
+          "question": "杨同乐提了什么建议？",
+          "answer": "提前准备好问题，便于和客户交流。"
+        }
+      ],
+      "retell": ""
+    },
+    {
+      "id": "khoa-3",
+      "title": "课文3",
+      "vocab": [
+        {
+          "id": 21,
+          "hanzi": "谈",
+          "pinyin": "tán",
+          "pos": "v.",
+          "meaning": "Nói chuyện, trò chuyện, bàn bạc",
+          "examples": ["我们正在谈事情。", "我们来谈一谈这个问题。"],
+          "notes": [
+            "谈生意→ bàn chuyện làm ăn, thương lượng kinh doanh",
+            "谈恋爱→ yêu đương, hẹn hò",
+            "谈条件→ bàn điều kiện, thương lượng điều kiện",
+            "谈价格→ bàn giá cả, thương lượng giá",
+            "谈合作→ bàn chuyện hợp tác",
+            "谈话→ nói chuyện, trò chuyện",
+            "谈判→ đàm phán, thương lượng",
+            "谈论→ bàn luận, thảo luận"
+          ]
+        },
+        {
+          "id": 22,
+          "hanzi": "笔",
+          "pinyin": "bǐ",
+          "pos": "m.",
+          "meaning": "dùng cho số tiền, tài khoản tài chính, v.v.",
+          "examples": ["一笔钱一笔账", "我们在谈一笔生意。", "这笔钱是用来治病的。"],
+          "notes": []
+        },
+        {
+          "id": 23,
+          "hanzi": "生意",
+          "pinyin": "shēngyi",
+          "pos": "n.",
+          "meaning": "kinh doanh; thương mại",
+          "examples": ["做生意", "我爸爸是个生意人。", "这家店的生意很好。"],
+          "notes": []
+        },
+        {
+          "id": 24,
+          "hanzi": "困难",
+          "pinyin": "kùnnán",
+          "pos": "danh từ/tính từ",
+          "meaning": "khó khăn; khó",
+          "examples": ["这件事做起来很困难。", "生活中我遇到了一些困难。"],
+          "notes": []
+        },
+        {
+          "id": 25,
+          "hanzi": "优点",
+          "pinyin": "yōudiǎn",
+          "pos": "n.",
+          "meaning": "ưu điểm",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": 26,
+          "hanzi": "缺点",
+          "pinyin": "quēdiǎn",
+          "pos": "n.",
+          "meaning": "nhược điểm; điểm yếu",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": 27,
+          "hanzi": "实际",
+          "pinyin": "shíjì",
+          "pos": "tính từ/danh từ",
+          "meaning": "thực tế; hiện thực",
+          "examples": ["实际上，这件事并不难。", "我们要调查一下实际情况。"],
+          "notes": []
+        },
+        {
+          "id": 28,
+          "hanzi": "效果",
+          "pinyin": "xiàoguǒ",
+          "pos": "n.",
+          "meaning": "kết quả; tác dụng",
+          "examples": ["这个药的效果很明显。", "坚持练习，才会有效果。"],
+          "notes": []
+        },
+        {
+          "id": 29,
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "pos": "n.",
+          "meaning": "Điểm, một chút, giờ",
+          "examples": ["重点难点", "这一点很重要。", "这次会议有三点内容。"],
+          "notes": []
+        },
+        {
+          "id": 30,
+          "hanzi": "一下",
+          "pinyin": "yíxià",
+          "pos": "adv.",
+          "meaning": "đồng loạt; cùng một lúc",
+          "examples": ["听到这个消息，大家⼀下笑了起来。", "⻔⼀开，孩⼦们⼀下跑了出去。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "前段时间，杨同乐的同事谈成了一笔不错的生意。刚开始，这位同事也遇到了一些困难。拿和客户交流来说，虽然她能把产品的优缺点说得很清楚，但实际效果并不理想。杨同乐告诉她，这是因为她介绍的方式都一样。其实，不同年龄、不同性别的客户对产品的关注点是不一样的。",
+        "于是，这位同事又认真地进行了几次市场调查，了解不同客户的想法。后来她在面对不同客户时，能根据他们的情况介绍产品，效果一下就好了很多。"
+      ],
+      "grammar": [
+        {
+          "title": "固定格式“拿……来说”",
+          "titleVi": "",
+          "examples": [
+            "得很清楚，但实际效果并不理想。",
+            "门就能买到想要的东西。",
+            "一般南方人更爱吃米饭。"
+          ],
+          "pattern": "拿……来说",
+          "ruleZh": "",
+          "ruleVi": ""
+        },
+        {
+          "title": "固定格式“拿······来说”",
+          "titleVi": "",
+          "examples": [],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "我很喜欢这个小区。___。（环境）",
+          "answers": ["拿环境来说，这里安静又干净"]
+        },
+        {
+          "prompt": "现在快递的速度很快。___。（网购）",
+          "answers": ["拿网购来说，两三天就能收到东西"]
+        },
+        {
+          "prompt": "我们班同学之间经常互相帮助。___。（学习）",
+          "answers": ["拿学习来说，大家会一起复习功课"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "前段时间，杨同乐的同事怎么了？",
+          "options": ["生病了", "休假了", "当上了经理", "谈成了生意"],
+          "answer": 3
+        },
+        {
+          "question": "同事是通过什么办法解决问题的？",
+          "options": ["找经理帮忙", "做市场调查", "请客户吃饭", "提前准备问题"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "刚开始的时候，同事遇到了什么困难？",
+          "answer": "和顾客沟通产品优缺点实际效果不理想。"
+        },
+        {
+          "question": "后来同事是怎么做的？",
+          "answer": "再次市场调查了解客户想法，根据不同客户的情况介绍产品。"
+        }
+      ],
+      "retell": "前段时间，杨同乐的同事。刚开始，这位同事。拿来说，虽然她能，但实际效果。杨同乐告诉她，这是因为。其实，不同年龄、不同性别的客户。于是，这位同事，了解后来她在面对不同客户时，能，效果谈成了一笔不错的生意也遇到了一些困难和客户交流把产品的优缺点说得很清楚并不理想她介绍的方式都一样对产品的关注点是不一样的又认真地进行了几次市场调查不同客户的想法一下就好了很多"
+    },
+    {
+      "id": "khoa-4",
+      "title": "课文4",
+      "vocab": [
+        {
+          "id": 31,
+          "hanzi": "份",
+          "pinyin": "fèn",
+          "pos": "m.",
+          "meaning": "dùng để chỉ phần, bản, bộ, v.v.",
+          "examples": ["一份工作", "一份礼物", "请给我这份文件。", "帮我加两份米饭。"],
+          "notes": []
+        },
+        {
+          "id": 32,
+          "hanzi": "积累",
+          "pinyin": "jī lěi",
+          "pos": "v.",
+          "meaning": "tích lũy",
+          "examples": ["积累财富", "学习汉语要慢慢积累。", "平时要多积累工作经验。"],
+          "notes": []
+        },
+        {
+          "id": 33,
+          "hanzi": "使",
+          "pinyin": "shǐ",
+          "pos": "v.",
+          "meaning": "gây ra; khiến",
+          "examples": ["使…开心/难过", "学习使我进步。", "运动使人年轻。"],
+          "notes": []
+        },
+        {
+          "id": 34,
+          "hanzi": "进入",
+          "pinyin": "jìnrù",
+          "pos": "v.",
+          "meaning": "Đi vào, bước vào",
+          "examples": ["他今年进入大学学习。", "请不要进入这个房间。"],
+          "notes": []
+        },
+        {
+          "id": 35,
+          "hanzi": "社会",
+          "pinyin": "shèhuì",
+          "pos": "n.",
+          "meaning": "Xã hội",
+          "examples": ["他毕业后进入了社会。", "每个人都离不开社会。"],
+          "notes": []
+        },
+        {
+          "id": 36,
+          "hanzi": "管理",
+          "pinyin": "ɡuǎnlǐ",
+          "pos": "v.",
+          "meaning": "Quản lý",
+          "examples": ["他管理着两家公司。", "要学会管理自己的时间。"],
+          "notes": []
+        },
+        {
+          "id": 37,
+          "hanzi": "基础",
+          "pinyin": "jīchǔ",
+          "pos": "n.",
+          "meaning": "nền tảng",
+          "examples": ["我们要打好基础。", "这是成功的基础。"],
+          "notes": []
+        },
+        {
+          "id": 38,
+          "hanzi": "能力",
+          "pinyin": "nénglì",
+          "pos": "n.",
+          "meaning": "Năng lực, khảnăng",
+          "examples": ["沟通能力工作能力", "他有解决问题的能力。", "要提高自己的学习能力。"],
+          "notes": []
+        },
+        {
+          "id": 39,
+          "hanzi": "今后",
+          "pinyin": "jīnhòu",
+          "pos": "n.",
+          "meaning": "sau này; trong tương lai",
+          "examples": ["今后我要努力学习。", "今后我们要互相帮助。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "有的年轻人经常换工作，总觉得下一份工作会更好。但是，适应新工作往往需要比较长的时间。如果总是换工作，不但很难积累经验，还可能会使自己的发展受到影响。",
+        "我认为，年轻人刚进入社会时，不能只关心工资的高低，更要重视学习。比如，学习课本中没有的专业知识，了解公司的管理方式，学会和同事有效交流，等等。只有把这些基础打好，提高工作能力，今后才会有更好的发展机会。"
+      ],
+      "grammar": [
+        {
+          "title": "兼语句“主语+使+宾语+动词短语”",
+          "titleVi": "",
+          "examples": [
+            "如果总是换工作，可能会使自己的发展受到影响。",
+            "这个新方法使工作变得更加简单了。",
+            "参加这些交流活动使留学生更快适应了大学生活。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "VP nguyên nhân khiến người/vật thay đổi hoặc tạo ra kết quả."
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "和同事多交流___。",
+          "answers": ["使我们更好地完成工作"]
+        },
+        {
+          "prompt": "长时间不休息___。",
+          "answers": ["使人感觉很累"]
+        },
+        {
+          "prompt": "这次市场调查___。",
+          "answers": ["使我们知道了顾客的想法"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "根据课文，为什么有的年轻人经常换工作？",
+          "options": ["工资太低", "工作没意思", "对自己要求高", "觉得下一份工作会更好"],
+          "answer": 3
+        },
+        {
+          "question": "他认为，年轻人刚进入社会时，应该更重视什么？",
+          "options": ["工资", "学习", "休息", "心情"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [],
+      "retell": ""
+    }
+  ],
+  "wordBanks": [
+    {
+      "title": "选词填空（1–5）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["改", "想法", "便于", "打扰", "及时"],
+      "items": [
+        {
+          "prompt": "发现问题以后，我们要___解决。",
+          "answer": "及时"
+        },
+        {
+          "prompt": "不好意思，这么晚还来___您休息。",
+          "answer": "打扰"
+        },
+        {
+          "prompt": "我刚才把家庭地址写错了，可以___一下吗？",
+          "answer": "改"
+        },
+        {
+          "prompt": "他和同事交流了一下，了解了大家的___。",
+          "answer": "想法"
+        },
+        {
+          "prompt": "老师把学习材料放到了网上，___学生们复习。",
+          "answer": "便于"
+        }
+      ]
+    },
+    {
+      "title": "选词填空（6–10）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["一下", "基础", "优点", "效果", "管理"],
+      "items": [
+        {
+          "prompt": "A：听说你最近一直坚持跑步。\nB：是的，我觉得___很好，身体比以前好多了。",
+          "answer": "效果"
+        },
+        {
+          "prompt": "A：经理为什么让小王去做市场调查？\nB：经理说他的___是很会和别人交流。",
+          "answer": "优点"
+        },
+        {
+          "prompt": "A：我想学好中文，有什么建议吗？\nB：刚开始的时候别太着急，先把___打好。",
+          "answer": "基础"
+        },
+        {
+          "prompt": "A：你在大学学的是什么专业？\nB：我学的是酒店___专业，现在在一家酒店工作。",
+          "answer": "管理"
+        },
+        {
+          "prompt": "A：您讲得真好，讲完我___就明白了。谢谢您！\nB：别客气，还有不懂的就来问我。",
+          "answer": "一下"
+        }
+      ]
+    }
+  ],
+  "paragraphFill": {
+    "prompt": [
+      "上周，小张接到经理的任务，",
+      "。她和一些客户交流了一下，",
+      "。有的客户觉得价格有点儿高，有的客户更关心产品好用不好用；昨天，小张按照客户的年龄和性别，写好了调查结果，并交给了经理",
+      "。通过这次调查，她对客户的想法有了更多了解，",
+      "。"
+    ],
+    "options": [
+      "按时完成了任务",
+      "也积累了不少经验",
+      "去几家公司做市场调查了",
+      "了解他们对新产品的看法"
+    ],
+    "answers": [2, 3, 1, 0]
+  },
+  "makeSentences": [
+    {
+      "word": "调查",
+      "hint": "Đặt câu với từ này",
+      "answer": "他正在写调查报告。"
+    },
+    {
+      "word": "能力",
+      "hint": "Đặt câu với từ này",
+      "answer": "他们的工作能力很好。"
+    },
+    {
+      "word": "细心",
+      "hint": "Đặt câu với từ này",
+      "answer": "他是一个细心的小男孩。"
+    }
+  ],
+  "writing": {
+    "titleVi": "Viết (写作)",
+    "prompt": "Một người bạn gần đây rất phiền muộn vì không thích công việc hiện tại và cảm thấy không có cơ hội phát triển. Hãy viết email chia sẻ quan điểm của bạn dựa trên cuộc tranh biện trên, ít nhất 120 chữ."
+  }
+}

@@ -1,0 +1,984 @@
+{
+  "id": 13,
+  "title": "美好的日子",
+  "sections": [
+    {
+      "id": "khoa-1",
+      "title": "课文1",
+      "intro": "六一儿童节，刘明、王一雪带刘小明到北京野生动物园看动物，他们先坐车进入猛兽区。",
+      "vocab": [
+        {
+          "hanzi": "熊",
+          "pinyin": "xióng",
+          "pos": "n",
+          "meaning": "gấu",
+          "examples": ["动物园里有一只熊。", "那只熊正在树林里走路。", "熊和老虎都在这儿呢！"],
+          "notes": ["Cụm từ thường gặp: 熊 / 一只熊 / 看熊"],
+          "id": 1
+        },
+        {
+          "hanzi": "老虎",
+          "pinyin": "lǎohǔ",
+          "pos": "n",
+          "meaning": "hổ, con cọp",
+          "examples": ["这只老虎真大。", "我们在动物园看到了老虎。", "老虎在树林里走来走去。"],
+          "notes": ["Cụm từ thường gặp: 老虎 / 一只老虎 / 看老虎"],
+          "id": 2
+        },
+        {
+          "hanzi": "喊",
+          "pinyin": "hǎn",
+          "pos": "v",
+          "meaning": "hét, la; gọi (người)",
+          "examples": [
+            "不要在图书馆大声喊。",
+            "我喊了你几遍，你都没听见。",
+            "小明兴奋地喊着：“快看！”"
+          ],
+          "notes": ["Cụm từ thường gặp: 喊 / 大声喊 / 喊他的名字"],
+          "id": 3
+        },
+        {
+          "hanzi": "级",
+          "pinyin": "jí",
+          "pos": "m",
+          "meaning": "cấp, bậc (lượng từ)",
+          "examples": ["东北虎是国家一级保护动物。", "他的汉语水平已经到了四级。", "你想考几级？"],
+          "notes": ["Cụm từ thường gặp: 级 / 一级 / 国家一级保护动物"],
+          "id": 4
+        },
+        {
+          "hanzi": "树林",
+          "pinyin": "shùlín",
+          "pos": "n",
+          "meaning": "rừng cây, khu rừng nhỏ",
+          "examples": ["那边有一片树林。", "树林里有很多动物。", "我们在树林里走了很久。"],
+          "notes": ["Cụm từ thường gặp: 树林 / 小树林 / 树林里"],
+          "id": 5
+        },
+        {
+          "hanzi": "景区",
+          "pinyin": "jǐngqū",
+          "pos": "n",
+          "meaning": "khu thắng cảnh, khu du lịch",
+          "examples": [
+            "此处贴图景区→ 旅游景区→ 景区里这个景区很大，也很美。",
+            "景区的车每到一个动物区都会停一会儿。",
+            "节假日去景区的人很多。"
+          ],
+          "notes": [],
+          "id": 6
+        },
+        {
+          "hanzi": "区",
+          "pinyin": "qū",
+          "pos": "n",
+          "meaning": "khu, khu vực",
+          "examples": ["我们先进入了猛兽区。", "这个小区很安静。", "景区分成很多个区。"],
+          "notes": ["Cụm từ thường gặp: 区 / 动物区 / 猛兽区"],
+          "id": 7
+        },
+        {
+          "hanzi": "美",
+          "pinyin": "měi",
+          "pos": "adj",
+          "meaning": "đẹp",
+          "examples": ["这里的风景真美！", "这个景区真大、真美！", "她是一个很美的姑娘。"],
+          "notes": ["Cụm từ thường gặp: 美 / 很美 / 又大又美"],
+          "id": 8
+        },
+        {
+          "hanzi": "节假日",
+          "pinyin": "jiéjiàrì",
+          "pos": "n",
+          "meaning": "ngày lễ và ngày nghỉ",
+          "examples": [
+            "现在是节假日，人很多。",
+            "节假日我常常和家人在一起。",
+            "节假日景区的游客特别多。"
+          ],
+          "notes": ["Cụm từ thường gặp: 节假日 / 在节假日 / 节假日人多"],
+          "id": 9
+        },
+        {
+          "hanzi": "千万",
+          "pinyin": "qiānwàn",
+          "pos": "adv",
+          "meaning": "nhất định (phải), ngàn vạn lần",
+          "examples": [
+            "一会儿千万别跑丢了。",
+            "明天的会很重要，你千万别迟到。",
+            "过马路时千万要小心。"
+          ],
+          "notes": ["Cụm từ thường gặp: 千万 / 千万别 / 千万别忘了"],
+          "id": 10
+        },
+        {
+          "hanzi": "开玩笑",
+          "pinyin": "kāi wánxiào",
+          "pos": "phr",
+          "meaning": "nói đùa, đùa giỡn",
+          "examples": ["我可不是开玩笑呢。", "他爱开玩笑。", "你别开玩笑了，我不相信。"],
+          "notes": ["Cụm từ thường gặp: 开玩笑 / 不是开玩笑 / 别开玩笑了"],
+          "id": 11
+        },
+        {
+          "hanzi": "东北虎",
+          "pinyin": "Dōngběihǔ",
+          "pos": "",
+          "meaning": "hổ Đông Bắc (hổ Siberia)",
+          "examples": [],
+          "notes": [],
+          "id": 12
+        },
+        {
+          "hanzi": "北京野生动物园",
+          "pinyin": "Běijīng Yěshēng Dòngwùyuán",
+          "pos": "",
+          "meaning": "Vườn thú hoang dã Bắc Kinh",
+          "examples": [],
+          "notes": [],
+          "id": 13
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "刘小明",
+          "text": "爸爸、妈妈，快看，熊和老虎都在这儿呢！"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "小明，注意安全，不要一直大喊！"
+        },
+        {
+          "speaker": "刘明",
+          "text": "你们看，那个叫东北虎，是国家一级保护动物。那边树林里还有很多动物呢。"
+        },
+        {
+          "speaker": "刘小明",
+          "text": "咱们都能看到吧？"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "对。景区的车每到一个动物区都会停一会儿，让人们能近距离看看这些动物。"
+        },
+        {
+          "speaker": "刘明",
+          "text": "真不错，这景区真大、真美！我知道北京野生动物园很大，可怎么也没想到这么大！"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "这里有几千只动物呢，能不大吗？现在是节假日，人多。小明，一会儿千万别跑丢了，我可不是开玩笑呢。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Mẫu cố định “怎么都/也+不/没……”",
+          "titleVi": "",
+          "examples": [
+            "我知道北京野生动物园很大，可怎么也没想到这么大！",
+            "她在包里找了半天，怎么都没找到，真奇怪。",
+            "我们想看那只熊猫，在动物园等了两个多小时，可是它怎么都不出来。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Mẫu cố định “怎么都/也+不/没……” biểu thị dù có cố gắng đủ cách cũng không đạt được kết quả nào đó; đôi khi còn dùng để biểu thị sự ngạc nhiên, không ngờ tới."
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A：我一直想买这种茶，去店里买了几次，___。\nB：最近天热，买这种茶的人太多了。",
+          "answers": ["怎么都没买到。"]
+        },
+        {
+          "prompt": "A：我想了半天，___。\nB：你们好长时间没见了，突然想不起来他叫什么也能理解。",
+          "answers": ["怎么也想不起来他叫什么。"]
+        },
+        {
+          "prompt": "A：这道题太难了，我做了好久，___。\nB：是吗？我来试试，看能不能做出来。",
+          "answers": ["怎么也做不出来。"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "王一雪提醒小明：",
+          "options": ["别害怕", "不要吃东西", "看看熊和老虎", "不要总是大喊"],
+          "answer": 3
+        },
+        {
+          "question": "刘明觉得景区怎么样？",
+          "options": ["游客很多", "门票便宜", "又大又美", "饭馆很多"],
+          "answer": 2
+        },
+        {
+          "question": "判断对错：六一儿童节，刘明和王一雪带小明去了北京野生动物园。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 0
+        },
+        {
+          "question": "判断对错：王一雪让小明大声喊。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 1
+        },
+        {
+          "question": "判断对错：景区的车到每个动物区都会停一会儿。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 0
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "小明在北京野生动物园里先看到了什么动物？",
+          "answer": "熊和老虎。"
+        },
+        {
+          "question": "北京野生动物园有多少只动物？",
+          "answer": "有几千只动物。"
+        }
+      ],
+      "retell": "六一儿童（értóng, children）节，刘明、王一雪带儿子刘小明到北京野生动物园游玩。在动物园里，小明兴奋地喊着：“爸爸、妈妈，快看，……！”王一雪让他注意安全，……。刘明说，他们看到的老虎叫……，是国家……。刘明还说，那边树林里……。小明很想看到那些动物，王一雪告诉他，景区的车……都会停一会儿，让人们能近距离……。北京野生动物园很大，刘明说他怎么也没……。王一雪说，这里有……呢。同时，王一雪也提醒小明，节假日人多，千万……。"
+    },
+    {
+      "id": "khoa-2",
+      "title": "课文2",
+      "intro": "在王一飞家，王一飞夫妇邀请白家月、安妮和陈天中过中秋节。",
+      "vocab": [
+        {
+          "hanzi": "月饼",
+          "pinyin": "yuèbǐng",
+          "pos": "n",
+          "meaning": "bánh trung thu",
+          "examples": ["大家快吃月饼吧。", "你就多吃一块月饼吧。", "中秋节人们喜欢吃月饼。"],
+          "notes": ["Cụm từ thường gặp: 月饼 / 吃月饼 / 中秋节吃月饼"],
+          "id": 14
+        },
+        {
+          "hanzi": "葡萄",
+          "pinyin": "pútao",
+          "pos": "n",
+          "meaning": "nho",
+          "examples": ["这儿还有葡萄、西瓜。", "这些葡萄很甜。", "我最喜欢吃葡萄。"],
+          "notes": ["Cụm từ thường gặp: 葡萄 / 吃葡萄 / 葡萄和西瓜"],
+          "id": 15
+        },
+        {
+          "hanzi": "香",
+          "pinyin": "xiāng",
+          "pos": "adj",
+          "meaning": "thơm",
+          "examples": ["这茶闻着真香！", "饭菜很香。", "花园里的花很香。"],
+          "notes": ["Cụm từ thường gặp: 香 / 真香 / 闻着真香"],
+          "id": 16
+        },
+        {
+          "hanzi": "街道",
+          "pinyin": "jiēdào",
+          "pos": "n",
+          "meaning": "đường phố",
+          "examples": ["外面的街道很干净。", "街道上有很多人。", "我家附近的街道很安静。"],
+          "notes": ["Cụm từ thường gặp: 街道 / 外面的街道 / 街道、剧院"],
+          "id": 17
+        },
+        {
+          "hanzi": "剧院",
+          "pinyin": "jùyuàn",
+          "pos": "n",
+          "meaning": "nhà hát",
+          "examples": ["咱们在剧院门口见吧。", "这家剧院很大。", "他们在剧院里看演出。"],
+          "notes": ["Cụm từ thường gặp: 剧院 / 去剧院 / 在剧院看演出"],
+          "id": 18
+        },
+        {
+          "hanzi": "演出",
+          "pinyin": "yǎnchū",
+          "pos": "v",
+          "meaning": "biểu diễn",
+          "examples": ["街道、剧院有很多演出活动。", "今晚有一场演出。", "演出七点开始。"],
+          "notes": ["Cụm từ thường gặp: 演出 / 演出活动 / 看演出"],
+          "id": 19
+        },
+        {
+          "hanzi": "赶",
+          "pinyin": "gǎn",
+          "pos": "v",
+          "meaning": "trùng vào; vừa đúng lúc",
+          "examples": [
+            "中秋节和生日赶在了一块儿。",
+            "他的生日赶在了中秋节。",
+            "今年的节日赶在周末。"
+          ],
+          "notes": ["Cụm từ thường gặp: 赶 / 赶在 / 赶在一块儿"],
+          "id": 20
+        },
+        {
+          "hanzi": "巧",
+          "pinyin": "qiǎo",
+          "pos": "adj",
+          "meaning": "trùng hợp, đúng dịp",
+          "examples": [
+            "真巧，我们在这儿遇到了。",
+            "你来得真巧，我们正要吃饭。",
+            "今天天气不巧，下雨了。"
+          ],
+          "notes": ["Cụm từ thường gặp: 巧 / 真巧 / 太巧了"],
+          "id": 21
+        },
+        {
+          "hanzi": "中秋节",
+          "pinyin": "Zhōngqiūjié",
+          "pos": "",
+          "meaning": "Tết Trung thu",
+          "examples": [],
+          "notes": [],
+          "id": 22
+        },
+        {
+          "hanzi": "加拿大",
+          "pinyin": "Jiānádà",
+          "pos": "",
+          "meaning": "Canada",
+          "examples": [],
+          "notes": [],
+          "id": 23
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "王一飞",
+          "text": "来，大家快吃月饼，这儿还有葡萄、西瓜。"
+        },
+        {
+          "speaker": "杨同乐",
+          "text": "这是今年的新茶，你们也尝尝。"
+        },
+        {
+          "speaker": "陈天中",
+          "text": "好的。这茶闻着真香！"
+        },
+        {
+          "speaker": "白家月",
+          "text": "我还是第一次在中国过中秋节呢。"
+        },
+        {
+          "speaker": "安妮",
+          "text": "我在加拿大时和中国朋友一起过过中秋节。我记得那天，外面的街道、剧院有很多演出活动。"
+        },
+        {
+          "speaker": "王一飞",
+          "text": "在中国，每年中秋节都会举办很多活动，而且这几年一年比一年热闹。对了，家月，今天是李文爷爷的生日，李文来不了了，你就多吃一块月饼吧。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "谢谢，那我就不客气了。"
+        },
+        {
+          "speaker": "杨同乐",
+          "text": "中秋节和生日赶在了一块儿，真巧、真好！中秋节多陪陪家人也是应该的。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Mẫu cố định “一+量词+比+一+量词”",
+          "titleVi": "",
+          "examples": [
+            "在中国，每年中秋节都会举办很多活动，而且这几年一年比一年热闹。",
+            "夏天快到了，天气也一天比一天热。",
+            "这家店里的杯子一个比一个漂亮，我都不知道选哪个了。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Mẫu cố định “一+量词+比+一+量词” dùng để so sánh hai hay nhiều sự vật, nhấn mạnh cái sau hơn cái trước về mức độ. Thường kết hợp với tính từ: “一+量词+比+一+量词+tính từ”. Nghĩa: “càng ngày càng…, cái sau hơn cái trước”."
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A：这儿的衣服怎么样？\nB：很不错，可以说，___漂亮。",
+          "answers": ["一件比一件"]
+        },
+        {
+          "prompt": "A：你那里的天气怎么样？\nB：现在进入冬天了，___。",
+          "answers": ["天气一天比一天冷。"]
+        },
+        {
+          "prompt": "A：他们中文学得怎么样？\nB：不错，感觉___。",
+          "answers": ["一天比一天好。"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "王一飞和杨同乐准备了什么？",
+          "options": [
+            "月饼、葡萄和苹果",
+            "葡萄、西瓜和苹果",
+            "月饼、苹果、西瓜和茶",
+            "月饼、葡萄、西瓜和茶"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "李文为什么没来？",
+          "options": ["在学校学习", "去买水果了", "要给爷爷过生日", "和同事一起过节"],
+          "answer": 2
+        },
+        {
+          "question": "判断对错：这茶是杨同乐准备的今年的新茶。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 0
+        },
+        {
+          "question": "判断对错：白家月是第一次在中国过中秋节。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 0
+        },
+        {
+          "question": "判断对错：李文今天来了。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "白家月以前在中国过过中秋节吗？",
+          "answer": "没有，这是第一次。"
+        },
+        {
+          "question": "在加拿大，安妮和中国朋友过中秋节时那里有什么活动？",
+          "answer": "街道、剧院有很多演出活动。"
+        }
+      ],
+      "retell": ""
+    },
+    {
+      "id": "khoa-3",
+      "title": "课文3",
+      "intro": "中秋节的“反向团圆”",
+      "vocab": [
+        {
+          "hanzi": "之中",
+          "pinyin": "zhīzhōng",
+          "pos": "n",
+          "meaning": "trong, ở giữa",
+          "examples": [
+            "孩子们生活在幸福之中。",
+            "周力是这些人之中的一位。",
+            "他在人群之中找到了朋友。"
+          ],
+          "notes": ["Cụm từ thường gặp: 之中 / 幸福之中 / 生活在幸福之中"],
+          "id": 24
+        },
+        {
+          "hanzi": "铁路",
+          "pinyin": "tiělù",
+          "pos": "n",
+          "meaning": "đường sắt",
+          "examples": ["这条铁路很长。", "他是一名铁路工作人员。", "他负责铁路安全检查。"],
+          "notes": ["Cụm từ thường gặp: 铁路 / 铁路工作 / 铁路安全"],
+          "id": 25
+        },
+        {
+          "hanzi": "人员",
+          "pinyin": "rényuán",
+          "pos": "n",
+          "meaning": "nhân viên",
+          "examples": ["他是公司的工作人员。", "这里的工作人员很热情。", "他是一名铁路工作人员。"],
+          "notes": ["Cụm từ thường gặp: 人员 / 工作人员 / 铁路工作人员"],
+          "id": 26
+        },
+        {
+          "hanzi": "反向",
+          "pinyin": "fǎnxiàng",
+          "pos": "v",
+          "meaning": "ngược chiều, theo hướng ngược lại",
+          "examples": ["这是一次“反向团圆”。", "我们坐了反向的车。", "他们往反向走去了。"],
+          "notes": ["Cụm từ thường gặp: 反向 / 反向团圆 / 反向走"],
+          "id": 27
+        },
+        {
+          "hanzi": "团圆",
+          "pinyin": "tuányuán",
+          "pos": "v",
+          "meaning": "đoàn viên, sum họp",
+          "examples": ["中秋节是团圆的节日。", "全家人在一起团圆。", "大家回家和父母团圆。"],
+          "notes": ["Cụm từ thường gặp: 团圆 / 一家团圆 / 全家团圆"],
+          "id": 28
+        },
+        {
+          "hanzi": "左右",
+          "pinyin": "zuǒyòu",
+          "pos": "n",
+          "meaning": "khoảng, chừng",
+          "examples": [
+            "早上五点左右他们就坐上了高铁。",
+            "我中午十二点左右到。",
+            "他八点左右出门。"
+          ],
+          "notes": ["Cụm từ thường gặp: 左右 / 五点左右 / 十二点左右"],
+          "id": 29
+        },
+        {
+          "hanzi": "大约",
+          "pinyin": "dàyuē",
+          "pos": "adv",
+          "meaning": "khoảng, độ chừng",
+          "examples": ["大约七点就来到了城市。", "昨天我大约十点半才到家。", "会议大约九点开始。"],
+          "notes": ["Cụm từ thường gặp: 大约 / 大约七点 / 大约十点半"],
+          "id": 30
+        },
+        {
+          "hanzi": "烤",
+          "pinyin": "kǎo",
+          "pos": "v",
+          "meaning": "nướng",
+          "examples": ["桌上有烤肉和烤鱼。", "我想吃烤鸭。", "他在家烤了一条鱼。"],
+          "notes": ["Cụm từ thường gặp: 烤 / 烤肉 / 烤鱼"],
+          "id": 31
+        },
+        {
+          "hanzi": "西红柿",
+          "pinyin": "xīhóngshì",
+          "pos": "n",
+          "meaning": "cà chua",
+          "examples": [
+            "此处贴图西红柿→ 西红柿鸡蛋汤→ 买西红柿还有西红柿鸡蛋汤。",
+            "这些西红柿很新鲜。",
+            "我喜欢吃西红柿。"
+          ],
+          "notes": [],
+          "id": 32
+        },
+        {
+          "hanzi": "出现",
+          "pinyin": "chūxiàn",
+          "pos": "v",
+          "meaning": "xuất hiện",
+          "examples": ["父母突然出现在门口。", "妈妈出现在车站出口。", "老虎出现在树林里。"],
+          "notes": ["Cụm từ thường gặp: 出现 / 突然出现 / 出现在车站"],
+          "id": 33
+        }
+      ],
+      "passage": [
+        "中秋节时中国人一般都会回家过节。但是有些人由于工作需要，不能回家，只能一个人留在工作的地方过节。周力就是这些人之中的一位。他是一名铁路工作人员，今年中秋假期，要负责铁路安全检查。",
+        "周力的父母知道儿子这次不能回家后，就决定来一次“反向团圆”。早上五点左右他们就坐上了高铁，大约七点就来到了儿子工作的城市。在儿子家，他们做了一桌儿子爱吃的饭菜，有烤肉、烤鱼、饺子等等，还有西红柿鸡蛋汤。周力下班回家，看到一桌子饭菜和突然出现的父母，他感觉特别幸福。",
+        "这个中秋节，地点变了，但爱没变。"
+      ],
+      "grammar": [
+        {
+          "title": "Dùng “大约”",
+          "titleVi": "“左右” biểu thị số ước chừng",
+          "examples": [
+            "早上五点左右他们就坐上了高铁，大约七点就来到了儿子工作的城市。",
+            "我中午十二点左右到你们学校，和大家一起去食堂吃饭。",
+            "昨天飞机晚点，我晚上大约十点半才到家。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "“大约”“左右” biểu thị số ước chừng, không chính xác. Trong bài này dùng trước hoặc sau từ chỉ thời gian: “大约” đặt trước từ chỉ thời gian, “左右” đặt sau từ chỉ thời gian."
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "咱们___门口见吧，然后一起进去看演出。（剧院）",
+          "answers": ["咱们六点半左右在剧院门口见吧。"]
+        },
+        {
+          "prompt": "这只老虎___。（出现）",
+          "answers": ["晚上八点左右才出现"]
+        },
+        {
+          "prompt": "我们明天晚上___，___。（千万）",
+          "answers": ["七点左右出发", "千万别迟到"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "周力不能回家过中秋节，是因为：",
+          "options": ["不想回家", "工作需要", "没买到车票", "想去外地过节"],
+          "answer": 1
+        },
+        {
+          "question": "中秋节这天，周力的父母为儿子做了什么？",
+          "options": ["买月饼", "打扫卫生", "买了一件上衣", "做了一桌饭菜"],
+          "answer": 3
+        },
+        {
+          "question": "判断对错：周力是一名铁路工作人员。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 0
+        },
+        {
+          "question": "判断对错：周力今年中秋回家过节。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 1
+        },
+        {
+          "question": "判断对错：周力的父母早上坐高铁来到了他工作的城市。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 0
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "“反向团圆”是什么意思？",
+          "answer": "父母去儿子工作的城市团圆。"
+        },
+        {
+          "question": "周力为什么感觉特别幸福？",
+          "answer": "看到一桌饭菜和突然出现的父母。"
+        }
+      ],
+      "retell": "中秋节时中国人一般都……。但是有些人由于……，不能回家，只能一个人……过节。周力就是……。他是……，今年中秋假期，要负责……。周力的父母知道周力……后，就决定来一次……。早上五点左右他们就……，大约七点就来到了……。在儿子家，他们做了一桌……，有……等等，还有……。周力下班回家，看到……，他感觉特别幸福。这个中秋节，地点……，但……。"
+    },
+    {
+      "id": "khoa-4",
+      "title": "课文4",
+      "intro": "节日的美好记忆",
+      "vocab": [
+        {
+          "hanzi": "作为",
+          "pinyin": "zuòwéi",
+          "pos": "prep / v",
+          "meaning": "với tư cách là; coi là",
+          "examples": [
+            "作为父母，他们很关心孩子。",
+            "作为学生，要认真学习。",
+            "作为朋友，我支持你。"
+          ],
+          "notes": ["Cụm từ thường gặp: 作为 / 作为朋友 / 作为一名老师"],
+          "id": 34
+        },
+        {
+          "hanzi": "传统",
+          "pinyin": "chuántǒng",
+          "pos": "adj / n",
+          "meaning": "truyền thống",
+          "examples": ["春节是中国的传统节日。", "这是一个传统习惯。", "中秋节是传统节日。"],
+          "notes": ["Cụm từ thường gặp: 传统 / 传统节日 / 越南传统文化"],
+          "id": 35
+        },
+        {
+          "hanzi": "有着",
+          "pinyin": "yǒuzhe",
+          "pos": "v",
+          "meaning": "có (mang tính…)",
+          "examples": ["这座城市有着三千年历史。", "春节有着特别的意义。", "他有着很好的记忆。"],
+          "notes": ["Cụm từ thường gặp: 有着 / 有着意义 / 有着很长的历史"],
+          "id": 36
+        },
+        {
+          "hanzi": "意义",
+          "pinyin": "yìyì",
+          "pos": "n",
+          "meaning": "ý nghĩa",
+          "examples": ["这个节日很有意义。", "春节有着特别的意义。", "他想知道这件事的意义。"],
+          "notes": ["Cụm từ thường gặp: 意义 / 特别的意义 / 有意义"],
+          "id": 37
+        },
+        {
+          "hanzi": "到来",
+          "pinyin": "dàolái",
+          "pos": "v",
+          "meaning": "đến, đến nơi",
+          "examples": ["春节到来时，人们都回家。", "新年就要到来了。", "夏天快要到来了。"],
+          "notes": ["Cụm từ thường gặp: 到来 / 春节到来 / 节日到来"],
+          "id": 38
+        },
+        {
+          "hanzi": "美食",
+          "pinyin": "měishí",
+          "pos": "n",
+          "meaning": "món ngon, ẩm thực",
+          "examples": ["他们准备了各种美食。", "这里有很多美食。", "中秋节有很多美食。"],
+          "notes": ["Cụm từ thường gặp: 美食 / 准备美食 / 各种美食"],
+          "id": 39
+        },
+        {
+          "hanzi": "年夜饭",
+          "pinyin": "niányèfàn",
+          "pos": "n",
+          "meaning": "bữa cơm tất niên",
+          "examples": ["除夕晚上一家人吃年夜饭。", "年夜饭很丰富。", "我们在奶奶家吃年夜饭。"],
+          "notes": ["Cụm từ thường gặp: 年夜饭 / 吃年夜饭 / 一起吃年夜饭"],
+          "id": 40
+        },
+        {
+          "hanzi": "回忆",
+          "pinyin": "huíyì",
+          "pos": "v",
+          "meaning": "hồi tưởng, nhớ lại",
+          "examples": ["我常常回忆童年。", "他回忆起小时候的事。", "回忆过去让他很开心。"],
+          "notes": ["Cụm từ thường gặp: 回忆 / 回忆童年 / 回忆起小时候"],
+          "id": 41
+        },
+        {
+          "hanzi": "童年",
+          "pinyin": "tóngnián",
+          "pos": "n",
+          "meaning": "tuổi thơ",
+          "examples": [
+            "此处贴图童年→ 美好的童年→ 回忆童年我的童年很快乐。",
+            "每当回忆起童年，我就很开心。",
+            "他在农村度过了童年。"
+          ],
+          "notes": [],
+          "id": 42
+        },
+        {
+          "hanzi": "记忆",
+          "pinyin": "jìyì",
+          "pos": "n",
+          "meaning": "ký ức",
+          "examples": ["这是我美好的记忆。", "他的记忆很好。", "春节有很多美好的记忆。"],
+          "notes": ["Cụm từ thường gặp: 记忆 / 美好的记忆 / 最美好的记忆"],
+          "id": 43
+        },
+        {
+          "hanzi": "已",
+          "pinyin": "yǐ",
+          "pos": "adv",
+          "meaning": "đã",
+          "examples": ["他已在北京生活十年了。", "我已知道这件事了。", "现在已人到中年。"],
+          "notes": ["Cụm từ thường gặp: 已 / 已经 / 已人到中年"],
+          "id": 44
+        },
+        {
+          "hanzi": "中年",
+          "pinyin": "zhōngnián",
+          "pos": "n",
+          "meaning": "trung niên",
+          "examples": ["他已人到中年。", "那位中年人是我的老师。", "中年以后，他更想家了。"],
+          "notes": ["Cụm từ thường gặp: 中年 / 人到中年 / 中年人"],
+          "id": 45
+        },
+        {
+          "hanzi": "仍然",
+          "pinyin": "réngrán",
+          "pos": "adv",
+          "meaning": "vẫn, vẫn còn",
+          "examples": [
+            "春节仍然是我最喜欢的节日。",
+            "他仍然住在老房子里。",
+            "虽然很晚了，他仍然在工作。"
+          ],
+          "notes": ["Cụm từ thường gặp: 仍然 / 仍然喜欢 / 仍然是"],
+          "id": 46
+        },
+        {
+          "hanzi": "兄弟",
+          "pinyin": "xiōngdì",
+          "pos": "n",
+          "meaning": "anh em",
+          "examples": [
+            "此处贴图兄弟→ 兄弟姐妹→ 想念兄弟我有两个兄弟。",
+            "过年时我更想父母、兄弟姐妹。",
+            "他们兄弟俩长得很像。"
+          ],
+          "notes": [],
+          "id": 47
+        },
+        {
+          "hanzi": "元宵节",
+          "pinyin": "Yuánxiāojié",
+          "pos": "",
+          "meaning": "Tết Nguyên tiêu",
+          "examples": [],
+          "notes": [],
+          "id": 48
+        },
+        {
+          "hanzi": "端午节",
+          "pinyin": "Duānwǔjié",
+          "pos": "",
+          "meaning": "Tết Đoan Ngọ",
+          "examples": [],
+          "notes": [],
+          "id": 49
+        },
+        {
+          "hanzi": "除夕",
+          "pinyin": "Chúxī",
+          "pos": "",
+          "meaning": "đêm giao thừa",
+          "examples": [],
+          "notes": [],
+          "id": 50
+        },
+        {
+          "hanzi": "春晚",
+          "pinyin": "Chūnwǎn",
+          "pos": "",
+          "meaning": "Gala mừng xuân (đêm hội xuân)",
+          "examples": [],
+          "notes": [],
+          "id": 51
+        }
+      ],
+      "passage": [
+        "中国有很多节日，比如春节、元宵节、端午节、中秋节等。",
+        "作为一年里最重要的传统节日，春节对中国人来说有着特别的意义。春节到来时，人们不管在哪里，都想回家过年。春节前也最忙，既要收拾房子、打扫卫生，又要准备各种美食。除夕这天晚上，一家人一边吃年夜饭，一边看春晚。零点一到，大家互相祝新年快乐，到处都是幸福的笑声。",
+        "每当回忆起童年，我最美好的记忆很多也发生在过年时。虽然现在已人到中年，离开了家，但是春节仍然是我最喜欢的节日，过年时也更想父母、兄弟姐妹。"
+      ],
+      "grammar": [
+        {
+          "title": "Giới từ “作为”",
+          "titleVi": "",
+          "examples": [],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Giới từ “作为” : “với tư cách là…, coi là…”. biểu thị thân phận của người hoặc tính chất của sự vật. Nó không thể làm thành phần câu độc lập, phải kết hợp với từ ngữ phía sau. （1）作为一年里最重要的传统节日，春节对 中国人来说有着特别的意义。 （2）作为新产品，这个手机不仅样子好看，价格也 不高。 （3）作为好朋友，我们一直互相关心、互相帮助。"
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "作为父母，___。",
+          "answers": ["我们应该多关心孩子"]
+        },
+        {
+          "prompt": "___，我必须请你尝尝北京烤鸭。",
+          "answers": ["作为你的朋友"]
+        },
+        {
+          "prompt": "___，我支持你的决定。",
+          "answers": ["作为你的好朋友"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "下列哪个节日没有提到？",
+          "options": ["春节", "元宵节", "端午节", "六一儿童节"],
+          "answer": 3
+        },
+        {
+          "question": "根据课文，春节到来时，人们会做什么？",
+          "options": ["准备美食", "外出看花", "出去旅游", "照顾孩子"],
+          "answer": 0
+        },
+        {
+          "question": "判断对错：春节是一年里最重要的传统节日。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 0
+        },
+        {
+          "question": "判断对错：除夕晚上，一家人一边吃年夜饭，一边看春晚。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 0
+        },
+        {
+          "question": "判断对错：他现在还住在家里。",
+          "options": ["√ Đúng", "× Sai"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "为什么说春节对中国人来说有着特别的意义？",
+          "answer": "春节是最重要的传统节日，人们都想回家。"
+        },
+        {
+          "question": "春节为什么一直是他最喜欢的节日？",
+          "answer": "最美好的记忆很多在过年时。"
+        }
+      ],
+      "retell": ""
+    }
+  ],
+  "wordBanks": [
+    {
+      "title": "选词填空（1–6）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["仍然", "已", "香", "之中", "有着", "出现"],
+      "items": [
+        {
+          "prompt": "西安也是一座___三千多年历史的城市，欢迎您参观游玩。",
+          "answer": "有着"
+        },
+        {
+          "prompt": "他___在中国生活二十年了，生活习惯和我们没什么不同。",
+          "answer": "已"
+        },
+        {
+          "prompt": "有妈妈细心照顾，孩子们每天都生活在幸福___。",
+          "answer": "之中"
+        },
+        {
+          "prompt": "妈妈终于___在车站出口，孩子们开心极了。",
+          "answer": "出现"
+        },
+        {
+          "prompt": "虽然遇到了很大困难，他___坚持下来了。",
+          "answer": "仍然"
+        },
+        {
+          "prompt": "这是什么咖啡？闻起来真___！",
+          "answer": "香"
+        }
+      ]
+    },
+    {
+      "title": "选词填空（7–12）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["到来", "老虎", "喊", "回忆", "千万", "巧"],
+      "items": [
+        {
+          "prompt": "A：你去的那家动物园有___吗？\nB：有，还有熊、大熊猫等好多种动物呢。",
+          "answer": "老虎"
+        },
+        {
+          "prompt": "A：虽然离开家已四十年，但我还会经常___起小时候在家时的生活。\nB：我也是，年龄越大越想家。",
+          "answer": "回忆"
+        },
+        {
+          "prompt": "A：明天的活动你们一定要来，___别忘了。\nB：好的，放心吧，我们会来的。",
+          "answer": "千万"
+        },
+        {
+          "prompt": "A：我刚才___了你几遍，你都没看我。\nB：对不起，我戴着耳机呢，没听见。",
+          "answer": "喊"
+        },
+        {
+          "prompt": "A：没想到咱们在机场遇见了，真是太___了。我去北京，你呢？\nB：是啊，我也去北京出差。",
+          "answer": "巧"
+        },
+        {
+          "prompt": "A：小雨，你的生日快到了。生日___时，你想要什么礼物？\nB：我想要一个大蛋糕。",
+          "answer": "到来"
+        }
+      ]
+    }
+  ],
+  "paragraphFill": {
+    "prompt": [
+      "冬冬从小到大都喜欢过节，特别是春节和元宵节。",
+      "，是因为可以吃到很多好吃的。长大后，",
+      "，去外地上大学、工作。平时大家很忙，",
+      "，但一到重要节日，在外地的兄弟姐妹就都回来了，和父母一起过节。",
+      "，特别热闹，也特别开心。"
+    ],
+    "options": ["兄弟姐妹都离开了家", "很难见面", "小时候喜欢过节", "一家人聚在一起"],
+    "answers": [2, 0, 1, 3]
+  },
+  "makeSentences": [
+    {
+      "word": "剧院",
+      "hint": "Đặt câu với từ này",
+      "answer": "我们昨天晚上去剧院看了一场演出。"
+    },
+    {
+      "word": "景区",
+      "hint": "Đặt câu với từ này",
+      "answer": "这个景区的风景很美，节假日游客很多。"
+    },
+    {
+      "word": "节假日",
+      "hint": "Đặt câu với từ này",
+      "answer": "节假日我常常和朋友一起出去玩。"
+    }
+  ],
+  "speaking": {
+    "titleVi": "小组讨论",
+    "prompt": "三至四人一组，每人介绍一个你最喜欢的节日，说说为什么喜欢，过节时你都会做什么 ，等等。讨论后，每人再向大家介绍小组中另一位同学最喜欢的节日。 Làm việc theo nhóm 3–4 người, mỗi người giới thiệu một ngày lễ mình thích nhất, nói vì sao thích, khi đón lễ bạn thường làm gì, v.v. Sau khi thảo luận, mỗi người giới thiệu với cả lớp ngày lễ yêu thích nhất của một bạn khác trong nhóm. 提示· 介绍自己 我最喜欢的节日是……，因为……。 过节时，我会…… 提示· 介绍同学 我的同学最喜欢……，因为……。过 节时，他/她会……"
+  },
+  "writing": {
+    "titleVi": "Viết (写作)",
+    "prompt": "在你的国家，你最喜欢过什么节？请写一篇短文，说说过节时发生的故事，不少 于140字。 可以用到的词语和语法 景区、节假日、剧院、中秋节、美食、回忆 怎么都/也+不/没…… 一+量词+比+一+量词 大约/左右 作为"
+  }
+}

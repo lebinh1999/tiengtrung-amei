@@ -1,0 +1,757 @@
+{
+  "id": 8,
+  "title": "该放松时就放松",
+  "sections": [
+    {
+      "id": "khoa-1",
+      "title": "课文1",
+      "vocab": [
+        {
+          "id": 1,
+          "hanzi": "紧张",
+          "pinyin": "jǐnzhāng",
+          "pos": "tính từ",
+          "meaning": "căng thẳng; hồi hộp; khan hiếm",
+          "examples": ["心情紧张", "他心里很紧张。", "比赛时大家都很紧张。"],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "hanzi": "放松",
+          "pinyin": "fàngsōng",
+          "pos": "động từ",
+          "meaning": "thư giãn",
+          "examples": ["放松身心", "听听音乐放松一下。", "周末可以好好放松。"],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "hanzi": "呀",
+          "pinyin": "yā",
+          "pos": "thán từ",
+          "meaning": "ồ; chà",
+          "examples": ["好漂亮呀", "花儿真美呀。", "快来看看呀。"],
+          "notes": []
+        },
+        {
+          "id": 4,
+          "hanzi": "不管",
+          "pinyin": "bùguǎn",
+          "pos": "liên từ",
+          "meaning": "bất kể; dù",
+          "examples": ["不管多忙都要休息。", "不管下不下雨我们都去。"],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "hanzi": "郊区",
+          "pinyin": "jiāoqū",
+          "pos": "danh từ",
+          "meaning": "vùng ngoại ô",
+          "examples": ["我家住在郊区。", "他明天开车去郊区。"],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "hanzi": "游玩",
+          "pinyin": "yóuwán",
+          "pos": "động từ",
+          "meaning": "đi tham quan",
+          "examples": ["朋友们假期去中国游玩。", "很多游客在这里游玩。"],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "hanzi": "主意",
+          "pinyin": "zhǔyi",
+          "pos": "danh từ",
+          "meaning": "ý tưởng",
+          "examples": ["坏主意、好主意", "我想到一个主意。", "你有什么好主意？"],
+          "notes": []
+        },
+        {
+          "id": 8,
+          "hanzi": "外出",
+          "pinyin": "wàichū",
+          "pos": "động từ",
+          "meaning": "ra ngoài",
+          "examples": ["明天他要外出。", "下雨不便于外出。"],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "hanzi": "戴",
+          "pinyin": "dài",
+          "pos": "động từ",
+          "meaning": "đeo; đội; mặc",
+          "examples": ["戴手套戴帽子", "天冷了，出门要戴围巾。", "他戴着一副眼镜。"],
+          "notes": [
+            "Từngữmởrộng:",
+            "戴眼镜— đeo kính",
+            "戴帽子— đội mũ",
+            "戴口罩— đeo khẩu trang",
+            "戴手表— đeo đồng hồ",
+            "戴耳环— đeo hoa tai"
+          ]
+        },
+        {
+          "id": 10,
+          "hanzi": "帽子",
+          "pinyin": "màozi",
+          "pos": "danh từ",
+          "meaning": "mũ",
+          "examples": ["戴帽子", "他买了一顶新帽子。", "你的帽子真好看。"],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "hanzi": "长城",
+          "pinyin": "Chánɡchénɡ",
+          "pos": "tên riêng",
+          "meaning": "Vạn Lý Trường Thành",
+          "examples": ["长城是中国著名的景点。", "万里长城真是一个伟大的建筑！"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "白家月",
+          "text": "郊区怎么样？"
+        },
+        {
+          "speaker": "安妮",
+          "text": "家月，最近学习太紧张了，咱们明天出去放松放松吧。"
+        },
+        {
+          "speaker": "安妮",
+          "text": "天中说，下周王老师要带咱们去郊区游玩呢。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "呀，正好我也想出去呢。咱们去哪儿好呢？"
+        },
+        {
+          "speaker": "白家月",
+          "text": "是吗？那咱们明天去爬长城吧，不是说“不到长城非好汉”吗？"
+        },
+        {
+          "speaker": "安妮",
+          "text": "不管去哪儿，能放松的地方都行。"
+        },
+        {
+          "speaker": "安妮",
+          "text": "好主意！不过明天是个大晴天，外出记得戴帽子。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "条件复句“不管……，都/也……”",
+          "titleVi": "Câu phức",
+          "examples": [
+            "不管去哪儿，能放松的地方都行。",
+            "不管有什么想法，你都要说出来，让我们知道。",
+            "不管遇到多大困难，我们也要坚持，最后一定能完成任务。",
+            "不管+条件/情况/变化，（主语）+都/也+结果。"
+          ],
+          "pattern": "不管……，都/也……",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A：这个房子不太大，你还租吗？\nB：不管这个房子大还是小，我___，因为这里离我的公司最近。",
+          "answers": ["都要租"]
+        },
+        {
+          "prompt": "A：外边雨特别大，你们还去看电影吗？\nB：票都买了，所以___，我们都___。",
+          "answers": ["不管雨下得多大", "要去"]
+        },
+        {
+          "prompt": "A：时间不早了，你还要回家吃晚饭吗？\nB：___，___。",
+          "answers": ["不管时间多晚", "我都要回家吃晚饭"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "安妮想外出放松一下，白家月呢？",
+          "options": ["没时间出去", "想在家复习", "有别的计划", "正好也想出去"],
+          "answer": 3
+        },
+        {
+          "question": "安妮和白家月最后决定去哪里？",
+          "options": ["郊区", "长城", "世界公园", "首都机场"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "安妮为什么想出去放松放松？",
+          "answer": "她最近学习太紧张了。"
+        },
+        {
+          "question": "安妮觉得白家月提的爬长城的建议怎么样？",
+          "answer": "安妮觉得是个好主意。"
+        }
+      ],
+      "retell": "安妮最近学习，于是她给白家月打电话，想。去哪儿好呢？安妮觉得都行。白家月问，安妮告诉白家月，陈天中说下周王老师要带他们。白家月又建议去，安妮觉得这是个，并提醒白家月，明天外出记得太紧张了明天出去放松放松能放松的地方郊区怎么样去郊区游玩爬长城好主意是个大晴天戴帽子"
+    },
+    {
+      "id": "khoa-2",
+      "title": "课文2",
+      "vocab": [
+        {
+          "id": 12,
+          "hanzi": "项目",
+          "pinyin": "xiàngmù",
+          "pos": "danh từ",
+          "meaning": "dựán, hạng mục",
+          "examples": ["这个项目很重要。", "我报名参加了这个项目。"],
+          "notes": []
+        },
+        {
+          "id": 13,
+          "hanzi": "加班",
+          "pinyin": "jiābān",
+          "pos": "động từ",
+          "meaning": "tăng ca",
+          "examples": ["在公司加班", "他今天要加班。", "周末不用加班。"],
+          "notes": []
+        },
+        {
+          "id": 14,
+          "hanzi": "熬夜",
+          "pinyin": "áoyè",
+          "pos": "động từ",
+          "meaning": "stay up late",
+          "examples": ["熬夜工作", "昨晚我又熬夜了。", "熬夜对身体不好。"],
+          "notes": []
+        },
+        {
+          "id": 15,
+          "hanzi": "否则",
+          "pinyin": "fǒuzé",
+          "pos": "liên từ",
+          "meaning": "nếu không thì",
+          "examples": ["否则，后果自负。", "你快点，否则要迟到了。"],
+          "notes": []
+        },
+        {
+          "id": 16,
+          "hanzi": "失去",
+          "pinyin": "shīqù",
+          "pos": "động từ",
+          "meaning": "mất; đánh mất",
+          "examples": ["他失去了信心。", "不要失去这次机会。"],
+          "notes": [
+            "Từngữmởrộng:",
+            "失去机会— mất cơ hội",
+            "失去信心— mất niềm tin / mất tựtin",
+            "失去工作— mất việc",
+            "失去朋友— mất một người bạn",
+            "失去自由— mất tựdo"
+          ]
+        },
+        {
+          "id": 17,
+          "hanzi": "值得",
+          "pinyin": "zhídé",
+          "pos": "động từ",
+          "meaning": "đáng; có giá trị",
+          "examples": ["这件事值得学习。", "这部电影值得看一下。"],
+          "notes": []
+        },
+        {
+          "id": 18,
+          "hanzi": "暂停",
+          "pinyin": "zàntíng",
+          "pos": "động từ",
+          "meaning": "tạm dừng; đình chỉ",
+          "examples": ["比赛暂停", "请暂停播放。", "请暂停一下。"],
+          "notes": []
+        },
+        {
+          "id": 19,
+          "hanzi": "之后",
+          "pinyin": "zhīhòu",
+          "pos": "danh từ",
+          "meaning": "sau",
+          "examples": ["毕业之后我去了北京。", "吃完饭之后我们去散步。"],
+          "notes": []
+        },
+        {
+          "id": 20,
+          "hanzi": "风景",
+          "pinyin": "fēngjǐng",
+          "pos": "danh từ",
+          "meaning": "phong cảnh",
+          "examples": ["这里的风景很美。", "我们在海边看风景。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "李文",
+          "text": "是啊，后来我就不接那么多项目了。我发现暂停下来、好好休息之后，我能把工作做得更快更好。"
+        },
+        {
+          "speaker": "杨同乐",
+          "text": "同乐哥，你们平时工作忙吗？"
+        },
+        {
+          "speaker": "杨同乐",
+          "text": "挺忙的。以前我总觉得年轻时要多学多干，所以参加了公司里的很多项目，经常加班、熬夜，身体也亮起了红灯。"
+        },
+        {
+          "speaker": "李文",
+          "text": "对，该工作时就工作，该放松时就要放松。"
+        },
+        {
+          "speaker": "李文",
+          "text": "还是别给自己太大压力，否则，失去健康就不值得了。"
+        },
+        {
+          "speaker": "杨同乐",
+          "text": "是的，现在我周末常来郊区，在好山好水好风景中放松自己。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "假设复句“……，否则……”",
+          "titleVi": "",
+          "examples": [
+            "还是别给自己太大压力，否则，失去健康就不值得了。",
+            "今晚早点儿睡吧，否则明天早上起不来，又该迟到了。",
+            "吃不完的菜要放进冰箱，否则很容易坏。",
+            "前一分句提出要求、建议或条件，后一分句说明如果前一分句的情况没能实现会导致的后果。"
+          ],
+          "pattern": "……，否则……",
+          "ruleZh": "",
+          "ruleVi": "Vế câu thứ nhất đưa ra yêu cầu, đề nghị hoặc điều kiện; vế câu thứ hai giải thích hậu quả sẽ xảy ra nếu tình huống ở vế thứ nhất không được thực hiện."
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A：妈妈，我不想吃药。\nB：快吃吧，否则___。",
+          "answers": ["你的病很难好"]
+        },
+        {
+          "prompt": "A：你们一定要今天下午出发吗？\nB：对，___。",
+          "answers": ["否则就赶不上火车了"]
+        },
+        {
+          "prompt": "A：咱们吃完饭就出去跑步吧。\nB：刚吃完饭应该先休息半小时再运动，___。",
+          "answers": ["否则身体会不舒服"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "杨同乐以前工作怎么样？",
+          "options": ["经常加班", "经常出差", "总是迟到", "压力不大"],
+          "answer": 0
+        },
+        {
+          "question": "杨同乐周末来郊区是为了什么？",
+          "options": ["种树", "做调查", "放松自己", "参加活动"],
+          "answer": 2
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "杨同乐以前为什么经常加班、熬夜？",
+          "answer": "杨同乐觉得年轻时要多学多干。"
+        },
+        {
+          "question": "李文为什么说别给自己太大压力？",
+          "answer": "因为失去健康就不值得了。"
+        }
+      ],
+      "retell": ""
+    },
+    {
+      "id": "khoa-3",
+      "title": "课文3",
+      "vocab": [
+        {
+          "id": 21,
+          "hanzi": "效率",
+          "pinyin": "xiàolǜ",
+          "pos": "danh từ",
+          "meaning": "hiệu suất",
+          "examples": ["学习效率", "做事要重视效率。", "我们要提高工作效率。"],
+          "notes": []
+        },
+        {
+          "id": 22,
+          "hanzi": "下降",
+          "pinyin": "xiàjiàng",
+          "pos": "động từ",
+          "meaning": "giảm; đi xuống",
+          "examples": ["明天气温会下降。", "这次考试，我的成绩下降了。"],
+          "notes": []
+        },
+        {
+          "id": 23,
+          "hanzi": "相比",
+          "pinyin": "xiāngbǐ",
+          "pos": "động từ",
+          "meaning": "so sánh",
+          "examples": ["相比从前，他长高了不少。", "和学英语相比，我更喜欢学汉语。"],
+          "notes": []
+        },
+        {
+          "id": 24,
+          "hanzi": "因此",
+          "pinyin": "yīncǐ",
+          "pos": "liên từ",
+          "meaning": "vì vậy",
+          "examples": ["快要迟到了，因此我们打车去学校。", "外面天气不好，因此今天不出门。"],
+          "notes": []
+        },
+        {
+          "id": 25,
+          "hanzi": "提醒",
+          "pinyin": "tíxǐnɡ",
+          "pos": "động từ",
+          "meaning": "nhắc nhở",
+          "examples": ["记得提醒我明天早起。", "老师提醒我们认真写字。"],
+          "notes": []
+        },
+        {
+          "id": 26,
+          "hanzi": "与",
+          "pinyin": "yǔ",
+          "pos": "giới từ/liên từ",
+          "meaning": "với; và",
+          "examples": ["人类与大自然和谐相处。", "健康与工作一样重要。", "和、跟"],
+          "notes": []
+        },
+        {
+          "id": 27,
+          "hanzi": "大自然",
+          "pinyin": "dàzìrán",
+          "pos": "danh từ",
+          "meaning": "thiên nhiên",
+          "examples": ["我们要爱护大自然。", "人类也是大自然一部分。"],
+          "notes": []
+        },
+        {
+          "id": 28,
+          "hanzi": "美丽",
+          "pinyin": "měilì",
+          "pos": "tính từ",
+          "meaning": "đẹp",
+          "examples": ["她这是个美丽的女孩！", "花园里有很多美丽的花。"],
+          "notes": []
+        },
+        {
+          "id": 29,
+          "hanzi": "景色",
+          "pinyin": "jǐngsè",
+          "pos": "danh từ",
+          "meaning": "phong cảnh",
+          "examples": ["山上的景色很好看。", "我很喜欢这里的景色。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "以前杨同乐总觉得自己年轻，就应该多学多干、积累经验。很多年轻人和他想法一样。但是，由于工作紧张，他们经常加班、熬夜，休息不够，结果工作效率下降，健康也受到了影响。",
+        "现在越来越多的人认识到，跟一直加班相比，休息好了再工作，效率更高。因此，很多人开始做出改变，提醒自己减轻压力、多多放松。比如，杨同乐周末时或者与朋友们去郊区游玩，在大自然美丽的景色中好好放松自己；或者就在家里安安静静地看看书。休息好了，再回去上班时，心情愉快，工作效率也更高。"
+      ],
+      "grammar": [
+        {
+          "title": "比较句“跟……相比”",
+          "titleVi": "",
+          "examples": [
+            "跟一直加班相比，休息好了再工作，效率更高。",
+            "跟读研究生相比，我更想直接工作。",
+            "跟用现金相比，手机支付更方便些。",
+            "太正式的场合中使用。在书面语、正式的场合中多用“与”。"
+          ],
+          "pattern": "跟……相比",
+          "ruleZh": "",
+          "ruleVi": "khẩu ngữ và các tình huống không trang trọng. Trong văn viết và những tình huống trang trọng, “与” được dùng phổ biến hơn."
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "跟在家里看电视相比，___。（大自然）",
+          "answers": ["大自然更好玩"]
+        },
+        {
+          "prompt": "___，我更爱读和历史有关的书。（法律）",
+          "answers": ["跟法律方面的书相比"]
+        },
+        {
+          "prompt": "___相比，第一份工作更重要的是积累经验。（工资）",
+          "answers": ["跟高工资"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "根据课文，经常加班、熬夜会怎么样？",
+          "options": ["工作效率变高", "学习成绩提高", "心情变得很差", "健康受到影响"],
+          "answer": 3
+        },
+        {
+          "question": "周末好好休息，给杨同乐带来了什么变化？",
+          "options": ["工作少了", "朋友多了", "心情更差", "工作效率更高"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "跟一直加班相比，现在人们认识到，怎样才能效率更高？",
+          "answer": "休息好了再工作，效率更高。"
+        },
+        {
+          "question": "现在杨同乐周末时一般会怎样放松自己？",
+          "answer": "与朋友们去郊区游玩，或者在家里安安静静地看看书。"
+        }
+      ],
+      "retell": "以前杨同乐总觉得，就应该、积累经验。很多年轻人。但是，由于，他们经常休息不够，结果，健康也。现在越来越多的人认识到，跟相比，休息好了更高。因此，很多人开始，提醒自己。比如，杨同乐周末时或者，在中好好放松自己；或者就在家里。休息好了，再时，心情也更高。自己年轻多学多干和他想法一样工作紧张加班、熬夜工作效率下降受到了影响一直加班再工作效率做出改变减轻压力、多多放松与朋友们去郊区游玩大自然美丽的景色安安静静地看看书回去上班愉快工作效率"
+    },
+    {
+      "id": "khoa-4",
+      "title": "课文4",
+      "vocab": [
+        {
+          "id": 30,
+          "hanzi": "首都",
+          "pinyin": "shǒudū",
+          "pos": "danh từ",
+          "meaning": "thủ đô",
+          "examples": ["国家首都", "北京是中国的首都。", "我们要去首都玩。"],
+          "notes": []
+        },
+        {
+          "id": 31,
+          "hanzi": "市区",
+          "pinyin": "shìqū",
+          "pos": "danh từ",
+          "meaning": "khu đô thị",
+          "examples": ["首都的市区很热闹。", "爸爸开车进入市区。"],
+          "notes": []
+        },
+        {
+          "id": 32,
+          "hanzi": "眼前",
+          "pinyin": "yǎnqián",
+          "pos": "danh từ",
+          "meaning": "ngay trước mắt",
+          "examples": ["美丽的景色就在眼前。", "眼前最重要的事就是学好汉语。"],
+          "notes": []
+        },
+        {
+          "id": 33,
+          "hanzi": "美景",
+          "pinyin": "měijǐng",
+          "pos": "danh từ",
+          "meaning": "phong cảnh đẹp",
+          "examples": ["我们一起去看美景。", "山间有许多美景。"],
+          "notes": []
+        },
+        {
+          "id": 34,
+          "hanzi": "参观",
+          "pinyin": "cānguān",
+          "pos": "động từ",
+          "meaning": "tham quan",
+          "examples": ["我们参观博物馆。", "你们想去哪里参观？"],
+          "notes": []
+        },
+        {
+          "id": 35,
+          "hanzi": "景点",
+          "pinyin": "jǐngdiǎn",
+          "pos": "danh từ",
+          "meaning": "địa điểm tham quan",
+          "examples": ["长城是北京的著名景点。", "这个景点很不错，大家来这里参观。"],
+          "notes": []
+        },
+        {
+          "id": 36,
+          "hanzi": "交通",
+          "pinyin": "jiāotōng",
+          "pos": "danh từ",
+          "meaning": "giao thông",
+          "examples": ["我们要遵守交通规则。", "这个城市的交通很便利。"],
+          "notes": []
+        },
+        {
+          "id": 37,
+          "hanzi": "乘坐",
+          "pinyin": "chénɡzuò",
+          "pos": "động từ",
+          "meaning": "đi; ngồi (phương tiện)",
+          "examples": ["他乘坐公交车回家。", "游客乘坐地铁来这里参观。"],
+          "notes": []
+        },
+        {
+          "id": 38,
+          "hanzi": "十分",
+          "pinyin": "shífēn",
+          "pos": "trạng từ",
+          "meaning": "rất",
+          "examples": ["十分开心", "我十分喜欢画画。", "花儿十分漂亮。"],
+          "notes": []
+        },
+        {
+          "id": 39,
+          "hanzi": "实际上",
+          "pinyin": "shíjìshàng",
+          "pos": "trạng từ",
+          "meaning": "trên thực tế",
+          "examples": ["我以为这道题很难，实际上很简单。", "他看起来很忙，实际上他没什么事。"],
+          "notes": []
+        },
+        {
+          "id": 40,
+          "hanzi": "故宫",
+          "pinyin": "Gùɡōnɡ",
+          "pos": "",
+          "meaning": "Cố Cung (ở Bắc Kinh)",
+          "examples": ["故宫在北京，是很有名的景点。", "很多游客来到首都，都想去参观故宫。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "一到周末，很多人都喜欢外出游玩。你一般去哪里呢？",
+        "我生活在中国的首都——北京。在北京，周末的时候，有人会在市区公园走走，看看眼前的美景；有人喜欢去参观长城、故宫等有名的景点，放松心情的同时，也能了解历史文化。",
+        "北京交通很方便，所以我和家人更爱乘坐公交车去郊区，偶尔也会自己开车。郊区有山有水，还有很多农家乐，吃、玩、住都十分方便。",
+        "在我看来，不管去哪里玩，实际上都是为了放松。也可以说，只要能放松，去哪儿都合适。"
+      ],
+      "grammar": [
+        {
+          "title": "固定短语“有A有B”",
+          "titleVi": "",
+          "examples": [
+            "郊区有山有水，还有很多农家乐。",
+            "超市里的苹果有大有小，有红有绿，看起来都非常好吃。",
+            "春天，公园里到处都是人，有男有女，有大人有孩子，特别热闹。",
+            "一般意义相关、相近或相对。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "小花园里___，非常漂亮。",
+          "answers": ["有红花有绿树"]
+        },
+        {
+          "prompt": "他们在一起___，特别开心。",
+          "answers": ["有说有笑"]
+        },
+        {
+          "prompt": "每个人的生活都不是一直顺顺利利的，总是___。",
+          "answers": ["有苦有甜"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "根据课文，周末的时候，很多人都喜欢做什么？",
+          "options": ["外出游玩", "在家看书", "去商场购物", "去公司加班"],
+          "answer": 0
+        },
+        {
+          "question": "他和家人为什么喜欢坐公交车去郊区？",
+          "options": ["公交车快", "公交车人少", "可以看风景", "北京交通方便"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [],
+      "retell": ""
+    }
+  ],
+  "wordBanks": [
+    {
+      "title": "选词填空（1–5）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["戴", "主意", "乘坐", "提醒", "紧张"],
+      "items": [
+        {
+          "prompt": "从北京___高铁去上海，四五个小时就能到，特别快。",
+          "answer": "乘坐"
+        },
+        {
+          "prompt": "下雨天妈妈总是___我，出门时别忘了带雨伞。",
+          "answer": "提醒"
+        },
+        {
+          "prompt": "夏天比较热，出汗多，所以我一般不___手表。",
+          "answer": "戴"
+        },
+        {
+          "prompt": "他今天是第一次参加比赛，所以十分___。",
+          "answer": "紧张"
+        },
+        {
+          "prompt": "大家正不知道怎么办时，小文想出了一个好___，这个难题马上就解决了。",
+          "answer": "主意"
+        }
+      ]
+    },
+    {
+      "title": "选词填空（6–10）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["风景", "下降", "否则", "景点", "实际上"],
+      "items": [
+        {
+          "prompt": "A：明天有什么安排？\nB：明天就安排了一个___——八达岭（Bādálǐng）长城。因为有些远，需要坐高铁去。",
+          "answer": "景点"
+        },
+        {
+          "prompt": "A：八达岭长城的___太美了，我很喜欢。你以前来过吗？\nB：来过，这是我第三次来了。",
+          "answer": "风景"
+        },
+        {
+          "prompt": "A：你怎么了？感觉这段时间你的工作效率___了。\nB：可能是因为最近晚上睡不着，休息不好。",
+          "answer": "下降"
+        },
+        {
+          "prompt": "A：这道菜看着不太好吃，我不想吃。\nB：___挺好吃的，你尝尝。",
+          "answer": "实际上"
+        },
+        {
+          "prompt": "A：我刚收到通知，今天下午要停水。\nB：那咱们赶快多接点儿水，___做不了饭了。",
+          "answer": "否则"
+        }
+      ]
+    }
+  ],
+  "paragraphFill": {
+    "prompt": [
+      "工作或学习时间长了就要休息一会儿，",
+      "。我以前在学校读书时，很长一段时间里，除了上课，就是在图书馆学习，",
+      "。结果是不仅学习效果不好，",
+      "。后来，我开始注意锻炼身体，",
+      "，学习效率也提高了。"
+    ],
+    "options": ["累了就休息", "这样效率才高", "还经常感冒", "中午也不按时吃饭"],
+    "answers": [1, 3, 2, 0]
+  },
+  "makeSentences": [
+    {
+      "word": "市区",
+      "hint": "Đặt câu với từ này",
+      "answer": "我家离市区不远。"
+    },
+    {
+      "word": "景色",
+      "hint": "Đặt câu với từ này",
+      "answer": "这里的景色十分美丽。"
+    },
+    {
+      "word": "交通",
+      "hint": "Đặt câu với từ này",
+      "answer": "这座城市的交通很方便。"
+    }
+  ],
+  "writing": {
+    "titleVi": "Viết (写作)",
+    "prompt": "Bạn đã từng đến những địa điểm nào để tham quan? Hãy chọn nơi để lại ấn tượng sâu sắc nhất với bạn và miêu tả cách bạn đến đó, phong cảnh bạn nhìn thấy, v.v. Bài viết tối thiểu 120 chữ Hán."
+  }
+}

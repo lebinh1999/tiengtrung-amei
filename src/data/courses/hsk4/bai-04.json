@@ -1,0 +1,834 @@
+{
+  "id": 4,
+  "title": "很高兴能帮到你",
+  "sections": [
+    {
+      "id": "khoa-1",
+      "title": "课文1",
+      "vocab": [
+        {
+          "id": 1,
+          "hanzi": "啊",
+          "pinyin": "ā",
+          "pos": "thán từ",
+          "meaning": "à; ồ",
+          "examples": ["啊，今天天气很好！", "啊，他汉语说得不错！"],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "hanzi": "停",
+          "pinyin": "tíng",
+          "pos": "động từ",
+          "meaning": "dừng; đỗ xe",
+          "examples": ["他的车停在楼下。", "雨停了，我们可以出门。"],
+          "notes": [
+            "Các từ/cụm từmởrộng:",
+            "停车— tíng chē — đỗxe",
+            "停车场— tíngchēchǎng — bãi đỗxe",
+            "停下来— tíng xiàlái — dừng lại",
+            "停止— tíngzhǐ — dừng, ngừng",
+            "停电— tíng diàn — mất điện"
+          ]
+        },
+        {
+          "id": 3,
+          "hanzi": "交",
+          "pinyin": "jiāo",
+          "pos": "động từ",
+          "meaning": "giao; nộp",
+          "examples": ["他把书交给我。", "她交了电话费。"],
+          "notes": [
+            "Các từ/cụm từmởrộng:",
+            "交作业— jiāo zuòyè — nộp bài tập",
+            "交材料— jiāo cáiliào — nộp tài liệu/hồsơ",
+            "交给— jiāo gěi — giao cho, đưa cho",
+            "交钱— jiāo qián — nộp tiền, đóng tiền",
+            "交房租— jiāo fángzū — trả tiền thuê nhà",
+            "交朋友— jiāo péngyou — kết bạn"
+          ]
+        },
+        {
+          "id": 4,
+          "hanzi": "费",
+          "pinyin": "fèi",
+          "pos": "danh từ/động từ",
+          "meaning": "phí; lệ phí; chi phí; tiêu tốn",
+          "examples": ["费钱费力费时间", "这件事很费时间。"],
+          "notes": [
+            "Các từ/cụm từmởrộng khác:",
+            "费用— fèiyòng — chi phí, khoản phí",
+            "学费— xuéfèi — học phí",
+            "生活费— shēnghuófèi — chi phí sinh hoạt",
+            "水电费— shuǐdiànfèi — tiền điện nước",
+            "手续费— shǒuxùfèi — phí thủtục, phí dịch vụ",
+            "浪费— làngfèi — lãng phí"
+          ]
+        },
+        {
+          "id": 5,
+          "hanzi": "信号",
+          "pinyin": "xìnhào",
+          "pos": "danh từ",
+          "meaning": "tín hiệu",
+          "examples": ["山上的信号很差。", "这里的手机信号不好。"],
+          "notes": [
+            "Các từ/cụm từmởrộng:",
+            "手机信号— shǒujī xìnhào — sóng điện thoại",
+            "网络信号— wǎngluò xìnhào — tín hiệu mạng",
+            "没有信号— méiyǒu xìnhào — không có tín hiệu",
+            "信号中断— xìnhào zhōngduàn — tín hiệu bịgián đoạn"
+          ]
+        },
+        {
+          "id": 6,
+          "hanzi": "感谢",
+          "pinyin": "gǎnxiè",
+          "pos": "động từ",
+          "meaning": "cảm ơn",
+          "examples": ["我很感谢他的帮助。", "她感谢朋友送给她礼物。"],
+          "notes": [
+            "Các từ/cụm từmởrộng:",
+            "感谢帮助— gǎnxiè bāngzhù — cảm ơn sựgiúp đỡ",
+            "感谢支持— gǎnxiè zhīchí — cảm ơn sựủng hộ",
+            "表示感谢— biǎoshì gǎnxiè — bày tỏlòng cảm ơn",
+            "衷心感谢— zhōngxīn gǎnxiè — chân thành cảm ơn"
+          ]
+        },
+        {
+          "id": 7,
+          "hanzi": "联系",
+          "pinyin": "liánxì",
+          "pos": "động từ",
+          "meaning": "liên hệ",
+          "examples": ["我们可以用手机联系。", "我和朋友经常联系。"],
+          "notes": [
+            "Các từ/cụm từmởrộng:",
+            "保持联系— bǎochí liánxì — giữ liên lạc",
+            "取得联系— qǔdé liánxì — thiết lập liên lạc",
+            "失去联系— shīqù liánxì — mất liên lạc",
+            "联系方式— liánxì fāngshì — phương thức/thông tin liên hệ",
+            "联系不上— liánxì bù shàng — không thể liên lạc được"
+          ]
+        },
+        {
+          "id": 8,
+          "hanzi": "方式",
+          "pinyin": "fāngshì",
+          "pos": "danh từ",
+          "meaning": "cách thức; phương thức",
+          "examples": ["这是一种很好的学习方式。", "可以给我你的联系方式吗？"],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "hanzi": "客气",
+          "pinyin": "kèqi",
+          "pos": "động từ/tính từ",
+          "meaning": "lịch sự; nhã nhặn",
+          "examples": ["-谢谢你。-不客气。", "这个服务员十分客气。", "朋友之间不用客气。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "陈天中",
+          "text": "啊，我的手机停机了!怎么办啊？"
+        },
+        {
+          "speaker": "路人",
+          "text": "你好，你看上去很着急，需要帮忙吗？"
+        },
+        {
+          "speaker": "陈天中",
+          "text": "我忘了交电话费，手机停机了。我没带现金，手机没有信号，上不了网，买不了地铁票了。"
+        },
+        {
+          "speaker": "路人",
+          "text": "你要去哪儿?我帮你买张票。"
+        },
+        {
+          "speaker": "陈天中",
+          "text": "太感谢你了，我要去北京大学站。对了，能不能告诉我你的联系方式?我想把钱还给你。"
+        },
+        {
+          "speaker": "路人",
+          "text": "别客气，很高兴能帮到你。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "可能补语“动词+得/不+了”",
+          "titleVi": "",
+          "examples": [
+            "手机没有信号，上不了网，买不了地铁票了。",
+            "她刚才给我发信息，说她今天来不了了。",
+            "明天的足球比赛，你们班男生参加得了吗？"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        },
+        {
+          "title": "“得了”",
+          "titleVi": "và “不了” được đặt sau động từ hoặc xen vào giữa một",
+          "examples": [
+            "手机没有信号，上不了网，买不了地铁票了。",
+            "她刚才给我发信息，说她今天来不了了。",
+            "明天的足球比赛，你们班男生参加得了吗？",
+            "B:好的，那你在家好好休息。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "từ ly hợp để tạo thành bổ ngữ khả năng, biểu thị hành động hoặc kết quả có thể hay không thể hoàn thành, đạt được. Hoàn thành hội thoại B: 。 。 。"
+        }
+      ],
+      "grammarFill": [],
+      "comprehension": [
+        {
+          "question": "陈天中的手机怎么了?",
+          "options": ["丢了", "坏了", "停机了", "忘带了"],
+          "answer": 2
+        },
+        {
+          "question": "陈天中要去哪儿?",
+          "options": ["饭馆", "机场", "手机店", "北京大学站"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "陈天中为什么很着急？",
+          "answer": "陈天中忘了交电话费，手机停机了。他没带现金，手机没有信号，上不了网，买不了地铁票了。"
+        },
+        {
+          "question": "陈天中为什么想要那个人的联系方式?",
+          "answer": "陈天中想把钱还给那个人。"
+        }
+      ],
+      "retell": "陈天中发现他的手机......，因为没有信号，......，自己也没带......，所以......地铁票了。这时，一个人看他很着急，就帮他......。陈天中很......，想要......，想把钱.......。那个人说.....，很高兴能帮到陈天中。"
+    },
+    {
+      "id": "khoa-2",
+      "title": "课文2",
+      "vocab": [
+        {
+          "id": 10,
+          "hanzi": "剩",
+          "pinyin": "shèng",
+          "pos": "động từ",
+          "meaning": "còn lại",
+          "examples": ["晚饭只剩下一点米饭。", "盒子里还剩两个苹果。"],
+          "notes": [
+            "Từmởrộng khác",
+            "剩余shèngyú — sốcòn lại, phần dư",
+            "剩饭shèngfàn — cơm thừa",
+            "剩菜shèngcài — thức ăn thừa",
+            "剩钱shèngqián — tiền còn dư",
+            "剩余时间shèngyú shíjiān — thời gian còn lại"
+          ]
+        },
+        {
+          "id": 11,
+          "hanzi": "提",
+          "pinyin": "tí",
+          "pos": "động từ",
+          "meaning": "xách (bằng tay buông xuống)",
+          "examples": ["她手上提着一个袋子。", "这些东西太多了，我提不了。"],
+          "notes": []
+        },
+        {
+          "id": 12,
+          "hanzi": "袋子",
+          "pinyin": "dàizi",
+          "pos": "danh từ",
+          "meaning": "túi",
+          "examples": ["这个袋子里装着水果。", "他手里提着一个袋子。"],
+          "notes": [
+            "⭐Từmởrộng",
+            "塑料袋— sùliào dài — túi nilon, túi nhựa",
+            "纸袋— zhǐdài — túi giấy",
+            "购物袋— gòuwùdài — túi mua sắm",
+            "垃圾袋— lājīdài — túi rác",
+            "布袋— bùdài — túi vải",
+            "食品袋— shípǐn dài — túi đựng thực phẩm"
+          ]
+        },
+        {
+          "id": 13,
+          "hanzi": "重",
+          "pinyin": "zhòng",
+          "pos": "tính từ/danh từ",
+          "meaning": "nặng; trọng lượng",
+          "examples": ["这个箱子太重了。"],
+          "notes": [
+            "他的体重为70 kg。",
+            "⭐Từmởrộng",
+            "重量— zhòngliàng — trọng lượng",
+            "体重— tǐzhòng — cân nặng",
+            "严重— yánzhòng — nghiêm trọng",
+            "重要— zhòngyào — quan trọng",
+            "超重— chāozhòng — quá cân, quá tải"
+          ]
+        },
+        {
+          "id": 14,
+          "hanzi": "算",
+          "pinyin": "suàn",
+          "pos": "động từ",
+          "meaning": "tính; coi là",
+          "examples": ["他会算这道数学题。", "这算是一个好办法。"],
+          "notes": [
+            "⭐Từmởrộng",
+            "计算— jìsuàn — tính toán",
+            "算钱— suàn qián — tính tiền",
+            "算账— suànzhàng — tính sổ, thanh toán",
+            "算数— suànshù — tính toán; giữlời"
+          ]
+        },
+        {
+          "id": 15,
+          "hanzi": "再说",
+          "pinyin": "zàishuō",
+          "pos": "liên từ",
+          "meaning": "hơn nữa; vả lại",
+          "examples": ["他没有时间，再说路也很远。", "我今天很忙，再说我也没有钱。"],
+          "notes": [
+            "⭐Từ/cụm từmởrộng nghĩa khác của再说(đểnói sau)",
+            "再说吧— zàishuō ba — đểsau hãy nói",
+            "以后再说— yǐhòu zàishuō — sau này hãy nói/tính sau",
+            "改天再说— gǎitiān zàishuō — hôm khác hãy nói",
+            "等以后再说— děng yǐhòu zàishuō — đợi sau này rồi nói"
+          ]
+        },
+        {
+          "id": 16,
+          "hanzi": "之间",
+          "pinyin": "zhījiān",
+          "pos": "danh từ",
+          "meaning": "giữa",
+          "examples": ["我和朋友之间经常互相帮助。", "老师和学生之间应该多沟通。"],
+          "notes": []
+        },
+        {
+          "id": 17,
+          "hanzi": "互相",
+          "pinyin": "hùxiāng",
+          "pos": "phó từ",
+          "meaning": "lẫn nhau",
+          "examples": ["我们要互相帮助。", "同学之间互相学习。"],
+          "notes": [
+            "⭐Từngữmởrộng",
+            "互相帮助— hùxiāng bāngzhù — giúp đỡlẫn nhau",
+            "互相学习— hùxiāng xuéxí — học hỏi lẫn nhau",
+            "互相理解— hùxiāng lǐjiě — thấu hiểu lẫn nhau",
+            "互相信任— hùxiāng xìnrèn — tin tưởng lẫn nhau",
+            "互相尊重— hùxiāng zūnzhòng — tôn trọng lẫn nhau",
+            "互相交流— hùxiāng jiāoliú — trao đổi với nhau",
+            "互相支持— hùxiāng zhīchí — ủng hộlẫn nhau"
+          ]
+        },
+        {
+          "id": 18,
+          "hanzi": "辛苦",
+          "pinyin": "xīnkǔ",
+          "pos": "động từ/tính từ",
+          "meaning": "vất vả; cực nhọc",
+          "examples": ["老师，您辛苦了。", "她每天工作很辛苦。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "白家月",
+          "text": "阿姨，您怎么站在这儿不上楼？"
+        },
+        {
+          "speaker": "邻居",
+          "text": "我开车去超市买了不少东西，刚拿过来了一些。我先休息一会儿，再去车里拿剩下的。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "我正好要上楼，我帮您提上去吧。"
+        },
+        {
+          "speaker": "邻居",
+          "text": "不用不用，这几个袋子太重了，我自己拿吧。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "没事，我提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助啊。"
+        },
+        {
+          "speaker": "邻居",
+          "text": "谢谢家月!那就辛苦你了。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "连词“再说”",
+          "titleVi": "",
+          "examples": [
+            "今天太晚了，别去超市了，再说外面还在下雨呢。",
+            "有时间，再说人多也更热闹。",
+            "我提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助啊。",
+            "（2）A:咱们要在这个小区租房子吗？"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "nêu ra một lý do hoặc tình huống. Lý do / tình huống 1， Lý do / tình huống Hoàn thành hội thoại B: 。 B: 。 B: 。"
+        }
+      ],
+      "grammarFill": [],
+      "comprehension": [
+        {
+          "question": "白家月现在要做什么?",
+          "options": ["上楼", "去超市", "去邻居家", "去锻炼身体"],
+          "answer": 0
+        },
+        {
+          "question": "白家月要帮邻居做什么？",
+          "options": ["开车", "买东西", "去车里拿东西", "把东西提上楼"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "邻居为什么不上楼?",
+          "answer": "邻居开车去超市买了不少东西，刚拿过来了一些。她先休息一会儿，再去车里拿剩下的。"
+        },
+        {
+          "question": "白家月为什么帮邻居提东西?",
+          "answer": "白家月提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助啊。"
+        }
+      ],
+      "retell": ""
+    },
+    {
+      "id": "khoa-3",
+      "title": "课文3",
+      "vocab": [
+        {
+          "id": 19,
+          "hanzi": "出行",
+          "pinyin": "chūxíng",
+          "pos": "động từ",
+          "meaning": "đi lại; lên đường",
+          "examples": ["坐公交车出行很方便。", "雨天出行，要注意安全。"],
+          "notes": [
+            "⭐Từngữmởrộng",
+            "出行方式— chūxíng fāngshì — phương thức đi lại",
+            "出行工具— chūxíng gōngjù — phương tiện đi lại",
+            "短途出行— duǎntú chūxíng — đi lại/quãng đường ngắn",
+            "长途出行— chángtú chūxíng — đi đường dài"
+          ]
+        },
+        {
+          "id": 20,
+          "hanzi": "距离",
+          "pinyin": "jùlí",
+          "pos": "danh từ/động từ",
+          "meaning": "khoảng cách; cách xa",
+          "examples": ["我家距离学校不远。", "两个城市之间的距离很近。"],
+          "notes": []
+        },
+        {
+          "id": 21,
+          "hanzi": "往往",
+          "pinyin": "wǎngwǎng",
+          "pos": "phó từ",
+          "meaning": "thường thường",
+          "examples": ["周末，超市里往往有很多人。", "人们往往喜欢方便的出行方式。"],
+          "notes": []
+        },
+        {
+          "id": 22,
+          "hanzi": "既",
+          "pinyin": "jì",
+          "pos": "phó từ",
+          "meaning": "vừa... vừa...; cũng như",
+          "examples": ["这个电动车既便宜又方便。", "他既会说汉语，又会说英语。"],
+          "notes": []
+        },
+        {
+          "id": 23,
+          "hanzi": "电动车",
+          "pinyin": "diàndòngchē",
+          "pos": "danh từ",
+          "meaning": "xe điện",
+          "examples": ["我每天骑电动车上班。", "电动车出行很省时间。"],
+          "notes": []
+        },
+        {
+          "id": 24,
+          "hanzi": "速度",
+          "pinyin": "sùdù",
+          "pos": "danh từ",
+          "meaning": "tốc độ",
+          "examples": ["他走路的速度很慢。", "汽车的速度比电动车快。"],
+          "notes": []
+        },
+        {
+          "id": 25,
+          "hanzi": "充电",
+          "pinyin": "chōngdiàn",
+          "pos": "động từ",
+          "meaning": "sạc (pin)",
+          "examples": ["充电器充电宝", "电动车晚上要充电。", "我的手机正在充电。"],
+          "notes": [
+            "⭐Từngữmởrộng",
+            "充电器— chōngdiànqì — bộsạc",
+            "充电线— chōngdiànxiàn — dây sạc",
+            "充电口— chōngdiànkǒu — cổng sạc",
+            "充电站— chōngdiànzhàn — trạm sạc",
+            "充电桩— chōngdiànzhuāng — trụsạc"
+          ]
+        },
+        {
+          "id": 26,
+          "hanzi": "流行",
+          "pinyin": "liúxíng",
+          "pos": "động từ",
+          "meaning": "phổ biến; được ưa chuộng",
+          "examples": ["流行音乐", "这种发型去年很流行。", "这是今年很流行的衣服。"],
+          "notes": []
+        },
+        {
+          "id": 27,
+          "hanzi": "省",
+          "pinyin": "shěng",
+          "pos": "động từ",
+          "meaning": "tiết kiệm",
+          "examples": ["这样做可以省很多事。", "坐地铁可以省很多时间。"],
+          "notes": [
+            "⭐Từngữmởrộng",
+            "省钱— shěng qián — tiết kiệm tiền",
+            "省时(间)— shěng shíjiān — tiết kiệm thời gian",
+            "省力— shěng lì — đỡtốn sức",
+            "省事— shěng shì — đỡ phiền, đỡ việc",
+            "省心— shěng xīn — đỡphải lo"
+          ]
+        },
+        {
+          "id": 28,
+          "hanzi": "力气",
+          "pinyin": "lìqi",
+          "pos": "danh từ",
+          "meaning": "sức lực",
+          "examples": ["搬这个袋子很费力气。", "省点力气，我们慢慢走。"],
+          "notes": [
+            "⭐Từngữmởrộng",
+            "花力气— huā lìqi — bỏsức, tốn sức",
+            "用力气— yòng lìqi — dùng sức",
+            "费力气— fèi lìqi — tốn sức",
+            "省力气— shěng lìqi — đỡtốn sức",
+            "有力气— yǒu lìqi — có sức",
+            "没力气— méi lìqi — không có sức"
+          ]
+        }
+      ],
+      "passage": [
+        "在城市里，人们出行的方式越来越多。短距离出行时，骑自行车往往是人们常见的选择。白家月就很喜欢骑车去学校，她觉得这样既方便，又能锻炼身体，还能保护环境。",
+        "除了骑自行车，人们还会选择骑电动车。电动车速度快，价格不高，充电也很方便，所以越来越流行。陈天中平时也骑自行车，不过为了省力气，他最近打算买一辆电动车。"
+      ],
+      "grammar": [
+        {
+          "title": "并列复句“既......，又/也.......”",
+          "titleVi": "",
+          "examples": [
+            "她觉得这样既方便，又能锻炼身体，还能保护环境。",
+            "这家饭馆的菜既好吃，又便宜。",
+            "我很喜欢这门课程，既能提高中文水平，也能学到历史知识。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        },
+        {
+          "title": "“既......，又/也.....”",
+          "titleVi": "",
+          "examples": [
+            "又能锻炼身体，还能保护环境。",
+            "我很喜欢这门课程，既能提高中文水平，也能学到历史知识。",
+            "存在几种情况。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "“既......，又/也......” được dùng để nối tính từ, động từ hoặc cụm từ, biểu thị nhiều đặc điểm hoặc tình huống cùng tồn tại. Tính từ / Động từ / Cụm từ Hoàn thành hội thoại"
+        }
+      ],
+      "grammarFill": [],
+      "comprehension": [
+        {
+          "question": "白家月怎么去学校?",
+          "options": ["走路", "坐地铁", "骑自行车", "骑电动车"],
+          "answer": 2
+        },
+        {
+          "question": "最近陈天中打算买什么?",
+          "options": ["手机", "自行车", "电动车", "运动鞋"],
+          "answer": 2
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "白家月为什么喜欢骑车?",
+          "answer": "白家月觉得这样既方便，又能锻炼身体，还能保护环境。"
+        },
+        {
+          "question": "电动车为什么越来越流行?",
+          "answer": "电动车速度快，价格不高，充电也很方便，所以越来越流行。"
+        }
+      ],
+      "retell": "在城市里，人们出行的方式......。......出行时，骑自行车往往是......。白家月就......，她觉得这样既......，又.......，还.......。除了......，人们还会选择......。电动车......，价格......，......也很方便，所以......。陈天中平时......，不过为了......，他最近......。"
+    },
+    {
+      "id": "khoa-4",
+      "title": "课文4",
+      "vocab": [
+        {
+          "id": 29,
+          "hanzi": "乘客",
+          "pinyin": "chéngkè",
+          "pos": "danh từ",
+          "meaning": "hành khách",
+          "examples": ["公交车上有很多乘客。", "请各位乘客系好安全带。"],
+          "notes": []
+        },
+        {
+          "id": 30,
+          "hanzi": "购买",
+          "pinyin": "gòumǎi",
+          "pos": "động từ",
+          "meaning": "mua",
+          "examples": ["她在网上购买了很多衣服。", "我在这商店购买一些生活用品。"],
+          "notes": []
+        },
+        {
+          "id": 31,
+          "hanzi": "食物",
+          "pinyin": "shíwù",
+          "pos": "danh từ",
+          "meaning": "thức ăn",
+          "examples": ["我们需要准备一些食物。", "这家店有很多好吃的食物。"],
+          "notes": []
+        },
+        {
+          "id": 32,
+          "hanzi": "免费",
+          "pinyin": "miǎnfèi",
+          "pos": "động từ",
+          "meaning": "miễn phí",
+          "examples": ["这里的水是免费的。", "这个公园免费开放。"],
+          "notes": []
+        },
+        {
+          "id": 33,
+          "hanzi": "早餐",
+          "pinyin": "zǎocān",
+          "pos": "danh từ",
+          "meaning": "bữa sáng",
+          "examples": ["我每天七点吃早餐。", "这家店的早餐很便宜。"],
+          "notes": []
+        },
+        {
+          "id": 34,
+          "hanzi": "来得及",
+          "pinyin": "láidejí",
+          "pos": "động từ",
+          "meaning": "có đủ thời gian để làm việc gì",
+          "examples": ["现在出发，来得及赶上公交车。", "早点起床，我们还来得及吃早餐。"],
+          "notes": []
+        },
+        {
+          "id": 35,
+          "hanzi": "鲜花",
+          "pinyin": "xiānhuā",
+          "pos": "danh từ",
+          "meaning": "hoa tươi",
+          "examples": ["这些鲜花看起来很漂亮。", "我买了一束鲜花送给朋友。"],
+          "notes": []
+        },
+        {
+          "id": 36,
+          "hanzi": "顺便",
+          "pinyin": "shùnbiàn",
+          "pos": "phó từ",
+          "meaning": "tiện thể",
+          "examples": ["我去图书馆，顺便帮你还书。", "她下班回家，顺便买了一些食物。"],
+          "notes": []
+        },
+        {
+          "id": 37,
+          "hanzi": "心情",
+          "pinyin": "xīnqíng",
+          "pos": "danh từ",
+          "meaning": "tâm trạng",
+          "examples": ["收到鲜花以后，她的心情很愉快。", "看到美丽的风景，大家的心情都很好。"],
+          "notes": []
+        },
+        {
+          "id": 38,
+          "hanzi": "更加",
+          "pinyin": "gèngjiā",
+          "pos": "phó từ",
+          "meaning": "hơn; thêm",
+          "examples": ["下雨之后，空气更加新鲜。", "多练习，你的汉语会更加好。"],
+          "notes": []
+        },
+        {
+          "id": 39,
+          "hanzi": "愉快",
+          "pinyin": "yúkuài",
+          "pos": "tính từ",
+          "meaning": "vui vẻ",
+          "examples": ["祝你旅途愉快！", "这次的出行我觉得十分愉快。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "在中国，乘客可以在不少地铁站里直接扫码购买食物和饮料，有的地铁站还提供免费借雨伞、发雨衣等服务。有些地铁站附近公司比较多，工作日站里还有早餐车，没来得及吃早饭的人在这里就能买到热包子和牛奶等，省了不少时间。有的地铁站里甚至还有鲜花店，乘客下班时可以顺便买花送给家人。",
+        "这些小小的服务，不仅方便了人们的出行，也让大家的心情变得更加愉快。"
+      ],
+      "grammar": [
+        {
+          "title": "固定短语“来得及/来不及”",
+          "titleVi": "",
+          "examples": [
+            "没来得及吃早饭的人在这里就能买到热包子和牛奶等。",
+            "你现在才告诉我，我来不及通知大家了。",
+            "中午12点的飞机，咱们9点出发来得及吗？"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        },
+        {
+          "title": "“来得及”",
+          "titleVi": "",
+          "examples": [
+            "没来得及吃早饭的人在这里就能买到热包子和牛奶等。",
+            "中午12点的飞机，咱们9点出发来得及吗？",
+            "你现在才告诉我，我来不及通知大家了。",
+            "，就住在我们这儿吧。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [],
+      "comprehension": [
+        {
+          "question": "根据课文，什么样的地铁站里最可能有早餐车?",
+          "options": ["很大的", "附近公司多的", "在学校旁边的", "坐车乘客多的"],
+          "answer": 1
+        },
+        {
+          "question": "根据课文，人们在地铁站里最可能买到:",
+          "options": ["包子", "雨衣", "雨伞", "地图"],
+          "answer": 0
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "在中国，不少地铁站都提供什么服务?",
+          "answer": "乘客可以在不少地铁站里直接扫码购买食物和饮料，有的地铁站还提供免费借雨伞、发雨衣等服务。"
+        },
+        {
+          "question": "地铁站里的服务有什么作用?",
+          "answer": "这些小小的服务，不仅方便了人们的出行，也让大家的心情变得更加愉快。"
+        }
+      ],
+      "retell": ""
+    }
+  ],
+  "wordBanks": [
+    {
+      "title": "选词填空（1–5）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["停", "算", "剩", "联系", "之间"],
+      "items": [
+        {
+          "prompt": "还___不少菜，我们带回家吃吧。",
+          "answer": "剩"
+        },
+        {
+          "prompt": "外面的雨___了，咱们出去走走吧。",
+          "answer": "停"
+        },
+        {
+          "prompt": "同学___应该互相帮助、互相学习。",
+          "answer": "之间"
+        },
+        {
+          "prompt": "今天我再准备一下材料，明天跟您___。",
+          "answer": "联系"
+        },
+        {
+          "prompt": "奶奶说她每天打扫房间，就___做运动了。",
+          "answer": "算"
+        }
+      ]
+    },
+    {
+      "title": "选词填空（6–10）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["更加", "距离", "顺便", "流行", "力气"],
+      "items": [
+        {
+          "prompt": "A:你要去超市吗?能不能___帮我买个面包。\nB:没问题。",
+          "answer": "顺便"
+        },
+        {
+          "prompt": "A:听说你最近一直坚持锻炼?\nB:是的，我希望自己的身体___健康。",
+          "answer": "更加"
+        },
+        {
+          "prompt": "A:我发现街上很多人都穿绿色的衣服。\nB:是啊，看来今年比较___绿色。",
+          "answer": "流行"
+        },
+        {
+          "prompt": "A:咱们先休息休息吧，我一点儿___也没有了?\nB:好，你先坐一会儿，我去给你买瓶饮料。",
+          "answer": "力气"
+        },
+        {
+          "prompt": "A:你每天走路上下班吗?\nB:对，我家到公司的___不算远，走路大概半个小时。",
+          "answer": "距离"
+        }
+      ]
+    }
+  ],
+  "paragraphFill": {
+    "prompt": [
+      "小王今天早上起晚了，",
+      "。她坐地铁到了公司附近，想在地铁站买点儿吃的。小王选好早餐后，突然发现手机没电了，",
+      "。她正要把吃的放回去，一位乘客看到了，问她需不需要帮忙。小王把事情告诉了她，她就给小王买了一份(fèn, phần)早餐。",
+      "，一直向她说“谢谢”。小王因为这件事，",
+      "。"
+    ],
+    "options": ["扫不了码", "一天的心情都非常愉快", "小王非常感谢她", "没来得及吃早饭就去上班了"],
+    "answers": [3, 0, 2, 1]
+  },
+  "makeSentences": [
+    {
+      "word": "重",
+      "hint": "Đặt câu với từ này",
+      "answer": "这个箱子很重，两个人一起搬。"
+    },
+    {
+      "word": "心情",
+      "hint": "Đặt câu với từ này",
+      "answer": "她看着风景，心情很好。"
+    },
+    {
+      "word": "提",
+      "hint": "Đặt câu với từ này",
+      "answer": "她提着两个袋子走路。"
+    }
+  ],
+  "writing": {
+    "titleVi": "Viết (写作)",
+    "prompt": "Tài khoản WeChat chính thức của trường đang nhận bài viết với chủ đề “Đi lại xanh”. Để giúp nhiều sinh viên hiểu hơn về tình hình nơi ở và cách thức đi lại hằng ngày của mọi người, đồng thời khuyến khích mọi người lựa chọn phương thức đi lại thân thiện với môi trường khi có thể, hãy dựa vào kết quả khảo sát ở trên để viết một bài ngắn đăng trên tài khoản chính thức, dài ít nhất 120 chữ."
+  }
+}

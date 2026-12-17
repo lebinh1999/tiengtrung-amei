@@ -1,0 +1,739 @@
+{
+  "id": 2,
+  "title": "租到了合适的房子",
+  "sections": [
+    {
+      "id": "khoa-1",
+      "title": "课文1",
+      "vocab": [
+        {
+          "id": 1,
+          "hanzi": "房东",
+          "pinyin": "fángdōng",
+          "pos": "n.",
+          "meaning": "chủ nhà；ông bà chủ nhà",
+          "examples": ["我的房东很好。", "我给房东交了房租。"],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "hanzi": "出租",
+          "pinyin": "chūzū",
+          "pos": "v.",
+          "meaning": "cho thuê",
+          "examples": ["这个房子正在出租。", "房东把房子出租了。"],
+          "notes": ["出租+ 房子/ 房间/ 公寓/ 汽车..."]
+        },
+        {
+          "id": 3,
+          "hanzi": "房租",
+          "pinyin": "fángzū",
+          "pos": "n.",
+          "meaning": "tiền thuê nhà",
+          "examples": ["我每月要付房租。", "这个房子的房租很贵。"],
+          "notes": ["交/ 付/ 退+ 房租→ Đóng / trả/ hoàn tiền thuê nhà"]
+        },
+        {
+          "id": 4,
+          "hanzi": "收拾",
+          "pinyin": "shōushi",
+          "pos": "v.",
+          "meaning": "dọn dẹp",
+          "examples": ["收拾收拾收拾一下", "我要收拾我的东西。", "我每天收拾我的房间。"],
+          "notes": ["收拾+ đồvật / nơi chốn → dọn dẹp, thu xếp"]
+        },
+        {
+          "id": 5,
+          "hanzi": "租",
+          "pinyin": "zū",
+          "pos": "v.",
+          "meaning": "thuê",
+          "examples": ["出租租房租车", "他租了一个小房间。", "我们租的房子离公司很近。"],
+          "notes": ["租房→ thuê nhà", "房租→ tiền thuê nhà", "租客/ 房客→ người thuê nhà"]
+        },
+        {
+          "id": 6,
+          "hanzi": "嗯",
+          "pinyin": "ǹg",
+          "pos": "int.",
+          "meaning": "ừm; vâng",
+          "examples": ["嗯，我知道了。", "嗯，我会去的。"],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "hanzi": "亮",
+          "pinyin": "liàng",
+          "pos": "tính từ/động từ",
+          "meaning": "sáng; chiếu sáng",
+          "examples": ["天黑了，灯亮了。", "这个房间很亮。"],
+          "notes": []
+        },
+        {
+          "id": 8,
+          "hanzi": "就是",
+          "pinyin": "jiùshì",
+          "pos": "part.",
+          "meaning": "thường được dùng với\"了\" ở cuối một câu để nhấn mạnh lời khẳng định",
+          "examples": ["你放心就是了。", "你这样做就是了。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "房东",
+          "text": "请进!我给你们介绍一下，这个房子有两个房间，那个大房间出租，房租每月5500元。现在已经收拾好了，想租的话，今天就可以搬进来。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "嗯，这个房间真不小，还挺亮。小区离我们学校也不远。"
+        },
+        {
+          "speaker": "房东",
+          "text": "是的，我们小区离地铁站也很近，生活上很方便。如果决定租了，告诉我就是了。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "好的，我们再去看看外边的环境。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "固定格式“x就是了”",
+          "titleVi": "",
+          "examples": [
+            "如果决定租了，告诉我就是了。",
+            "我一定能办到，您放心就是了。",
+            "这次考得不好没关系，下次努力就是了。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A:这个房子很干净，小区也安静，我租不租呢?\nB:___。",
+          "answers": ["满意的话，租就是了"]
+        },
+        {
+          "prompt": "A:这里离地铁站比较远，我怎么去好呢?\nB:___。",
+          "answers": ["你骑车去就是了"]
+        },
+        {
+          "prompt": "A:你觉得这件衣服怎么样?我要不要买?\nB:我觉得很漂亮，___。",
+          "answers": ["买就是了"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "白家月在看的房子每个月房租是多少?",
+          "options": ["3500元", "5000元", "5500元", "6500元"],
+          "answer": 2
+        },
+        {
+          "question": "白家月在看的房子离哪里近?",
+          "options": ["公司", "地铁站", "公交站", "大超市"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "房东要出租哪个房间?那个房间怎么样？",
+          "answer": "房东要出租那个大房间。那个房间真不小，还挺亮。"
+        },
+        {
+          "question": "房东为什么说住在那个小区生活上很方便?",
+          "answer": "那个小区离地铁站也很近，生活上很方便。"
+        }
+      ],
+      "retell": "李文和白家月到房东家看房子。房东要出租的是......，房租......。房东告诉白家月，要出租的房间现在......，想租的话，今天.......。这个房间......，还......。小区离白家月的.......不远，离地铁站......，生活上......。白家月比较满意，他们决定再......。"
+    },
+    {
+      "id": "khoa-2",
+      "title": "课文2",
+      "vocab": [
+        {
+          "id": 9,
+          "hanzi": "种",
+          "pinyin": "zhòng",
+          "pos": "v.",
+          "meaning": "Trồng",
+          "examples": ["他种了很多菜。", "我想种一些花。"],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "hanzi": "周围",
+          "pinyin": "zhōuwéi",
+          "pos": "n.",
+          "meaning": "môi trường xung quanh",
+          "examples": ["房子的周围有很多树。", "学校周围有一家商店。"],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "hanzi": "不过",
+          "pinyin": "búguò",
+          "pos": "conj.",
+          "meaning": "nhưng; tuy nhiên",
+          "examples": ["房间很小，不过很干净。", "我喜欢这个房子，不过房租太贵了。"],
+          "notes": []
+        },
+        {
+          "id": 12,
+          "hanzi": "毕业",
+          "pinyin": "bìyè",
+          "pos": "v.",
+          "meaning": "Tốt Nghiệp",
+          "examples": ["毕业生", "他刚刚毕业。", "毕业之后我想找工作。"],
+          "notes": []
+        },
+        {
+          "id": 13,
+          "hanzi": "恐怕",
+          "pinyin": "kǒngpà",
+          "pos": "adv.",
+          "meaning": "E rằng, có lẽ; sợrằng",
+          "examples": ["恐怕我没有时间。", "恐怕我不能来了。"],
+          "notes": [
+            "恐怕dùng đểđưa ra dựđoán vềmột việc có khảnăng xảy ra, thường là việc không thuận lợi hoặc không như mong muốn. Mang sắc thái lo lắng, dè dặt."
+          ]
+        },
+        {
+          "id": 14,
+          "hanzi": "热闹",
+          "pinyin": "rènao",
+          "pos": "động từ/tính từ/danh từ",
+          "meaning": "vui vẻ; náo nhiệt; sự hào hứng",
+          "examples": ["这条街很热闹。", "今年过年可真热闹。"],
+          "notes": []
+        },
+        {
+          "id": 15,
+          "hanzi": "入住",
+          "pinyin": "rùzhù",
+          "pos": "v.",
+          "meaning": "chuyển vào (nhà mới); nhận phòng (khách sạn)",
+          "examples": ["我明天入住这个房间。", "房东让我们快点入住。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "李文",
+          "text": "家月，你看，那边还有个小花园。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "嗯，这个小区到处是花，还种了不少树，周围也很安静。"
+        },
+        {
+          "speaker": "李文",
+          "text": "是啊!这个小区的环境真不错，不过我听说，附近有十几家公司，很多刚毕业的学生都租住在这里。周末他们可能会玩到很晚，恐怕会影响你休息。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "没关系，我还想多认识一些朋友，和他们一起玩呢。"
+        },
+        {
+          "speaker": "李文",
+          "text": "是呢，大家可以一起热闹热闹。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "转折复句“......，不过.....”",
+          "titleVi": "",
+          "examples": [
+            "十几家公司，很多刚毕业的学生都租住在这里。",
+            "我们在动物园看见了很多动物，不过没看见大熊猫。",
+            "我刚来北京时还不太习惯这里的天气，不过很快就适应了。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        },
+        {
+          "title": "连词“不过”",
+          "titleVi": "",
+          "examples": [
+            "不过没看见大熊猫。",
+            "我刚来北京时还不太习惯这里的天气，不过很快就适应了。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Liên từ “” được dùng ở đầu vế thứ hai để biểu thị sự chuyển ý. ，"
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A:你觉得这个手机怎么样?\nB:还可以，不过___。",
+          "answers": ["不过价格很贵"]
+        },
+        {
+          "prompt": "A:你生病了？\nB:没有，___。",
+          "answers": ["不过最近有点累"]
+        },
+        {
+          "prompt": "A:我们可以走着去那里吗？\nB:可以，___。",
+          "answers": ["不过距离有点儿远"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "白家月觉得小区的环境怎么样?",
+          "options": ["树太少", "不太好", "很安静", "很干静"],
+          "answer": 2
+        },
+        {
+          "question": "白家月想什么时候搬进新房子？",
+          "options": ["今天", "明天", "后天下午", "后天晚上"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "李文为什么担心周末白家月休息不好?",
+          "answer": "附近有十几家公司，很多刚毕业的学生都租住在这里。周末他们可能会玩到很晚，恐怕会影响白家月休息。"
+        },
+        {
+          "question": "白家月为什么决定租那个房子?",
+          "answer": "这里房租合适，环境很好，而且房东也热情。"
+        }
+      ],
+      "retell": ""
+    },
+    {
+      "id": "khoa-3",
+      "title": "课文3",
+      "vocab": [
+        {
+          "id": 16,
+          "hanzi": "日记",
+          "pinyin": "rìjì",
+          "pos": "n.",
+          "meaning": "Nhật Ký",
+          "examples": ["我每天写日记。", "他的日记本找不到了。"],
+          "notes": []
+        },
+        {
+          "id": 17,
+          "hanzi": "顺利",
+          "pinyin": "shùnlì",
+          "pos": "adj.",
+          "meaning": "thành công; thuận lợi",
+          "examples": ["我的考试很顺利。", "我们入住的事情很顺利。"],
+          "notes": []
+        },
+        {
+          "id": 18,
+          "hanzi": "并",
+          "pinyin": "bìng",
+          "pos": "liên từ/phó từ",
+          "meaning": "và; hơn nữa; thực ra; hoàn toàn",
+          "examples": ["他毕业了，并找到了工作。", "我给房东打电话，并问了房租。"],
+          "notes": [
+            "①并+ động từ/tính từ→ và, đồng thời, hơn nữa→ Nối hoặc bổsung thêm một ý.",
+            "②并不/ 并没有/ 并不是+ ... → hoàn toàn không..., thực ra không...",
+            "→ 并nhấn mạnh sự phủ định, làm cho ý phủ định mạnh hơn."
+          ]
+        },
+        {
+          "id": 19,
+          "hanzi": "客厅",
+          "pinyin": "kètīng",
+          "pos": "n.",
+          "meaning": "phòng khách",
+          "examples": ["这个房子的客厅很大。", "我在客厅看电视。"],
+          "notes": []
+        },
+        {
+          "id": 20,
+          "hanzi": "台",
+          "pinyin": "tái",
+          "pos": "m.",
+          "meaning": "dùng cho một số máy móc, thiết bị, v.v.",
+          "examples": ["屋子里有一台电视。", "这台电视在客厅。"],
+          "notes": []
+        },
+        {
+          "id": 21,
+          "hanzi": "厨房",
+          "pinyin": "chúfáng",
+          "pos": "n.",
+          "meaning": "Nhà bếp, phòng bếp",
+          "examples": ["我在厨房洗碗。", "我喜欢这个厨房。"],
+          "notes": []
+        },
+        {
+          "id": 22,
+          "hanzi": "平常",
+          "pinyin": "píngcháng",
+          "pos": "danh từ/tính từ",
+          "meaning": "ngày thường; thông thường; bình thường",
+          "examples": ["她平常喜欢在客厅看书。", "我平常八点上班。"],
+          "notes": []
+        },
+        {
+          "id": 23,
+          "hanzi": "基本上",
+          "pinyin": "jīběnshàng",
+          "pos": "adv.",
+          "meaning": "nói chung; về cơ bản",
+          "examples": ["我基本上每天七点起床。", "我们基本上收拾好了房间。"],
+          "notes": []
+        },
+        {
+          "id": 24,
+          "hanzi": "整个",
+          "pinyin": "zhěnggè",
+          "pos": "adj.",
+          "meaning": "Toàn bộ, cả, nguyên cả",
+          "examples": ["整个房间都很亮。", "我整个下午都在收拾客厅。"],
+          "notes": [
+            "⭐Cấu trúc:",
+            "整个+ danh từ→ toàn bộ/ cả...",
+            "整个+ khoảng thời gian → suốt cả..."
+          ]
+        },
+        {
+          "id": 25,
+          "hanzi": "毛巾",
+          "pinyin": "máojīn",
+          "pos": "n.",
+          "meaning": "Khăn mặt, khăn lau",
+          "examples": ["这块毛巾是我的。", "这块毛巾很新。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "8月25日，晴",
+        "昨天我顺利租到了合适的房子，今天李文帮我搬家。搬进去的时候，房东又向我介绍了一下房子里的东西，并告诉我这些东西怎么用。我看了一下，客厅里有椅子、沙发，还有一台大电视;厨房里有冰箱和一些做饭用的东西，不过，我平常主要在学校食堂吃，基本上不做饭。我租的房间里，除了一张床以外，还有一台空调、一张书桌和一把椅子。看完整个房子后，我准备再去买几条毛巾，其他东西还不需要。"
+      ],
+      "grammar": [
+        {
+          "title": "连词/副词“并”",
+          "titleVi": "",
+          "examples": [
+            "房东又向我介绍了一下房子里的东西，并告诉我这些东西怎么用。",
+            "她考上了北京大学并申请到了奖学金。",
+            "并”作副词，用在否定词前，加强否定语气，说明事实并非如此。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "他毕业后来到北京工作，___。(租)",
+          "answers": ["并租了一套房子"]
+        },
+        {
+          "prompt": "我吃完饭___后，才去公园跑步。(收拾)",
+          "answers": ["并收拾好碗筷"]
+        },
+        {
+          "prompt": "她___这个小区，这里人太多，她不喜欢。(入住)",
+          "answers": ["并没有入住"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "白家月租的房子，客厅里都有什么?",
+          "options": [
+            "椅子、沙发和电视",
+            "椅子、空调和书桌",
+            "冰箱、电视和空调",
+            "书桌、椅子和沙发"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "白家月平常主要在哪儿吃饭?",
+          "options": ["家里", "饭馆", "邻居家", "学校食堂"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "白家月租的房间里都有什么?",
+          "answer": "客厅里有椅子、沙发，还有一台大电视;厨房里有冰箱和一些做饭用的东西。除了一张床以外，还有一台空调、一张书桌和一把椅子。"
+        },
+        {
+          "question": "白家月准备去买什么?",
+          "answer": "白家月准备再去买几条毛巾。"
+        }
+      ],
+      "retell": "昨天白家月顺利......，今天李文帮她......。搬进去的时候，房东又向白家月......，并告诉她.....。白家月看到，客厅里有......，还有......;厨房里有冰箱和......，不过，白家月平常......，基本上......。白家月租的房间里，除了......以外，还有一台空调、.....。看完整个房子后，她觉得再去......就行了。"
+    },
+    {
+      "id": "khoa-4",
+      "title": "课文4",
+      "vocab": [
+        {
+          "id": 26,
+          "hanzi": "建议",
+          "pinyin": "jiànyì",
+          "pos": "danh từ/động từ",
+          "meaning": "đề nghị; gợi ý",
+          "examples": ["他给我提建议。", "我建议你早点休息。"],
+          "notes": []
+        },
+        {
+          "id": 27,
+          "hanzi": "查看",
+          "pinyin": "chákàn",
+          "pos": "v.",
+          "meaning": "Xem, kiểm tra, xem xét",
+          "examples": ["请查看你的邮箱。", "我查看公司文件。"],
+          "notes": []
+        },
+        {
+          "id": 28,
+          "hanzi": "信息",
+          "pinyin": "xìnxī",
+          "pos": "n.",
+          "meaning": "thông tin; tin nhắn",
+          "examples": ["注意查看信息。", "这条信息很重要。"],
+          "notes": [
+            "查看/ 获取/ 提供/ 收集+ 信息: Kiểm tra thông tin, nhận được thông tin, cung cấp thông tin, thu thập thông tin"
+          ]
+        },
+        {
+          "id": 29,
+          "hanzi": "查找",
+          "pinyin": "cházhǎo",
+          "pos": "v.",
+          "meaning": "Tra tìm, tìm kiếm",
+          "examples": ["我在电脑上查找资料。", "你可以查找这个单词。"],
+          "notes": [
+            "\u0003 Phân biệt",
+            "查找→ tìm kiếm thông tin, tài liệu, dữliệu...",
+            "寻找→ tìm người, đồvật, cơ hội..., nhấn mạnh quá trình tìm kiếm."
+          ]
+        },
+        {
+          "id": 30,
+          "hanzi": "接着",
+          "pinyin": "jiēzhe",
+          "pos": "phó từ/động từ",
+          "meaning": "sau đó; tiếp tục",
+          "examples": ["我们休息一会，接着上课。", "他做完作业，接着看书。"],
+          "notes": []
+        },
+        {
+          "id": 31,
+          "hanzi": "同时",
+          "pinyin": "tóngshí",
+          "pos": "liên từ/danh từ",
+          "meaning": "ngoài ra; đồng thời",
+          "examples": ["运动可以强身，同时让人开心。", "我喜欢看书，同时喜欢听歌。"],
+          "notes": []
+        },
+        {
+          "id": 32,
+          "hanzi": "位置",
+          "pinyin": "wèizhì",
+          "pos": "n.",
+          "meaning": "Vịtrí, chỗ",
+          "examples": ["这个房间的位置很好。", "超市在什么位置？"],
+          "notes": []
+        },
+        {
+          "id": 33,
+          "hanzi": "价格",
+          "pinyin": "jiàgé",
+          "pos": "n.",
+          "meaning": "Giá cả, giá tiền",
+          "examples": ["这件衣服的价格太贵了。", "我们看看这个商品的价格。"],
+          "notes": []
+        },
+        {
+          "id": 34,
+          "hanzi": "理想",
+          "pinyin": "lǐxiǎng",
+          "pos": "Adj/N",
+          "meaning": "Lý tưởng, ước mơ; lý tưởng, hoàn hảo",
+          "examples": ["我的理想是当一名老师。", "为了实现理想，我努力学习。"],
+          "notes": []
+        },
+        {
+          "id": 35,
+          "hanzi": "由于",
+          "pinyin": "yóuyú",
+          "pos": "liên từ/giới từ",
+          "meaning": "bởi vì; do",
+          "examples": ["由于下雨，我们今天没有上课。", "由于时间不够，我没有做完作业。"],
+          "notes": []
+        },
+        {
+          "id": 36,
+          "hanzi": "工资",
+          "pinyin": "gōngzī",
+          "pos": "n.",
+          "meaning": "tiền công; tiền lương",
+          "examples": ["他每个月的工资很高。", "我希望以后有稳定的工资。"],
+          "notes": []
+        },
+        {
+          "id": 37,
+          "hanzi": "感",
+          "pinyin": "gǎn",
+          "pos": "suf.",
+          "meaning": "Cảm thấy, cảm nhận; cảm giác (thường xuất hiện trong từ ghép)",
+          "examples": ["感觉、感受", "我对她很有好感。", "他对学习很有新鲜感。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "在李文的帮助下，白家月租到了合适的房子。对白家月来说，这次租房并不容易。根据李文的建议，她先在租房网站和App上查看有关信息，查找合适的房子，接着又去看了看房子，同时了解房子周围的环境。她看了好几个房子，才找到一个位置、环境和价格都合适的，最后顺利租到了理想的房子。租房的时候，李文告诉白家月，在中国，由于很多刚工作的年轻人工资还不太高，所以他们一开始也不买房，都选择租房。工作几年后，不少人就会买房，因为大家一直觉得，有房才有家，有自己的房子会更有安全感。"
+      ],
+      "grammar": [
+        {
+          "title": "连词/介词“由于”",
+          "titleVi": "",
+          "examples": [
+            "太高，所以他们一开始也不买房，都选择租房。",
+            "由于一直下大雨，所以我们决定不爬山了。",
+            "由于大家的努力，这次运动会我们班获得了第一名。",
+            "作介词，表示原因或理由。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "由于手机没电了，___。",
+          "answers": ["所以我不能打电话"]
+        },
+        {
+          "prompt": "由于这个小区很安静，房子价格也不高，因此，___。",
+          "answers": ["很多人都想租这里的房子"]
+        },
+        {
+          "prompt": "___，我们很快就完成了这个工作。",
+          "answers": ["由于大家都很努力"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "白家月觉得这次租房怎么样?",
+          "options": ["很简单", "不容易", "不理想", "有意思"],
+          "answer": 1
+        },
+        {
+          "question": "根据课文，很多刚工作的年轻人为什么选择租房?",
+          "options": ["更有安全感", "不喜欢买房", "喜欢租房子住", "工资还不太高"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "白家月是怎么租到合适的房子的?",
+          "answer": "在李文的帮助下，白家月租到了合适的房子。根据李文的建议，她先在租房网站和App上查看有关信息，查找合适的房子，接着又去看了看房子，同时了解房子周围的环境。"
+        },
+        {
+          "question": "在中国，为什么不少人工作几年后会买房?",
+          "answer": "工作几年后，不少人就会买房，因为大家一直觉得，有房才有家，有自己的房子会更有安全感。"
+        }
+      ],
+      "retell": ""
+    }
+  ],
+  "wordBanks": [
+    {
+      "title": "选词填空（1–5）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["收拾", "房租", "入住", "租", "查看"],
+      "items": [
+        {
+          "prompt": "这个小区环境好，___也不高，一个月才5000元。",
+          "answer": "房租"
+        },
+        {
+          "prompt": "要___一个好房子也不容易，需要多多比较。",
+          "answer": "租"
+        },
+        {
+          "prompt": "我女儿每天都把房间___得干干净净的。",
+          "answer": "收拾"
+        },
+        {
+          "prompt": "这次比赛的通知已经发到大家的邮箱了，请注意___。",
+          "answer": "查看"
+        },
+        {
+          "prompt": "___后我发现，宾馆房间的灯是坏的。",
+          "answer": "入住"
+        }
+      ]
+    },
+    {
+      "title": "选词填空（6–10）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["周围", "建议", "查找", "客厅", "接着"],
+      "items": [
+        {
+          "prompt": "A:我最近打算在公司附近租个房子。\nB:那你上网___租房信息时，一定要小心，不要只看价格。",
+          "answer": "查找"
+        },
+        {
+          "prompt": "A:你假期打算做什么?\nB:我要先回家住几天，___跟朋友去上海玩。",
+          "answer": "接着"
+        },
+        {
+          "prompt": "A:听说小区___有很多公司，很多年轻人都租住在附近。\nB:是的，所以周末时特别热闹。",
+          "answer": "周围"
+        },
+        {
+          "prompt": "A:这个房子怎么样?\nB:很大，___也大，里边除了沙发以外，还有一台大电视。",
+          "answer": "客厅"
+        },
+        {
+          "prompt": "A:关于租什么样的房子合适，你还有什么好___?\nB:除了离公司近以外，我觉得生活上方便也很重要。",
+          "answer": "建议"
+        }
+      ]
+    }
+  ],
+  "paragraphFill": {
+    "prompt": [
+      "小张最近换了一个比较理想的工作。由于新公司离她现在住的地方比较远，",
+      "。她在网上查找到一条出租信息，",
+      "。房东说，小张要租的房子不太大，",
+      "，房租不高，位置也比较好。接着，房东又建议小张过去看看。小张看了以后，",
+      "，就租了下来。"
+    ],
+    "options": ["就给房东打了电话", "觉得房子很不错", "她决定在公司附近租个房子", "但是很干净"],
+    "answers": [2, 0, 3, 1]
+  },
+  "makeSentences": [
+    {
+      "word": "房东",
+      "hint": "Đặt câu với từ này",
+      "answer": "房东正在带客人看房子。"
+    },
+    {
+      "word": "毛巾",
+      "hint": "Đặt câu với từ này",
+      "answer": "架子上放着许多毛巾。"
+    },
+    {
+      "word": "理想",
+      "hint": "Đặt câu với từ này",
+      "answer": "我的理想是考上北京大学。"
+    }
+  ],
+  "speaking": {
+    "titleVi": "Đóng vai (角色扮演)",
+    "prompt": "Một người đóng vai người thuê nhà, người còn lại đóng vai chủ nhà. Người thuê đến xem nhà và hỏi về giá thuê, tình trạng căn nhà và môi trường xung quanh. Chủ nhà giới thiệu chi tiết từng phương diện."
+  },
+  "writing": {
+    "titleVi": "Viết (写作)",
+    "prompt": "Nếu bạn vừa tốt nghiệp đại học và đang tìm thuê nhà, hãy viết mô tả yêu cầu thuê nhà của mình, ít nhất 120 chữ. ."
+  }
+}

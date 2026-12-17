@@ -1,0 +1,450 @@
+[
+  {
+    "id": 1,
+    "hanzi": "签证",
+    "pinyin": "qiānzhèng",
+    "pos": "n.",
+    "meaning": "thị thực, visa",
+    "examples": ["办签证", "这是我的签证。", "签证很重要。"],
+    "notes": [
+      "申请签证→ xin visa",
+      "办签证→ làm visa",
+      "签证到期→ visa hết hạn",
+      "签证有效期→ thời hạn visa"
+    ]
+  },
+  {
+    "id": 2,
+    "hanzi": "入学",
+    "pinyin": "rùxué",
+    "pos": "v.",
+    "meaning": "nhập học",
+    "examples": ["入学考试", "她九月份入学。"],
+    "notes": [
+      "入学考试→ kỳ thi nhập học",
+      "入学手续→ thủ tục nhập học",
+      "入学通知书→ giấy/thư thông báo nhập học",
+      "申请入学→ xin nhập học"
+    ]
+  },
+  {
+    "id": 3,
+    "hanzi": "通知",
+    "pinyin": "tōngzhī",
+    "pos": "v./n.",
+    "meaning": "thông báo (động từ); thông báo (danh từ)",
+    "examples": ["这个通知很重要。", "学校通知了入学时间。"],
+    "notes": [
+      "发通知→ gửi/phát thông báo",
+      "收到通知→ nhận được thông báo",
+      "通知书→ giấy thông báo"
+    ]
+  },
+  {
+    "id": 4,
+    "hanzi": "证件",
+    "pinyin": "zhèngjiàn",
+    "pos": "n.",
+    "meaning": "giấy tờ",
+    "examples": ["别忘带证件。", "请保管好自己的证件。"],
+    "notes": [
+      "身份证→ căn cước/CMND",
+      "护照→ hộ chiếu",
+      "学生证→ thẻ sinh viên",
+      "工作证→ thẻ nhân viên",
+      "有效证件→ giấy tờ hợp lệ",
+      "证件là từ chỉ giấy tờ nói chung, còn 证thường chỉ một loại giấy",
+      "chứng nhận cụ thể."
+    ]
+  },
+  {
+    "id": 5,
+    "hanzi": "材料",
+    "pinyin": "cáiliào",
+    "pos": "n.",
+    "meaning": "tài liệu, hồ sơ; nguyên vật liệu",
+    "examples": ["学习材料", "提交材料", "你准备好材料了吗？"],
+    "notes": [
+      "Cách dùng 1: 材料 = tài liệu, hồ sơ cần thiết (thường dùng khi xin việc, xin học, làm thủ tục...)",
+      "Cách dùng 2: 材料 = nguyên liệu, vật liệu",
+      "准备材料→ chuẩn bị tài liệu/hồ sơ",
+      "相关材料→ tài liệu liên quan",
+      "建筑材料→ vật liệu xây dựng",
+      "材料费→ phí vật liệu"
+    ]
+  },
+  {
+    "id": 6,
+    "hanzi": "证",
+    "pinyin": "zhèng",
+    "pos": "n.",
+    "meaning": "chứng nhận; giấy chứng nhận",
+    "examples": ["学生证/工作证", "这是我的身份证。", "请出示你的证件。"],
+    "notes": [
+      "身份证→ căn cước",
+      "学生证→ thẻ học sinh/sinh viên",
+      "毕业证→ bằng tốt nghiệp",
+      "结婚证→ giấy đăng ký kết hôn",
+      "驾驶证→ bằng lái xe"
+    ]
+  },
+  {
+    "id": 7,
+    "hanzi": "任何",
+    "pinyin": "rènhé",
+    "pos": "pron.",
+    "meaning": "bất kỳ, bất cứ, bất kể",
+    "examples": ["我没有任何问题。", "任何时间都可以来。"],
+    "notes": [
+      "任何人→ bất kỳ ai",
+      "任何事情→ bất cứ chuyện gì",
+      "任何问题→ bất kỳ vấn đề nào",
+      "任何地方→ bất cứ nơi nào",
+      "任何时间→ bất cứ lúc nào"
+    ]
+  },
+  {
+    "id": 8,
+    "hanzi": "食堂",
+    "pinyin": "shítáng",
+    "pos": "n.",
+    "meaning": "nhà ăn",
+    "examples": ["学校的食堂很好吃。", "我每天都在食堂吃饭。"],
+    "notes": [
+      "学校食堂→ nhà ăn trường học",
+      "公司食堂→ nhà ăn công ty",
+      "食堂饭菜→ đồ ăn trong nhà ăn",
+      "食堂管理员→ người quản lý nhà ăn"
+    ]
+  },
+  {
+    "id": 9,
+    "hanzi": "座",
+    "pinyin": "zuò",
+    "pos": "m.",
+    "meaning": "dùng cho núi, tòa nhà và các vật thể cố định không dễ di chuyển",
+    "examples": [
+      "一座楼/这座建筑",
+      "这是一座新大楼。",
+      "我家附近有一座公园。",
+      "\u0002 Các danh từthường đi với 座:"
+    ],
+    "notes": [
+      "一座山→ một ngọn núi",
+      "一座城市→ một thành phố",
+      "一座大楼→ một tòa nhà lớn",
+      "一座桥→ một cây cầu",
+      "一座建筑→ một công trình kiến trúc",
+      "一座寺庙→ một ngôi chùa",
+      "一座雕像→ một bức tượng"
+    ]
+  },
+  {
+    "id": 10,
+    "hanzi": "申请",
+    "pinyin": "shēnqǐng",
+    "pos": "v.",
+    "meaning": "xin; đăng ký",
+    "examples": ["申请表/提交申请", "我想申请学校的奖学金。", "我准备申请去北京工作。"],
+    "notes": [
+      "申请签证→ xin visa",
+      "申请奖学金→ xin học bổng",
+      "申请入学→ xin nhập học",
+      "申请表→ đơn đăng ký/đơn xin"
+    ]
+  },
+  {
+    "id": 11,
+    "hanzi": "奖学金",
+    "pinyin": "jiǎngxuéjīn",
+    "pos": "n.",
+    "meaning": "học bổng",
+    "examples": ["我正在申请学校的奖学金。", "他学习很好，获得了奖学金。"],
+    "notes": [
+      "申请+ 奖学金→ xin học bổng",
+      "获得/拿到+ 奖学金→ nhận/được học bổng",
+      "发放+ 奖学金→ cấp/phát học bổng"
+    ]
+  },
+  {
+    "id": 12,
+    "hanzi": "表现",
+    "pinyin": "biǎoxiàn",
+    "pos": "v.",
+    "meaning": "thể hiện; cư xử",
+    "examples": ["他在学校的表现很好。", "老师很满意我的表现。"],
+    "notes": []
+  },
+  {
+    "id": 13,
+    "hanzi": "获得",
+    "pinyin": "huòdé",
+    "pos": "v.",
+    "meaning": "giành được; đạt được",
+    "examples": ["他努力学习，获得了奖学金。", "我获得了这次比赛的第一名。"],
+    "notes": [
+      "获得 + thành tích / giải thưởng",
+      "获得 + sự vật trừu tượng: có được, đạt được những thứ mang tính trừu tượng như kinh nghiệm, cơ hội, sự giúp đỡ, sự công nhận..."
+    ]
+  },
+  {
+    "id": 14,
+    "hanzi": "要是",
+    "pinyin": "yàoshi",
+    "pos": "conj.",
+    "meaning": "nếu; giả sử",
+    "examples": ["要是下雨，我们就不去公园了。", "要是时间够，我想多学一会儿汉语。"],
+    "notes": []
+  },
+  {
+    "id": 15,
+    "hanzi": "减轻",
+    "pinyin": "jiǎnqīng",
+    "pos": "v.",
+    "meaning": "giảm bớt; làm nhẹ",
+    "examples": ["运动可以减轻压力。", "我们想办法减轻他的疼痛。"],
+    "notes": ["1. 减轻+ áp lực / gánh nặng / mức độ...", "2. 减轻+ bệnh / triệu chứng / đau đớn"]
+  },
+  {
+    "id": 16,
+    "hanzi": "经济",
+    "pinyin": "jīngjì",
+    "pos": "n.",
+    "meaning": "tình hình tài chính; kinh tế",
+    "examples": ["这个国家的经济发展很快。", "申请奖学金可以减轻经济压力。"],
+    "notes": []
+  },
+  {
+    "id": 17,
+    "hanzi": "压力",
+    "pinyin": "yālì",
+    "pos": "n.",
+    "meaning": "áp lực",
+    "examples": ["快考试了，我压力很大。", "不要给自己太大压力。"],
+    "notes": [
+      "工作/ 学习/ 生活+ 压力→ áp lực công việc/học tập/cuộc sống",
+      "减轻/ 增加/ 承受+ 压力→ giảm / tăng / chịu áp lực"
+    ]
+  },
+  {
+    "id": 18,
+    "hanzi": "加油",
+    "pinyin": "jiāyóu",
+    "pos": "v.",
+    "meaning": "cổ vũ; cố lên",
+    "examples": ["大家一起为运动员加油。", "明天就要比赛了，大家加油！"],
+    "notes": []
+  },
+  {
+    "id": 19,
+    "hanzi": "随着",
+    "pinyin": "suízhe",
+    "pos": "prep.",
+    "meaning": "cùng với, theo đà",
+    "examples": ["随着学习的深入，我越来越喜欢汉语。", "随着时间的变化，我慢慢适应了这里的生活。"],
+    "notes": []
+  },
+  {
+    "id": 20,
+    "hanzi": "课程",
+    "pinyin": "kèchéng",
+    "pos": "n.",
+    "meaning": "Khóa học, chương trình học, môn học",
+    "examples": ["这个学期的课程很多。", "我喜欢学校的汉语课程。"],
+    "notes": [
+      "学习/ 参加/ 选+ 课程: Học khóa học, tham gia khóa học, chọn môn học",
+      "课程+ 内容/ 安排/ 设计: Nội dung khóa học, sắp xếp khóa học, thiết kế khóa học"
+    ]
+  },
+  {
+    "id": 21,
+    "hanzi": "专业",
+    "pinyin": "zhuānyè",
+    "pos": "n./adj.",
+    "meaning": "từ/tính từ chuyên ngành; chuyên môn",
+    "examples": ["我是中文专业的学生。", "他选择了自己喜欢的专业。"],
+    "notes": []
+  },
+  {
+    "id": 22,
+    "hanzi": "本科",
+    "pinyin": "běnkē",
+    "pos": "n.",
+    "meaning": "chương trình đại học",
+    "examples": ["她现在正在读本科，毕业以后打", "算继续读研究生。", "他读完了本科四年的课程。"],
+    "notes": ["读/ 上/ 学+ 本科"]
+  },
+  {
+    "id": 23,
+    "hanzi": "硕士",
+    "pinyin": "shuòshì",
+    "pos": "n.",
+    "meaning": "Thạc sĩ",
+    "examples": ["我是北京大学的一名硕士生。", "他努力学习，准备明年申请硕士。"],
+    "notes": ["读/ 攻读/ 获得+ 硕士"]
+  },
+  {
+    "id": 24,
+    "hanzi": "研究生",
+    "pinyin": "yánjiūshēng",
+    "pos": "n.",
+    "meaning": "nghiên cứu sinh, học viên cao học, sau đại học",
+    "examples": ["他希望成为一名研究生。", "研究生的课程比较丰富。"],
+    "notes": ["硕士研究生→ nghiên cứu sinh thạc sĩ", "博士研究生→ nghiên cứu sinh tiến sĩ"]
+  },
+  {
+    "id": 25,
+    "hanzi": "博士",
+    "pinyin": "bóshì",
+    "pos": "n.",
+    "meaning": "Tiến sĩ",
+    "examples": ["我需要很多时间写博士论文。", "他获得了医学博士学位。"],
+    "notes": ["读/ 攻读/ 获得+ 博士"]
+  },
+  {
+    "id": 26,
+    "hanzi": "研究",
+    "pinyin": "yánjiū",
+    "pos": "v.",
+    "meaning": "học tập; nghiên cứu",
+    "examples": ["我们一起研究这个问题。", "她在大学研究中国历史。"],
+    "notes": []
+  },
+  {
+    "id": 27,
+    "hanzi": "活动",
+    "pinyin": "huódòng",
+    "pos": "n./v.",
+    "meaning": "từ/động từ hoạt động; di chuyển",
+    "examples": ["我喜欢参加各种各样的活动。", "周末我们一起参加集体活动。"],
+    "notes": []
+  },
+  {
+    "id": 28,
+    "hanzi": "通过",
+    "pinyin": "tōngguò",
+    "pos": "prep./v.",
+    "meaning": "từ/động từ xuyên qua, thông qua, vượt qua",
+    "examples": ["通过交流，我们更加了解彼此。", "通过这次活动，我认识了很多朋友。"],
+    "notes": [
+      "通过+ phương thức / cách thức + …",
+      "通过+ kỳ thi / kiểm tra → vượt qua, đỗ một kỳ thi hoặc kiểm tra."
+    ]
+  },
+  {
+    "id": 29,
+    "hanzi": "交流",
+    "pinyin": "jiāoliú",
+    "pos": "v.",
+    "meaning": "Giao lưu, trao đổi",
+    "examples": ["我们经常用汉语交流。", "我想成为文化交流的使者。"],
+    "notes": [
+      "跟/ 和+ người + 交流: Giao lưu với....",
+      "交流+ 经验/ 意见/ 信息/ 思想...: trao đổi về kinh nghiệm, ý kiến, thông tin..."
+    ]
+  },
+  {
+    "id": 30,
+    "hanzi": "适应",
+    "pinyin": "shìyìng",
+    "pos": "v.",
+    "meaning": "Thích nghi, thích ứng",
+    "examples": ["我慢慢适应了这里的生活。", "他很快适应了新的课程。"],
+    "notes": [
+      "适应+ 环境/ 生活/ 工作/ 气候...: Thích ứng môi trường, cuộc sống, công việc, khí hậu"
+    ]
+  },
+  {
+    "id": 31,
+    "hanzi": "将来",
+    "pinyin": "jiānglái",
+    "pos": "n.",
+    "meaning": "Tương lai",
+    "examples": ["将来我想成为一名博士。", "将来的生活会越来越好。"],
+    "notes": []
+  },
+  {
+    "id": 32,
+    "hanzi": "国际",
+    "pinyin": "guójì",
+    "pos": "adj./n.",
+    "meaning": "từ/danh từ quốc tế",
+    "examples": ["我的本科专业是国际中文教育。", "他参加了这次的国际交流活动。"],
+    "notes": []
+  },
+  {
+    "id": 33,
+    "hanzi": "当",
+    "pinyin": "dāng",
+    "pos": "v.",
+    "meaning": "1. làm, đảm nhiệm (nghề nghiệp, chức vụ); 2. khi",
+    "examples": ["弟弟想当警察。", "她当了三年医生。"],
+    "notes": [
+      "当+ nghề nghiệp / chức vụ",
+      "Nghĩa khác: 当+ thời gian / tình huống→ khi, lúc một việc xảy ra."
+    ]
+  },
+  {
+    "id": 34,
+    "hanzi": "教育",
+    "pinyin": "jiàoyù",
+    "pos": "n./v.",
+    "meaning": "giáo dục; dạy dỗ",
+    "examples": ["这所学校的教育水平很好。", "他很重视孩子的教育。"],
+    "notes": []
+  },
+  {
+    "id": 35,
+    "hanzi": "成为",
+    "pinyin": "chéngwéi",
+    "pos": "v.",
+    "meaning": "Trở thành",
+    "examples": ["我希望将来成为一名教师。", "他们已经成为好朋友了。"],
+    "notes": []
+  },
+  {
+    "id": 36,
+    "hanzi": "教师",
+    "pinyin": "jiàoshī",
+    "pos": "n.",
+    "meaning": "Giáo viên, giảng viên",
+    "examples": ["我的妈妈是一名汉语教师。", "他大学毕业以后去当教师了。"],
+    "notes": []
+  },
+  {
+    "id": 37,
+    "hanzi": "贸易",
+    "pinyin": "màoyì",
+    "pos": "n.",
+    "meaning": "Thương mại, mậu dịch",
+    "examples": ["国际贸易越来越发达。", "他在一家贸易公司工作。"],
+    "notes": []
+  },
+  {
+    "id": 38,
+    "hanzi": "方面",
+    "pinyin": "fāngmiàn",
+    "pos": "n.",
+    "meaning": "phương diện; khía cạnh",
+    "examples": ["他在学习方面很努力。", "这个国家在贸易方面发展很快。"],
+    "notes": ["在……方面", "从……方面来看"]
+  },
+  {
+    "id": 39,
+    "hanzi": "知识",
+    "pinyin": "zhīshi",
+    "pos": "n.",
+    "meaning": "kiến thức",
+    "examples": ["这本书里的知识很有用。", "我学到了很多专业知识。"],
+    "notes": ["学习/ 掌握/ 获得/ 积累+ 知识: Học kiến thức, nắm vững kiến thức, tích lũy kiến thức"]
+  },
+  {
+    "id": 40,
+    "hanzi": "另",
+    "pinyin": "lìng",
+    "pos": "pron.",
+    "meaning": "khác; cái khác",
+    "examples": ["他还有另一个想法。", "我有两个手机，一个在公司，另一个在家。"],
+    "notes": []
+  }
+]

@@ -1,0 +1,795 @@
+{
+  "id": 5,
+  "title": "“不怕辣”和“怕不辣”",
+  "sections": [
+    {
+      "id": "khoa-1",
+      "title": "课文1",
+      "vocab": [
+        {
+          "id": 1,
+          "hanzi": "至少",
+          "pinyin": "zhìshǎo",
+          "pos": "adv.",
+          "meaning": "ít nhất, tối thiểu",
+          "examples": ["我每天至少学习一小时汉语。", "买这本书至少需要五十块钱。"],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "hanzi": "中餐",
+          "pinyin": "zhōngcān",
+          "pos": "n.",
+          "meaning": "Món ăn Trung Quốc",
+          "examples": ["我很喜欢吃中餐。", "这家中餐馆很好吃。"],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "hanzi": "专门",
+          "pinyin": "zhuānmén",
+          "pos": "adv./adj.",
+          "meaning": "Chuyên, chuyên môn",
+          "examples": ["我专门来这里看你。", "这家店专门卖中餐。"],
+          "notes": []
+        },
+        {
+          "id": 4,
+          "hanzi": "煮",
+          "pinyin": "zhǔ",
+          "pos": "v.",
+          "meaning": "Luộc, nấu",
+          "examples": ["煮饭/煮熟", "我每天早上煮鸡蛋。", "妈妈在厨房煮面条。"],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "hanzi": "油",
+          "pinyin": "yóu",
+          "pos": "n.",
+          "meaning": "Dầu, dầu ăn",
+          "examples": ["加油！", "这道菜的油很多。", "炒菜需要一点油。"],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "hanzi": "道",
+          "pinyin": "dào",
+          "pos": "m.",
+          "meaning": "(lượng từ) dùng cho món ăn trong bữa, món, món (ăn), (món)...",
+          "examples": ["我今天学了一道新菜。", "这道题很难，我不会做。"],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "hanzi": "熟",
+          "pinyin": "shú/shóu",
+          "pos": "adj.",
+          "meaning": "chín; quen thuộc",
+          "examples": ["煮熟/熟悉", "米饭已经熟了。", "肉还没有熟，不能吃。"],
+          "notes": []
+        },
+        {
+          "id": 8,
+          "hanzi": "倒",
+          "pinyin": "dào",
+          "pos": "v.",
+          "meaning": "rót, đổ",
+          "examples": ["倒水倒酒", "我帮你倒饮料。", "请倒一点油在锅里。"],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "hanzi": "辣椒",
+          "pinyin": "làjiāo",
+          "pos": "n.",
+          "meaning": "Ớt",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "hanzi": "辣",
+          "pinyin": "là",
+          "pos": "adj.",
+          "meaning": "Cay",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "hanzi": "水煮鱼",
+          "pinyin": "Shuǐzhǔyú",
+          "pos": "tên riêng",
+          "meaning": "Cá luộc Tứ Xuyên (nấu trong dầu ớt)",
+          "examples": [],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "刘明",
+          "text": "这道菜是先用水把鱼煮熟，最后再倒上辣椒油，其实只有最上面那一层是油。你尝尝，对你来说辣不辣？"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "家月，你来中国至少两个月了，习惯吃中餐了吗？"
+        },
+        {
+          "speaker": "白家月",
+          "text": "习惯了，而且我很喜欢吃中国菜。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "辣是辣，但是非常好吃！"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "你还没吃过水煮鱼吧?这是我专门为你做的。"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "那你多吃点儿，不要客气。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "“熟”字有两个发音:口语里常读作“shóu”，比如“菜熟了”;在书面语和双音节词中常读作“shú”，比如“熟悉”.Chữ"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "范围副词“至少”",
+          "titleVi": "",
+          "examples": [
+            "家月，你来中国至少两个月了，习惯吃中餐了吗？",
+            "每年至少有两百名留学生来我校学习中文专业。",
+            "我们虽然没有见过面，但至少在网上聊过很多次，也算比较熟悉了。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A:这个房子是不是有点儿旧?\nB:旧是旧，不过___。",
+          "answers": ["至少很干净"]
+        },
+        {
+          "prompt": "A:老师，我刚入学，不知道应该选几门课。\nB:研究生一年级的时候，___。",
+          "answers": ["至少要选三门课"]
+        },
+        {
+          "prompt": "A:你现在怎么不坐公交车，每天骑电动车了?\nB:骑电动车___，我早上就不用太早出发了。",
+          "answers": ["至少能快十分钟"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "白家月来中国多久了?",
+          "options": ["不到两个月", "两个月", "两个多月", "两年多"],
+          "answer": 2
+        },
+        {
+          "question": "白家月觉得水煮鱼怎么样?",
+          "options": ["不好吃", "没做熟", "不太辣", "比较辣"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "白家月习惯吃中餐了吗？",
+          "answer": "习惯了，而且白家月很喜欢吃中国菜。"
+        },
+        {
+          "question": "水煮鱼是怎么做的?",
+          "answer": "水煮鱼这道菜是先用水把鱼煮熟，最后再倒上辣椒油。"
+        }
+      ],
+      "retell": "白家月，她习惯，而且。王一雪让她尝尝。白家月觉得这道菜看起来，更。王一雪告诉她，这道菜是先，最后再，其实只有白家月尝了以后，觉得，不过。王一雪让她，不要来中国至少两个月了吃中餐了她很喜欢吃中国菜水煮鱼不像水煮鱼“油煮鱼”用水把鱼煮熟倒上辣椒油最上面那一层是油很辣非常好吃多吃点儿客气"
+    },
+    {
+      "id": "khoa-2",
+      "title": "课文2",
+      "vocab": [
+        {
+          "id": 12,
+          "hanzi": "敢",
+          "pinyin": "gǎn",
+          "pos": "v.",
+          "meaning": "dám",
+          "examples": ["我不敢吃很辣的辣椒。", "他不敢晚上出门。"],
+          "notes": []
+        },
+        {
+          "id": 13,
+          "hanzi": "肚子",
+          "pinyin": "dùzi",
+          "pos": "n.",
+          "meaning": "bụng",
+          "examples": ["肚子饿肚子疼", "我的肚子饿了，想吃饭。", "吃太多辣椒，肚子会不舒服。"],
+          "notes": []
+        },
+        {
+          "id": 14,
+          "hanzi": "相同",
+          "pinyin": "xiāngtóng",
+          "pos": "adj.",
+          "meaning": "giống nhau",
+          "examples": ["他们的想法相同。", "我们有着相同的爱好。", "不同"],
+          "notes": []
+        },
+        {
+          "id": 15,
+          "hanzi": "顺序",
+          "pinyin": "shùnxù",
+          "pos": "n.",
+          "meaning": "thứ tự",
+          "examples": ["请按顺序排队。", "做菜要按照一定的顺序。"],
+          "notes": []
+        },
+        {
+          "id": 16,
+          "hanzi": "够",
+          "pinyin": "gòu",
+          "pos": "adv./v.",
+          "meaning": "thực sự đủ; đủ (để...)",
+          "examples": ["这些菜够吃了。", "睡眠不够会影响心情。", "这个房间够大，可以放桌子。"],
+          "notes": []
+        },
+        {
+          "id": 17,
+          "hanzi": "不够",
+          "pinyin": "búgòu",
+          "pos": "adv./v.",
+          "meaning": "không đủ; chưa đủ",
+          "examples": ["米饭不够，我还要一点。", "钱不够，我们换便宜一点的。"],
+          "notes": []
+        },
+        {
+          "id": 18,
+          "hanzi": "达到",
+          "pinyin": "dádào",
+          "pos": "v.",
+          "meaning": "đạt tới; đạt được",
+          "examples": ["这次考试没有达到老师的要求。", "现在房间已经达到了二十度。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "王一雪",
+          "text": "我听李文说，你现在也爱吃辣了？"
+        },
+        {
+          "speaker": "白家月",
+          "text": "中文真有意思，相同的字，顺序一换，意思就变了。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "是的，来中国以后，我越来越喜欢吃辣了。"
+        },
+        {
+          "speaker": "李文",
+          "text": "你的中文水平够高的，这都听懂了!你说得对，“不怕辣”是说不怕吃辣的菜，“怕不辣”是担心菜还不够辣呢。"
+        },
+        {
+          "speaker": "王一雪",
+          "text": "我们以前不太敢吃辣，吃完可能会肚子不舒服，不过现在也慢慢适应了。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "我还达不到“怕不辣”的水平，甚至也不能算“不怕辣”，只是喜欢吃辣!"
+        },
+        {
+          "speaker": "刘明",
+          "text": "对，我们现在都不怕辣了。家月，你是“不怕辣”还是“怕不辣”？"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "副词/动词“够”",
+          "titleVi": "",
+          "examples": [
+            "我尝了一下，还不够甜，再加一点儿糖吧。",
+            "你的中文水平够高的，这都听懂了！",
+            "明天请家月和李文来家里吃饭，四个菜够不够？"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Làm động từ, biểu thị sống lượng đã đáp ứng nhu cầu hoặc đạt đến một tiêu chuẩn hoặc một mức độ nào đó"
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A:这个箱子___，放不下这么多东西。\nB:那我再看看有没有别的箱子。",
+          "answers": ["不够大"]
+        },
+        {
+          "prompt": "A:你家房子___，不仅有上下两层，还有一个小花园。\nB:我买房的时候就想着要能住下一家五口人。",
+          "answers": ["够大的"]
+        },
+        {
+          "prompt": "A:完成这个工作需要三天，现在只有两天，时间___。\nB:那我再去跟经理说一下。",
+          "answers": ["不够"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "关于王一雪一家，可以知道什么?",
+          "options": ["现在不吃辣", "现在能吃辣", "以前敢吃辣", "以前爱吃辣"],
+          "answer": 1
+        },
+        {
+          "question": "白家月现在的口味(kǒuwèi, khẩu vị)是什么？",
+          "options": ["不吃辣", "爱吃辣", "不怕辣", "怕不辣"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "王一雪一家以前敢不敢吃辣?为什么?",
+          "answer": "王一雪一家以前不太敢吃辣，吃完可能会肚子不舒服，不过现在也慢慢适应了。"
+        },
+        {
+          "question": "“不怕辣”“怕不辣”都是什么意思?",
+          "answer": "“不怕辣”是说不怕吃辣的菜，“怕不辣”是担心菜还不够辣呢。"
+        }
+      ],
+      "retell": ""
+    },
+    {
+      "id": "khoa-3",
+      "title": "课文3",
+      "vocab": [
+        {
+          "id": 19,
+          "hanzi": "聚",
+          "pinyin": "jù",
+          "pos": "v.",
+          "meaning": "tụ họp, gặp gỡ",
+          "examples": ["周末我们聚一聚，一起吃个饭。", "大家聚在一起讨论这个问题。"],
+          "notes": []
+        },
+        {
+          "id": 20,
+          "hanzi": "午餐",
+          "pinyin": "wǔcān",
+          "pos": "n.",
+          "meaning": "bữa trưa",
+          "examples": ["我每天十二点吃午餐。", "我们一起去食堂吃午餐。", "早餐、晚餐"],
+          "notes": []
+        },
+        {
+          "id": 21,
+          "hanzi": "咸",
+          "pinyin": "xián",
+          "pos": "adj.",
+          "meaning": "mặn",
+          "examples": ["这道菜有点咸。", "今天的汤太咸了。"],
+          "notes": []
+        },
+        {
+          "id": 22,
+          "hanzi": "凉",
+          "pinyin": "liáng",
+          "pos": "adj.",
+          "meaning": "lạnh; mát",
+          "examples": ["天气变凉了，你多穿一点。", "这杯水很凉，不要马上喝。"],
+          "notes": []
+        },
+        {
+          "id": 23,
+          "hanzi": "酸",
+          "pinyin": "suān",
+          "pos": "adj.",
+          "meaning": "chua",
+          "examples": ["这个橘子有点酸。", "我喜欢吃酸酸的水果。"],
+          "notes": []
+        },
+        {
+          "id": 24,
+          "hanzi": "汤",
+          "pinyin": "tāng",
+          "pos": "n.",
+          "meaning": "canh, súp",
+          "examples": ["喝汤", "这个汤闻起来很香。", "我想喝一碗热汤。"],
+          "notes": []
+        },
+        {
+          "id": 25,
+          "hanzi": "各",
+          "pinyin": "gè",
+          "pos": "adv./pron.",
+          "meaning": "mỗi, từng",
+          "examples": ["各位", "我们各有一本词典。", "大家各说各的想法。"],
+          "notes": []
+        },
+        {
+          "id": 26,
+          "hanzi": "付",
+          "pinyin": "fù",
+          "pos": "v.",
+          "meaning": "trả (tiền)",
+          "examples": ["付钱支付", "这顿饭我来付钱。", "他已经付完钱了。"],
+          "notes": []
+        },
+        {
+          "id": 27,
+          "hanzi": "聚餐",
+          "pinyin": "jùcān",
+          "pos": "v.",
+          "meaning": "cùng nhau ăn",
+          "examples": ["明天晚上大家聚餐。", "周末我们和朋友聚餐。"],
+          "notes": []
+        },
+        {
+          "id": 28,
+          "hanzi": "辣子鸡",
+          "pinyin": "Làzijī",
+          "pos": "tên riêng",
+          "meaning": "Gà xào cay (kiểu Tứ Xuyên)",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": 29,
+          "hanzi": "松鼠鳜鱼",
+          "pinyin": "Sōngshǔ Guìyú",
+          "pos": "",
+          "meaning": "Cá quế sốt chua ngọt (hình sóc)",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": 30,
+          "hanzi": "红烧羊肉",
+          "pinyin": "Hóngshāo",
+          "pos": "Yángròu",
+          "meaning": "Thịt cừu hầm sốt nấu",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": 31,
+          "hanzi": "贵州",
+          "pinyin": "Guìzhōu",
+          "pos": "",
+          "meaning": "Quý Châu (tỉnh Quý Châu)",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": 32,
+          "hanzi": "酸汤米线",
+          "pinyin": "Suāntāng Mǐxiàn",
+          "pos": "Mì gạo kiểu Vân Nam với nước dùng",
+          "meaning": "chua",
+          "examples": [],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "周末，白家月、陈天中、李文和安妮聚在一起吃午餐。白家月想吃辣的，要了辣子鸡;陈天中爱吃甜的，想尝尝松鼠鳜鱼;李文更喜欢吃咸的，选了红烧羊肉和一道凉菜;安妮听说贵州酸汤很有名，点了酸汤米线。他们边吃边聊，非常愉快。",
+        "结账时，李文想请客，但大家觉得还是各付各的更合适。于是，李文付完钱后，大家把钱转给了他，还笑着说下次再一起聚餐。"
+      ],
+      "grammar": [
+        {
+          "title": "固定格式“各x各的\"",
+          "titleVi": "",
+          "examples": [
+            "大家觉得还是各付各的更合适。",
+            "到了办公室，大家就开始各忙各的了。",
+            "在图书馆里，大家都很安静，各看各的书。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Cấu trúc cố định Cấu trúc cố định hành động không ảnh hưởng lẫn nhau Cấu trúc cố định"
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "他们想买的东西不一样，到了商场以后就___。",
+          "answers": ["各买各的了"]
+        },
+        {
+          "prompt": "他们虽然住在一起，但是口味不同，___。",
+          "answers": ["所以就各吃各的"]
+        },
+        {
+          "prompt": "老师说完作业怎么做以后，大家就___，不再说话了。",
+          "answers": ["各做各的"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "陈天中点了什么菜?",
+          "options": ["辣子鸡", "松鼠鳜鱼", "红烧羊肉", "酸汤米线"],
+          "answer": 1
+        },
+        {
+          "question": "李文喜欢吃什么口味的菜?",
+          "options": ["辣的", "甜的", "咸的", "辣的"],
+          "answer": 2
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "白家月点了什么菜?为什么?",
+          "answer": "白家月想吃辣的，要了辣子鸡。"
+        },
+        {
+          "question": "他们是怎么结账的?",
+          "answer": "结账时，李文想请客，但大家觉得还是各付各的更合适。于是，李文付完钱后，大家把钱转给了他。"
+        }
+      ],
+      "retell": "周末，白家月、陈天中、李文和安妮吃午餐。白家月，要了辣子鸡;陈天中，想尝尝松鼠鳜鱼;李文更喜欢，选了红烧羊肉和;安妮听说贵州酸汤，点了酸汤米线。他们，非常愉快。结账时，李文，但大家觉得还是更合适。于是，李文，大家，还笑着说聚在一起想吃辣的爱吃甜的吃咸的一道凉菜很有名边吃边聊想请客各付各的付完钱后把钱转给了他下次再一起聚餐"
+    },
+    {
+      "id": "khoa-4",
+      "title": "课文4",
+      "vocab": [
+        {
+          "id": 33,
+          "hanzi": "随意",
+          "pinyin": "suíyì",
+          "pos": "adj.",
+          "meaning": "tùy ý, thoải mái",
+          "examples": ["在家里，你可以随意坐。", "请随意，不要客气。"],
+          "notes": []
+        },
+        {
+          "id": 34,
+          "hanzi": "正式",
+          "pinyin": "zhèngshì",
+          "pos": "adj.",
+          "meaning": "chính thức",
+          "examples": ["今天的会议很正式。", "他穿了一件正式的衣服。"],
+          "notes": []
+        },
+        {
+          "id": 35,
+          "hanzi": "普通",
+          "pinyin": "pǔtōng",
+          "pos": "adj.",
+          "meaning": "bình thường",
+          "examples": ["普通人普通话", "我只是一个普通的学生。", "这件衣服很普通，但是舒服。"],
+          "notes": []
+        },
+        {
+          "id": 36,
+          "hanzi": "重视",
+          "pinyin": "zhòngshì",
+          "pos": "v.",
+          "meaning": "coi trọng",
+          "examples": ["老师很重视这次考试。", "我们要重视自己的健康。"],
+          "notes": []
+        },
+        {
+          "id": 37,
+          "hanzi": "座位",
+          "pinyin": "zuòwèi",
+          "pos": "n.",
+          "meaning": "chỗ ngồi",
+          "examples": ["这个座位是空的。", "这家饭店没座位了。"],
+          "notes": []
+        },
+        {
+          "id": 38,
+          "hanzi": "安排",
+          "pinyin": "ānpái",
+          "pos": "v.",
+          "meaning": "sắp xếp",
+          "examples": ["安排工作", "时间已经安排好了。", "我来安排明天的聚餐。"],
+          "notes": []
+        },
+        {
+          "id": 39,
+          "hanzi": "按照",
+          "pinyin": "ànzhào",
+          "pos": "prep.",
+          "meaning": "theo, căn cứ theo",
+          "examples": ["按照要求按照规定", "请按照这个顺序排队。", "按照计划，我们明天聚餐。"],
+          "notes": []
+        },
+        {
+          "id": 40,
+          "hanzi": "年龄",
+          "pinyin": "niánlíng",
+          "pos": "n.",
+          "meaning": "tuổi",
+          "examples": ["我们的年龄差不多。", "他的年龄比我大两岁。"],
+          "notes": []
+        },
+        {
+          "id": 41,
+          "hanzi": "面对",
+          "pinyin": "miànduì",
+          "pos": "v.",
+          "meaning": "quay mặt về, đối diện với",
+          "examples": ["我们要勇敢面对困难。", "面对这个问题，大家一起想办法。"],
+          "notes": []
+        },
+        {
+          "id": 42,
+          "hanzi": "主人",
+          "pinyin": "zhǔrén",
+          "pos": "n.",
+          "meaning": "chủ nhà, chủ tiệc",
+          "examples": ["小猫的主人找不到它了。", "房子的主人是一位老人。"],
+          "notes": []
+        },
+        {
+          "id": 43,
+          "hanzi": "等",
+          "pinyin": "děng",
+          "pos": "prep.",
+          "meaning": "cho đến khi",
+          "examples": ["等等等会儿", "我在楼下等你。", "请等一下，我马上就来。"],
+          "notes": []
+        },
+        {
+          "id": 44,
+          "hanzi": "尊重",
+          "pinyin": "zūnzhòng",
+          "pos": "v.",
+          "meaning": "tôn trọng",
+          "examples": ["我们要尊重每一个人。", "互相尊重，才能好好交流。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "今天吃饭的时候，大家坐得比较随意。李文告诉白家月，在中国，正式聚餐和普通聚餐不同，正式聚餐时人们比较重视座位的安排，比如可以按照年龄大小来安排，年龄比较大的客人往往会坐在中间或者面对门口的座位。大家坐下时，主人会请客人先坐。如果聚餐时有老人，年轻人要等老人坐下后再坐。",
+        "白家月听后觉得很有意思，她认为这么做是照顾客人、尊重老人的表现。"
+      ],
+      "grammar": [
+        {
+          "title": "本课中“等”",
+          "titleVi": "",
+          "examples": [
+            "如果聚餐时有老人，年轻人要等老人坐下后再坐。",
+            "等我写完作业，再跟你出去玩。",
+            "等我们到火车站的时候，火车已经开走了。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Trong bài này, “等\"là một giới từ, mang nghĩa “cho đến khi”, dùng để dẫn ra thời gian, điều kiện time condition condition"
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "别着急，___就去找你。",
+          "answers": ["等我忙完了"]
+        },
+        {
+          "prompt": "___，你就能先花钱再还钱了。",
+          "answers": ["等你办了信用卡以后"]
+        },
+        {
+          "prompt": "___，走路十分钟就到公司了。",
+          "answers": ["等我搬进新家以后"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "一般来说，什么人会坐面对门口的座位?",
+          "options": ["主人", "主人的家人", "年龄小的客人", "年龄大的客人"],
+          "answer": 3
+        },
+        {
+          "question": "一般来说，正式聚餐时，谁先坐下?",
+          "options": ["主人", "老人", "小孩子", "年轻人"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "正式聚餐时，可以怎么安排座位?",
+          "answer": "正式聚餐时可以按照年龄大小来安排，年龄比较大的客人往往会坐在中间或者面对门口的座位。"
+        },
+        {
+          "question": "白家月怎么看这种座位安排方式?",
+          "answer": "白家月听后觉得很有意思，她认为这么做是照顾客人、尊重老人的表现。"
+        }
+      ],
+      "retell": ""
+    }
+  ],
+  "wordBanks": [
+    {
+      "title": "选词填空（1–5）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["熟", "敢", "油", "专门", "肚子"],
+      "items": [
+        {
+          "prompt": "家里没___了，你去超市买一瓶吧。",
+          "answer": "油"
+        },
+        {
+          "prompt": "这道菜看起来太辣了，我不___吃。",
+          "answer": "敢"
+        },
+        {
+          "prompt": "我___有点儿不舒服，想休息一下。",
+          "answer": "肚子"
+        },
+        {
+          "prompt": "已经煮了十多分钟了，饺子___了吧？",
+          "answer": "熟"
+        },
+        {
+          "prompt": "这是我___为你准备的礼物，希望你喜欢。",
+          "answer": "专门"
+        }
+      ]
+    },
+    {
+      "title": "选词填空（6–10）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["凉", "咸", "付", "重视", "座位"],
+      "items": [
+        {
+          "prompt": "A:请问，这个___有人吗?\nB:没有人，您坐吧。",
+          "answer": "座位"
+        },
+        {
+          "prompt": "A:你尝尝，这道菜是不是做得太___了?\nB:嗯，是的，我跟服务员说一下。",
+          "answer": "咸"
+        },
+        {
+          "prompt": "A:你们怎么还不吃?一会儿菜都___了。\nB:我们在等你呢，一起吃更热闹。",
+          "answer": "凉"
+        },
+        {
+          "prompt": "A:我发现早上出来跑步的人变多了。\nB:是啊，因为人们越来越___身体健康了。",
+          "answer": "重视"
+        },
+        {
+          "prompt": "A:这是我去超市帮你带的东西。\nB:谢谢!多少钱?我把钱___给你。",
+          "answer": "付"
+        }
+      ]
+    }
+  ],
+  "paragraphFill": {
+    "prompt": [
+      "周末，白家月请大家一起吃饭，",
+      "。点菜时，白家月让大家想吃什么就点什么，并说自己很喜欢这家饭店的菜，味道特别好。王一雪建议每个人先点一个自己喜欢的菜，",
+      "。王一雪要了一个汤，李文选了一道凉菜，",
+      "，白家月最后点了一道肉菜。",
+      "，边吃边聊，非常开心。"
+    ],
+    "options": [
+      "不够再加",
+      "刘明和两个孩子也各点了一道菜",
+      "大家聚在一起",
+      "感谢他们这段时间对自己的照顾"
+    ],
+    "answers": [3, 0, 1, 2]
+  },
+  "makeSentences": [
+    {
+      "word": "午餐",
+      "hint": "Đặt câu với từ này",
+      "answer": "今天吃午餐的时候，我们点了很多菜。"
+    },
+    {
+      "word": "辣",
+      "hint": "Đặt câu với từ này",
+      "answer": "这道菜看起来很辣，我不敢吃。"
+    },
+    {
+      "word": "汤",
+      "hint": "Đặt câu với từ này",
+      "answer": "这个汤看起来很好喝。"
+    }
+  ],
+  "speaking": {
+    "titleVi": "Đóng vai (角色扮演)",
+    "prompt": "Bạn mời bạn bè người Trung Quốc đến nhà mình làm khách, vừa ăn vừa trò chuyện về văn hóa ẩm thực của mỗi nước, bao gồm các loại món ăn và hương vị, cảm nhận khi ăn, quy tắc trên bàn ăn,..."
+  },
+  "writing": {
+    "titleVi": "Viết (写作)",
+    "prompt": "Lễ hội ẩm thực trong trường sắp diễn ra. Để giúp mọi người hiểu rõ hơn về văn hóa ẩm thực của đất nước bạn, hãy dựa vào nội dung thảo luận ở trên, viết một đoạn văn giới thiệu, không ít hơn 120 chữ"
+  }
+}

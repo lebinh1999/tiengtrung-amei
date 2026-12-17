@@ -1,0 +1,800 @@
+{
+  "id": 6,
+  "title": "我陪你去看病",
+  "sections": [
+    {
+      "id": "khoa-1",
+      "title": "课文1",
+      "vocab": [
+        {
+          "id": 1,
+          "hanzi": "咳嗽",
+          "pinyin": "késou",
+          "pos": "v.",
+          "meaning": "Ho, ho khan",
+          "examples": ["他最近经常咳嗽。", "咳嗽的时候要多喝水。"],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "hanzi": "咳",
+          "pinyin": "ké",
+          "pos": "v.",
+          "meaning": "Ho",
+          "examples": ["他咳得很厉害。", "他一受凉就咳。"],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "hanzi": "厉害",
+          "pinyin": "lìhai",
+          "pos": "adj.",
+          "meaning": "Nghiêm trọng, dữdội, ghê gớm, giỏi giang, lợi hại",
+          "examples": ["学习很厉害", "他头疼得厉害。", "他发烧发得很厉害。"],
+          "notes": []
+        },
+        {
+          "id": 4,
+          "hanzi": "严重",
+          "pinyin": "yánzhòng",
+          "pos": "adj.",
+          "meaning": "Nghiêm trọng, trầm trọng",
+          "examples": ["这个问题很严重。", "她伤得很严重，要去医院。"],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "hanzi": "赶快",
+          "pinyin": "gǎnkuài",
+          "pos": "adv.",
+          "meaning": "ngay lập tức; không chậm trễ",
+          "examples": ["下雨了，我们赶快回家。", "时间不多，赶快走。"],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "hanzi": "陪",
+          "pinyin": "péi",
+          "pos": "v.",
+          "meaning": "đi cùng, đồng hành, hộ tống",
+          "examples": ["谢谢你陪我。", "她陪奶奶去买菜。"],
+          "notes": [
+            "Các từghép thông dụng với 陪(péi)",
+            "陪伴→ ởbên, đồng hành, bầu bạn",
+            "陪同→ đi cùng, tháp tùng",
+            "陪客→ tiếp khách, ngồi cùng khách"
+          ]
+        },
+        {
+          "id": 7,
+          "hanzi": "翻译",
+          "pinyin": "fānyì",
+          "pos": "v./n.",
+          "meaning": "phiên dịch; dịch; phiên dịch viên; biên dịch viên",
+          "examples": ["他帮我翻译句子。", "请帮我翻译成中文。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "白家月",
+          "text": "喂，李文，我身体不舒服。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "我也这么想，不过我来中国后还没去过医院，不知道怎么在中国的医院看病。"
+        },
+        {
+          "speaker": "李文",
+          "text": "你怎么了?听你的声音，好像感冒了。"
+        },
+        {
+          "speaker": "李文",
+          "text": "没关系，我陪你一起去，还能帮你翻译。你在家等一下，我现在就去接你。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "对，我还发烧,一直咳嗽,咳得很厉害。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "那挺严重的，最好赶快去医院检查一下。"
+        },
+        {
+          "speaker": "李文",
+          "text": "太好了!有你陪着，我就放心多了。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "形容词“厉害”",
+          "titleVi": "",
+          "examples": [
+            "我还发烧，一直咳嗽，咳得很厉害。",
+            "我昨天跑步跑多了，今天腿疼得厉害。",
+            "这道菜辣得厉害，我吃了一口就不敢再吃了。",
+            "是“动词+得+(副词)+厉害”“形容词+得+厉害”。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A:外面刮风了，咱们是现在走还是过一会儿再走?\nB:我看___，咱们等会儿再走吧。",
+          "answers": ["风刮得厉害"]
+        },
+        {
+          "prompt": "A:我已经咳嗽好几天了，今天还有点儿发烧。\nB:我看你___，快去医院看看吧。",
+          "answers": ["病得很厉害"]
+        },
+        {
+          "prompt": "A:你怎么了?哪儿不舒服吗?\nB:我刚吃完冰激凌，现在___。",
+          "answers": ["肚子疼得厉害"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "李文让白家月做什么?",
+          "options": ["在家休息", "陪他去医院", "去医院检查", "给他当翻译"],
+          "answer": 2
+        },
+        {
+          "question": "白家月担心什么?",
+          "options": ["不知道吃什么药", "不知道怎么看病", "不知道哪家医院好", "身体越来越不舒服"],
+          "answer": 1
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "白家月怎么了？",
+          "answer": "白家月感冒了还发烧,一直咳嗽,咳得很厉害。"
+        },
+        {
+          "question": "李文为什么要陪白家月去医院?",
+          "answer": "白家月来中国后还没去过医院，不知道怎么在中国的医院看病，李文陪她去还能帮她翻译。"
+        }
+      ],
+      "retell": "白家月给李文打电话，告诉他自己，发烧，一直，还。李文觉得她病得，建议她。不过，白家月来中国后不知道。李文让她在家，说马上去去医院，还能帮她。白家月觉得，有，她就身体不舒服咳嗽咳得很厉害挺严重的赶快去医院检查一下还没去过医院怎么在中国的医院看病等一下接她陪她一起翻译李文陪着放心多了"
+    },
+    {
+      "id": "khoa-2",
+      "title": "课文2",
+      "vocab": [
+        {
+          "id": 8,
+          "hanzi": "护士",
+          "pinyin": "hùshi",
+          "pos": "n.",
+          "meaning": "Y tá, điều dưỡng",
+          "examples": ["这位护士非常细心。", "医院里的护士很辛苦。"],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "hanzi": "表",
+          "pinyin": "biǎo",
+          "pos": "n.",
+          "meaning": "biểu mẫu; bảng",
+          "examples": ["填表/表格", "这张表要认真填写。", "请把这张表交给我。"],
+          "notes": [
+            "⭐Cụm từmởrộng:",
+            "表格→ bảng, biểu mẫu",
+            "时间表→ thời gian biểu, lịch trình",
+            "课程表→ thời khóa biểu",
+            "成绩表→ bảng thành tích / bảng điểm",
+            "登记表→ biểu mẫu đăng ký"
+          ]
+        },
+        {
+          "id": 10,
+          "hanzi": "性别",
+          "pinyin": "xìngbié",
+          "pos": "n.",
+          "meaning": "giới tính",
+          "examples": ["这张表需要填写性别。", "请写清楚你的性别和国家。"],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "hanzi": "国籍",
+          "pinyin": "guójí",
+          "pos": "n.",
+          "meaning": "quốc tịch",
+          "examples": ["请在这一栏写上国籍。", "这张表格要写国籍和地址。"],
+          "notes": []
+        },
+        {
+          "id": 12,
+          "hanzi": "家庭",
+          "pinyin": "jiātíng",
+          "pos": "n.",
+          "meaning": "gia đình",
+          "examples": ["家庭成员", "我的家庭有三口人。", "他的家庭很幸福。"],
+          "notes": []
+        },
+        {
+          "id": 13,
+          "hanzi": "地址",
+          "pinyin": "dìzhǐ",
+          "pos": "n.",
+          "meaning": "địa chỉ",
+          "examples": ["家庭地址", "请写下你的收货地址。", "这张表要填写地址。"],
+          "notes": []
+        },
+        {
+          "id": 14,
+          "hanzi": "挂号",
+          "pinyin": "guàhào",
+          "pos": "v.",
+          "meaning": "đăng ký (đặc biệt là tại bệnh viện)",
+          "examples": ["我今天去医院挂号。", "你可以在手机上挂号。"],
+          "notes": [
+            "⭐Cụm từmởrộng:",
+            "挂号看病→ đăng ký khám bệnh",
+            "网上挂号→ đăng ký khám online",
+            "预约挂号→ đặt lịch khám",
+            "挂号费→ phí đăng ký khám",
+            "挂号窗口→ quầy đăng ký khám"
+          ]
+        },
+        {
+          "id": 15,
+          "hanzi": "排队",
+          "pinyin": "páiduì",
+          "pos": "v.",
+          "meaning": "Xếp hàng",
+          "examples": ["大家排队挂号。", "很多人在窗口排队。"],
+          "notes": []
+        },
+        {
+          "id": 16,
+          "hanzi": "大厅",
+          "pinyin": "dàtīng",
+          "pos": "n.",
+          "meaning": "sảnh (chính)",
+          "examples": ["请在大厅等我。", "医院的大厅在一楼。"],
+          "notes": []
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "李文",
+          "text": "护士，您好，我的这位外国朋友生病了，第一次来这里看病，需要怎么做？"
+        },
+        {
+          "speaker": "护士",
+          "text": "没问题，您拿着病人的护照去挂号吧。"
+        },
+        {
+          "speaker": "李文",
+          "text": "请在这张表上写上病人的姓名、性别、国籍、年龄、电话号码和家庭地址。"
+        },
+        {
+          "speaker": "护士",
+          "text": "家月，我去排队挂号，你先在大厅休息，别着急。"
+        },
+        {
+          "speaker": "白家月",
+          "text": "好的，真是太谢谢你了！"
+        },
+        {
+          "speaker": "李文",
+          "text": "我写好了，您看看，这样可以吗？"
+        },
+        {
+          "speaker": "李文",
+          "text": "你跟我有什么好客气的。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "固定格式“(没)有什么(好)x的”",
+          "titleVi": "",
+          "examples": [
+            "你跟我有什么好客气的。",
+            "这种事在网上有很多，没有什么奇怪的。",
+            "我觉得这家商场里的东西都很一般，没有什么好买的。",
+            "某种感受或状态。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "không cần có cảm giác/trạng thái nhất định. V. V. Adj."
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "A:你怎么这么快就打扫完房间了?\nB:前天刚打扫过，还很干净，___。",
+          "answers": ["有什么好打扫的"]
+        },
+        {
+          "prompt": "A:你的病严重吗?我特别担心。\nB:放心吧，我得的只是小感冒，___。",
+          "answers": ["有什么好担心的"]
+        },
+        {
+          "prompt": "A:你敢一个人看这个电影吗?我陪你一起看吧。\nB:谢谢你，___。",
+          "answers": ["没有什么不敢的"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "护士让李文做什么?",
+          "options": ["排队等医生", "在大厅休息", "把护照交给她", "在表上写病人的信息"],
+          "answer": 3
+        },
+        {
+          "question": "李文要去做什么？",
+          "options": ["挂号", "买药", "办护照", "找医生"],
+          "answer": 0
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "李文要在表上写什么?",
+          "answer": "李文要在表上写病人的姓名、性别、国籍、年龄、电话号码和家庭地址。"
+        },
+        {
+          "question": "李文让白家月做什么?",
+          "answer": "李文让白家月先在大厅休息，别着急。"
+        }
+      ],
+      "retell": ""
+    },
+    {
+      "id": "khoa-3",
+      "title": "课文3",
+      "vocab": [
+        {
+          "id": 17,
+          "hanzi": "偶尔",
+          "pinyin": "ǒu ěr",
+          "pos": "phó từ/tính từ",
+          "meaning": "thỉnh thoảng; không thường xuyên",
+          "examples": ["我偶尔头疼。", "我偶尔会咳嗽。"],
+          "notes": []
+        },
+        {
+          "id": 18,
+          "hanzi": "身",
+          "pinyin": "shēn",
+          "pos": "n./m.",
+          "meaning": "cơ thể; vừa vặn (quần áo)",
+          "examples": ["身体/身上", "我的身上出了很多汗。", "水洒在了她的身上。"],
+          "notes": []
+        },
+        {
+          "id": 19,
+          "hanzi": "结果",
+          "pinyin": "jiéguǒ",
+          "pos": "danh từ/liên từ",
+          "meaning": "kết quả; do đó",
+          "examples": ["我在等检查结果。", "这个结果我很满意。"],
+          "notes": []
+        },
+        {
+          "id": 20,
+          "hanzi": "性",
+          "pinyin": "xìng",
+          "pos": "suf.",
+          "meaning": "dùng để chỉ tính chất, thuộc tính, phạm vi cụ thể, v.v.",
+          "examples": ["重要性/可能性", "流行性感冒很常见。", "这个产品的安全性很高。"],
+          "notes": []
+        },
+        {
+          "id": 21,
+          "hanzi": "体温",
+          "pinyin": "tǐwēn",
+          "pos": "n.",
+          "meaning": "nhiệt độ (cơ thể)",
+          "examples": ["护士帮我量体温。", "我的体温很高。"],
+          "notes": ["量体温→ đo nhiệt độcơ thể", "体温计→ nhiệt kế"]
+        },
+        {
+          "id": 22,
+          "hanzi": "降",
+          "pinyin": "jiàng",
+          "pos": "v.",
+          "meaning": "giảm; hạ xuống",
+          "examples": ["他的体温降下来了。", "今天的气温降了很多。"],
+          "notes": [
+            "降温→ giảm nhiệt độ, hạ nhiệt",
+            "降价→ giảm giá",
+            "下降→ giảm xuống",
+            "降低→ hạthấp, giảm thấp",
+            "降落→ hạcánh"
+          ]
+        },
+        {
+          "id": 23,
+          "hanzi": "光",
+          "pinyin": "guāng",
+          "pos": "adv.",
+          "meaning": "chỉ; đơn thuần",
+          "examples": ["光吃药不管用。", "光说不行，要去做。"],
+          "notes": []
+        },
+        {
+          "id": 24,
+          "hanzi": "打针",
+          "pinyin": "dǎzhēn",
+          "pos": "v.",
+          "meaning": "tiêm; được tiêm",
+          "examples": ["护士准备给我打针。", "我有点害怕打针。"],
+          "notes": []
+        },
+        {
+          "id": 25,
+          "hanzi": "有效",
+          "pinyin": "yǒuxiào",
+          "pos": "v.",
+          "meaning": "có hiệu quả",
+          "examples": ["这个药对感冒很有效。", "这个方法很有效。"],
+          "notes": []
+        },
+        {
+          "id": 26,
+          "hanzi": "按时",
+          "pinyin": "ànshí",
+          "pos": "adv.",
+          "meaning": "đúng giờ, đúng thời hạn",
+          "examples": ["你要按时吃药。", "请按时到校。"],
+          "notes": []
+        },
+        {
+          "id": 27,
+          "hanzi": "汗",
+          "pinyin": "hàn",
+          "pos": "n.",
+          "meaning": "Mồhôi",
+          "examples": ["他发烧，出了很多汗。", "运动之后，身上都是汗。"],
+          "notes": [
+            "出汗→ ra mồhôi",
+            "流汗→ đổ mồ hôi",
+            "汗水→ mồhôi",
+            "汗珠→ giọt mồhôi",
+            "满头大汗→ mồhôi đầy đầu",
+            "一身汗→ mồhôi đầy người"
+          ]
+        },
+        {
+          "id": 28,
+          "hanzi": "醒",
+          "pinyin": "xǐng",
+          "pos": "v.",
+          "meaning": "Tỉnh, tỉnh giấc",
+          "examples": ["我早上六点醒。", "夜里咳嗽，我常常醒。"],
+          "notes": [
+            "醒来→ tỉnh dậy",
+            "睡醒→ ngủdậy, tỉnh giấc",
+            "清醒→ tỉnh táo",
+            "叫醒→ gọi dậy, đánh thức"
+          ]
+        },
+        {
+          "id": 29,
+          "hanzi": "感觉",
+          "pinyin": "gǎnjué",
+          "pos": "v./n.",
+          "meaning": "cảm thấy; cảm giác",
+          "examples": ["她感觉身体很难受。", "这里给人的感觉很舒服。"],
+          "notes": []
+        },
+        {
+          "id": 30,
+          "hanzi": "低",
+          "pinyin": "dī",
+          "pos": "adj.",
+          "meaning": "thấp; dưới mức trung bình",
+          "examples": ["温度低", "这个东西价格很低。", "请把声音放低一点。"],
+          "notes": []
+        },
+        {
+          "id": 31,
+          "hanzi": "难受",
+          "pinyin": "nánshòu",
+          "pos": "adj.",
+          "meaning": "khó chịu",
+          "examples": ["我身体很难受。", "听到这个消息，他很难受。"],
+          "notes": []
+        }
+      ],
+      "passage": [
+        "下午白家月去看病了，她告诉医生，自己平时身体不错，偶尔才会生一次病。这次她病得很厉害，头也一直疼，身上一点儿力气都没有。医生给她做了检查，检查结果出来后，发现她得了比较严重的流行性感冒。医生告诉她，现在需要把体温降下来，光吃药恐怕不够，打针会更有效。医生还让她回家以后按时吃药，多喝水，多休息。",
+        "晚上，白家月睡觉时出了一身汗。第二天醒来时，她感觉头不那么疼了，体温也低了一些，身体不那么难受了。"
+      ],
+      "grammar": [
+        {
+          "title": "频率副词“偶尔”",
+          "titleVi": "",
+          "examples": [
+            "她告诉医生，自己平时身体不错，偶尔才会生一次病。",
+            "我一般都在学校食堂吃饭，偶尔会跟朋友一起出去吃。",
+            "他经常在家看电影，偶尔才去电影院看。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": ""
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "我一般坐公交车，___来学校。(自行车)",
+          "answers": ["偶尔骑自行车"]
+        },
+        {
+          "prompt": "我喜欢吃辣的菜，不过___。(甜)",
+          "answers": ["偶尔也想吃点儿甜的"]
+        },
+        {
+          "prompt": "我一般在网上买东西，___。(商场)",
+          "answers": ["偶尔才去商场买"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "白家月告诉医生什么了?",
+          "options": ["她总出汗", "她吃过药了", "她体温很低", "她一直头疼"],
+          "answer": 3
+        },
+        {
+          "question": "第二天，白家月怎么样了?",
+          "options": ["头更疼了", "更不舒服了", "体温变高了", "不那么难受了"],
+          "answer": 3
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "白家月得了什么病?",
+          "answer": "白家月得了比较严重的流行性感冒。"
+        },
+        {
+          "question": "医生让白家月做什么?",
+          "answer": "医生告诉她，现在需要把体温降下来，光吃药恐怕不够，打针会更有效。医生还让她回家以后按时吃药，多喝水，多休息。"
+        }
+      ],
+      "retell": "下午白家月去看病了，她告诉医生，自己，偶尔。这次她，头也，身上。医生给她，检查结果发现她得了。医生建议她，因为那样。医生还让她回家以后，多多。晚上，白家月睡觉时。第二天醒来时，她感觉头，体温，身体平时身体不错才会生一次病病得很厉害一直疼一点儿力气都没有做了检查出来后比较严重的流行性感冒打针更有效按时吃药喝水休息出了一身汗不那么疼了也低了一些不那么难受了"
+    },
+    {
+      "id": "khoa-4",
+      "title": "课文4",
+      "vocab": [
+        {
+          "id": 32,
+          "hanzi": "通",
+          "pinyin": "tōng",
+          "pos": "v.",
+          "meaning": "Thông, xuyên suốt; qua; hiểu rõ; phổ biến",
+          "examples": ["我跟你说不通。", "我想不通这件事。"],
+          "notes": [
+            "通过→ thông qua, vượt qua",
+            "通道→ lối đi, đường thông",
+            "交通→ giao thông",
+            "通电话→ nói chuyện điện thoại",
+            "通风→ thông gió"
+          ]
+        },
+        {
+          "id": 33,
+          "hanzi": "过程",
+          "pinyin": "guòchéng",
+          "pos": "n.",
+          "meaning": "Quá trình",
+          "examples": ["学习汉语的过程很有意思。", "我很喜欢工作的过程。"],
+          "notes": []
+        },
+        {
+          "id": 34,
+          "hanzi": "部",
+          "pinyin": "bù",
+          "pos": "n.",
+          "meaning": "khoa; bộ phận",
+          "examples": ["我的姐姐在销售部工作。", "我想去这个学校的国际部。"],
+          "notes": [
+            "部分→ bộ phận, một phần",
+            "全部→ toàn bộ, tất cả",
+            "部⻔→ phòng ban, bộ phận",
+            "部队→ quân đội, đơn vị quân đội",
+            "部⻓→ bộ trưởng, trưởng bộ phận"
+          ]
+        },
+        {
+          "id": 35,
+          "hanzi": "收费",
+          "pinyin": "shōufèi",
+          "pos": "v.",
+          "meaning": "Thu phí, tính phí",
+          "examples": ["这个景区不收费。", "我们马上路过收费站。", "#免费"],
+          "notes": []
+        },
+        {
+          "id": 36,
+          "hanzi": "情况",
+          "pinyin": "qíngkuàng",
+          "pos": "n.",
+          "meaning": "tình trạng; tình hình",
+          "examples": ["我不了解这里的情况。", "他跟我说了学校的情况。"],
+          "notes": []
+        },
+        {
+          "id": 37,
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "pos": "v.",
+          "meaning": "nhằm, để, đểmà",
+          "examples": ["你多练习，好提高汉语水平。", "我们早点出发，好赶上公共汽车。"],
+          "notes": []
+        },
+        {
+          "id": 38,
+          "hanzi": "治疗",
+          "pinyin": "zhìliáo",
+          "pos": "v.",
+          "meaning": "Điều trị, chữa trị",
+          "examples": ["我在医院接受治疗。", "这个方法可以治疗感冒。"],
+          "notes": []
+        },
+        {
+          "id": 39,
+          "hanzi": "步",
+          "pinyin": "bù",
+          "pos": "n.",
+          "meaning": "Bước; bước đi",
+          "examples": ["这是最重要的一步。", "我们完成了第一步工作。"],
+          "notes": [
+            "步行→ đi bộ",
+            "跑步→ chạy bộ",
+            "散步→ đi dạo",
+            "进步→ tiến bộ",
+            "步骤→ bước, trình tự các bước"
+          ]
+        }
+      ],
+      "passage": [
+        "外国人第一次在中国看病，可能会担心语言不通，或者觉得看病的过程和自己的国家不同。其实，这些问题都有办法解决。",
+        "有的医院有国际部，那里的医生一般会说英文，交流比较方便，但是国际部的收费比较高。如果没有特别需要，可以选择普通部，用简单的中文和医生交流。",
+        "在中国看病要先挂号，然后再去找医生。医生会问病人的情况，有时还会做一些检查，好给出合适的治疗方法。只要按照医生说的一步一步来，一般都可以顺利得到治疗。"
+      ],
+      "grammar": [
+        {
+          "title": "目的复句“......，好.......”",
+          "titleVi": "",
+          "examples": [
+            "医生有时还会做一些检查，好给出合适的治疗方法。",
+            "你们先了解一下情况，好做出决定。",
+            "我把电话号码告诉你，以后有什么事好联系我。",
+            "前一分句说明某个动作或情况，后一分句说明其目的。"
+          ],
+          "pattern": "",
+          "ruleZh": "",
+          "ruleVi": "Vế câu thứ nhất nêu hành động hoặc tình huống, còn vế thứ hai nêu mục đích của hành động đó."
+        }
+      ],
+      "grammarFill": [
+        {
+          "prompt": "我每天都给家人打电话，___。",
+          "answers": ["好让他们放心"]
+        },
+        {
+          "prompt": "你要早点儿准备好材料，___。",
+          "answers": ["好提前给我检查一下"]
+        },
+        {
+          "prompt": "我今天就把工作做完，明天___。",
+          "answers": ["好陪你出去玩"]
+        }
+      ],
+      "comprehension": [
+        {
+          "question": "关于国际部里的医生，下列哪项正确?",
+          "options": ["更专业", "是外国医生", "年龄比较大", "一般会说英文"],
+          "answer": 3
+        },
+        {
+          "question": "根据课文，在中国看病，怎么做能顺利得到治疗?",
+          "options": ["找一个翻译", "去国际部看病", "按照医生说的做", "跟中国朋友一起去"],
+          "answer": 2
+        }
+      ],
+      "readingQa": [
+        {
+          "question": "外国人第一次在中国看病，可能会担心什么问题?",
+          "answer": "外国人第一次在中国看病，可能会担心语言不通，或者觉得看病的过程和自己的国家不同。"
+        },
+        {
+          "question": "在中国的医院，看病的过程是怎样的?",
+          "answer": "在中国看病要先挂号，然后再去找医生。医生会问病人的情况，有时还会做一些检查，好给出合适的治疗方法。"
+        }
+      ],
+      "retell": ""
+    }
+  ],
+  "wordBanks": [
+    {
+      "title": "选词填空（1–5）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["地址", "咳嗽", "赶快", "护士", "严重"],
+      "items": [
+        {
+          "prompt": "咱们过去问问___，看牙应该去几楼。",
+          "answer": "护士"
+        },
+        {
+          "prompt": "我这两天有点儿___，不知道是不是感冒了。",
+          "answer": "咳嗽"
+        },
+        {
+          "prompt": "把你的___给我吧，我给你寄点儿东西。",
+          "answer": "地址"
+        },
+        {
+          "prompt": "这个问题很___，我们必须马上想办法解决。",
+          "answer": "严重"
+        },
+        {
+          "prompt": "你都发烧好几天了，___去医院检查一下吧。",
+          "answer": "赶快"
+        }
+      ]
+    },
+    {
+      "title": "选词填空（6–10）",
+      "titleVi": "Chọn từ thích hợp để điền vào chỗ trống",
+      "bank": ["光", "醒", "有效", "过程", "情况"],
+      "items": [
+        {
+          "prompt": "A:这道菜是怎么做？\nB:下次我把做菜的___拍下来发给你。",
+          "answer": "过程"
+        },
+        {
+          "prompt": "A:你今天怎么这么饿?\nB:白天太忙了，___喝了点儿水，一口饭都没吃。",
+          "answer": "光"
+        },
+        {
+          "prompt": "A:经理叫你过去，要了解一下最近的工作___。\nB:好的，我现在就去他的办公室。",
+          "answer": "情况"
+        },
+        {
+          "prompt": "A:我早上给你打电话，你怎么没接啊?\nB:昨天睡得太晚了，今天10点才___。",
+          "answer": "醒"
+        },
+        {
+          "prompt": "A:你觉得看电影学中文怎么样?\nB:我觉得这种方法很___，不但能学语言，还能了解中国文化。",
+          "answer": "有效"
+        }
+      ]
+    }
+  ],
+  "paragraphFill": {
+    "prompt": [
+      "",
+      "，最好赶快去医院看看。第一次在中国的医院看病，可以先问护士应该怎么做。一般来说，顺序是先挂号，然后去找医生看病。要是怕听不懂医生说的话，可以找个中国朋友陪你一起去医院，",
+      "。看病时，医生会先问你哪儿不舒服，然后给你做一些检查。",
+      "，医生会给出治疗的方法。按照医生说的做，",
+      "，多休息，病就会好得更快。"
+    ],
+    "options": ["按时吃药", "帮你翻译", "如果感觉身体不舒服", "检查结果出来以后"],
+    "answers": [2, 1, 3, 0]
+  },
+  "makeSentences": [
+    {
+      "word": "排队",
+      "hint": "Đặt câu với từ này",
+      "answer": "他们正在排队办入住。"
+    },
+    {
+      "word": "体温",
+      "hint": "Đặt câu với từ này",
+      "answer": "医生想看看她的体温是多少。"
+    },
+    {
+      "word": "难受",
+      "hint": "Đặt câu với từ này",
+      "answer": "爷爷生病了，非常难受。"
+    }
+  ],
+  "writing": {
+    "titleVi": "Viết (写作)",
+    "prompt": "Một người bạn Trung Quốc đang du lịch ở nước bạn. Gần đây bạn ấy bị ốm và nhắn WeChat hỏi cách đi khám tại bệnh viện. Dựa trên nội dung thảo luận ở trên, hãy viết tin nhắn trả lời bạn ấy, ít nhất 120 chữ.."
+  }
+}
