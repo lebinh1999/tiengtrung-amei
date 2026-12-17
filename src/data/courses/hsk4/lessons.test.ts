@@ -56,3 +56,10 @@ describe('dữ liệu bài học', () => {
     expect(text).not.toContain('ɑ');
   });
 });
+
+describe('id từ vựng trong cùng một bài', () => {
+  it.each(lessonSummaries.map((l) => l.id))('Bài %i: id không trùng giữa các phần', (id) => {
+    const ids = getLesson(hsk4, id)!.sections.flatMap((s) => s.vocab.map((w) => w.id));
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+});

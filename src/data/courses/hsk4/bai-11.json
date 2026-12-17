@@ -145,8 +145,8 @@
             "即使明天下大雨，我们也会按时出发。",
             "即使大家都说很难，我也要试一试。"
           ],
-          "pattern": "",
-          "ruleZh": "",
+          "pattern": "即使 A，也 B",
+          "ruleZh": "让步复句“即使……，也……”前一分句提出假设，所假设的一般都是不利或极端的情况，后一分句表明结果不会改变或受影响。",
           "ruleVi": "Câu nhượng bộ “即使……，也……”: vế trước nêu một giả thiết, thường là tình huống bất lợi hoặc cực đoan; vế sau cho biết kết quả vẫn không thay đổi hoặc không bị ảnh hưởng."
         }
       ],
@@ -364,9 +364,9 @@
             "锻炼身体很重要，就是再忙，也要坚持运动。",
             "明天开会需要这份材料，我就是今晚不睡觉，也要把它改完。"
           ],
-          "pattern": "",
-          "ruleZh": "",
-          "ruleVi": "Câu nhượng bộ“就是……，也……”: “就是” là liên từ, thường dùng trong khẩu ngữ. Vế trước nêu giả thiết cực đoan hoặc điều kiện nhượng bộ; vếsau cho biết trong điều kiện đó kết quả vẫn không đổi, hoặc vẫn giữthái độ, hành động nào đó."
+          "pattern": "就是 A，也 B",
+          "ruleZh": "让步复句“就是……，也……”中的“就是”为连词，该复句常用于口语中。前一分句提出极端的假设或让步条件，后一分句表示在上述条件下，结果仍不变，或者仍坚持某种态度、行动。",
+          "ruleVi": "Câu nhượng bộ “就是……，也……”: “就是” là liên từ, thường dùng trong khẩu ngữ. Vế trước nêu giả thiết cực đoan hoặc điều kiện nhượng bộ; vế sau cho biết trong điều kiện đó kết quả vẫn không đổi, hoặc vẫn giữ thái độ, hành động nào đó."
         }
       ],
       "grammarFill": [
@@ -544,8 +544,8 @@
             "我不是想喝茶，而是想喝水。",
             "我放学后不是直接回家，而是先去超市买笔。"
           ],
-          "pattern": "",
-          "ruleZh": "",
+          "pattern": "不是 A，而是 B",
+          "ruleZh": "并列复句“不是……，而是……”否定前者的情况，肯定后者，强调前后的区别或对立。",
           "ruleVi": "Câu song song “不是……，而是……”: phủ định tình huống ở vế trước, khẳng định vế sau, nhấn mạnh sự khác biệt hoặc đối lập."
         }
       ],
@@ -738,8 +738,8 @@
             "别着急写，就是说，别着急动笔，想好后再写。",
             "这份工作的工资是根据你工作的完成情况来发的，就是说，你完成得越多，工资越高。"
           ],
-          "pattern": "",
-          "ruleZh": "",
+          "pattern": "A，就是说，B",
+          "ruleZh": "固定短语“就是说”是对前边的内容做进一步说明，换一种解释。",
           "ruleVi": "Cụm cố định “就是说” dùng để giải thích thêm cho nội dung vừa nói, diễn đạt theo một cách khác."
         }
       ],

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { LessonView } from '@/components/lesson/lesson-view';
-import { courses, getCourse, getLesson, getLessonSummaries } from '@/data/courses';
+import { courses, getBookPages, getCourse, getLesson, getLessonSummaries } from '@/data/courses';
 
 export function generateStaticParams() {
   return courses.flatMap((c) =>
@@ -43,7 +43,11 @@ export default async function LessonPage({ params }: PageProps<'/[course]/bai/[i
         {summary.titleVi && <p className="text-muted">{summary.titleVi}</p>}
       </header>
       {lesson ? (
-        <LessonView courseId={course.id} lesson={lesson} />
+        <LessonView
+          courseId={course.id}
+          lesson={lesson}
+          bookPages={getBookPages(course, lesson.id)}
+        />
       ) : (
         <p className="border-border rounded-xl border bg-white p-6 text-center">
           Bài này đang được biên soạn. Quay lại sau nhé!

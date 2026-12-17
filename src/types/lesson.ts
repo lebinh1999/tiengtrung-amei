@@ -103,6 +103,8 @@ export interface Course {
   /** Tên bài theo thứ tự; bài chưa có dữ liệu vẫn hiện trong sidebar là "Sắp có". */
   titles: string[];
   lessons: Lesson[];
+  /** Sách scan (ảnh từng trang) để đọc trên web, nếu có. */
+  books?: Book[];
 }
 
 export interface CourseSummary {
@@ -110,4 +112,23 @@ export interface CourseSummary {
   name: string;
   description: string;
   lessons: LessonSummary[];
+}
+
+export interface BookSection {
+  label: string;
+  /** Bài tương ứng trong khóa học. */
+  lesson: number;
+  /** Trang đầu và cuối (tính từ 1). */
+  start: number;
+  end: number;
+}
+
+export interface Book {
+  /** Dùng trong URL, ví dụ "ha" cho 4 下. */
+  id: string;
+  title: string;
+  /** Thư mục ảnh trong `public/`, file tên `001.webp`, `002.webp`… */
+  imageDir: string;
+  pageCount: number;
+  sections: BookSection[];
 }

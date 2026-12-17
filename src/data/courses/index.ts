@@ -15,6 +15,15 @@ export function getLesson(course: Course, id: number): Lesson | undefined {
   return course.lessons.find((l) => l.id === id);
 }
 
+/** Các trang sách scan của một bài (nếu khóa học có sách chứa bài đó). */
+export function getBookPages(course: Course, lessonId: number) {
+  for (const book of course.books ?? []) {
+    const section = book.sections.find((s) => s.lesson === lessonId);
+    if (section) return { book, section };
+  }
+  return undefined;
+}
+
 export function getLessonSummaries(course: Course): LessonSummary[] {
   return course.titles.map((title, index) => {
     const id = index + 1;

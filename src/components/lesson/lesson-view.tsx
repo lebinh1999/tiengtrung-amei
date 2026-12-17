@@ -10,7 +10,8 @@ import { SpeakButton } from '@/components/ui/speak-button';
 import { FillBlank } from '@/components/ui/fill-blank';
 import { WordBank } from '@/components/ui/word-bank-exercise';
 import { ParagraphFill } from '@/components/ui/paragraph-fill';
-import type { Lesson, LessonSection } from '@/types/lesson';
+import { BookPages } from '@/components/book/book-reader';
+import type { Book, BookSection, Lesson, LessonSection } from '@/types/lesson';
 
 const TABS = [
   { id: 'vocab', label: 'Từ vựng' },
@@ -18,19 +19,32 @@ const TABS = [
   { id: 'grammar', label: 'Ngữ pháp' },
   { id: 'practice', label: 'Bài tập' },
 ] as const;
-type TabId = (typeof TABS)[number]['id'];
+type TabId = (typeof TABS)[number]['id'] | 'book';
 
 function SectionPicker({
   sections,
   value,
   onChange,
+  allLabel,
 }: {
   sections: LessonSection[];
+  /** Chỉ số phần đang chọn; -1 là "cả bài" (khi có `allLabel`). */
   value: number;
   onChange: (i: number) => void;
+  allLabel?: string;
 }) {
   return (
     <div role="group" aria-label="Chọn phần bài khóa" className="mb-5 flex flex-wrap gap-2">
+      {allLabel && (
+        <button
+          type="button"
+          aria-pressed={value === -1}
+          onClick={() => onChange(-1)}
+          className={value === -1 ? 'btn-primary' : 'btn-outline'}
+        >
+          {allLabel}
+        </button>
+      )}
       {sections.map((s, i) => (
         <button
           key={s.id}
@@ -58,11 +72,22 @@ function H({ children }: { children: React.ReactNode }) {
   return <h3 className="text-primary mt-8 mb-3 text-lg font-bold first:mt-0">{children}</h3>;
 }
 
-export function LessonView({ courseId, lesson }: { courseId: string; lesson: Lesson }) {
+export function LessonView({
+  courseId,
+  lesson,
+  bookPages,
+}: {
+  courseId: string;
+  lesson: Lesson;
+  bookPages?: { book: Book; section: BookSection };
+}) {
   const [tab, setTab] = useState<TabId>('vocab');
-  const [si, setSi] = useState(0);
-  const section = lesson.sections[si] ?? lesson.sections[0];
+  // -1 = xem từ vựng của cả bài (tab Từ vựng); các tab khác luôn theo từng phần bài khóa.
+  const [si, setSi] = useState(-1);
+  const section = lesson.sections[Math.max(si, 0)] ?? lesson.sections[0];
   if (!section) return null;
+  const allVocab = lesson.sections.flatMap((s) => s.vocab);
+  const vocabWords = tab === 'vocab' && si === -1 ? allVocab : section.vocab;
   const key = (name: string) => `amei:${courseId}:b${lesson.id}:${section.id}:${name}`;
 
   return (
@@ -72,7 +97,7 @@ export function LessonView({ courseId, lesson }: { courseId: string; lesson: Les
         aria-label="Nội dung bài học"
         className="border-border mb-6 flex gap-1 border-b"
       >
-        {TABS.map((t) => (
+        {[...TABS, ...(bookPages ? [{ id: 'book' as const, label: 'Sách' }] : [])].map((t) => (
           <button
             key={t.id}
             type="button"
@@ -93,18 +118,35 @@ export function LessonView({ courseId, lesson }: { courseId: string; lesson: Les
       </div>
 
       <div id="lesson-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>
-        {tab !== 'practice' && (
-          <SectionPicker sections={lesson.sections} value={si} onChange={setSi} />
+        {tab !== 'practice' && tab !== 'book' && (
+          <SectionPicker
+            sections={lesson.sections}
+            value={tab === 'vocab' ? si : Math.max(si, 0)}
+            onChange={setSi}
+            allLabel={tab === 'vocab' ? `Cả bài (${allVocab.length} từ)` : undefined}
+          />
+        )}
+
+        {tab === 'book' && bookPages && (
+          <BookPages
+            book={bookPages.book}
+            section={bookPages.section}
+            storageKey={`amei:${courseId}:b${lesson.id}:book`}
+          />
         )}
 
         {tab === 'vocab' && (
           <div>
             <H>Flashcard</H>
-            <Flashcard words={section.vocab} storageKey={key('known')} />
+            <Flashcard
+              key={si}
+              words={vocabWords}
+              storageKey={`amei:${courseId}:b${lesson.id}:known`}
+            />
             <H>Ghép từ</H>
-            <MatchGame key={section.id} words={section.vocab} />
-            <H>Danh sách từ vựng ({section.vocab.length} từ)</H>
-            <VocabList words={section.vocab} />
+            <MatchGame key={si} words={vocabWords} />
+            <H>Danh sách từ vựng ({vocabWords.length} từ)</H>
+            <VocabList words={vocabWords} />
           </div>
         )}
 

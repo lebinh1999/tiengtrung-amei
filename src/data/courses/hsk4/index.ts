@@ -1,5 +1,6 @@
 import type { Course, Lesson } from '@/types/lesson';
 import { bai01 } from './bai-01';
+import { hsk4Ha } from './books';
 import bai02Json from './bai-02.json';
 import bai03Json from './bai-03.json';
 import bai04Json from './bai-04.json';
@@ -73,4 +74,5 @@ export const hsk4: Course = {
   description: 'Giáo trình 新HSK教程4 · 20 bài',
   titles,
   lessons,
+  books: [hsk4Ha],
 };

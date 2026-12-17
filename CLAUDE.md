@@ -28,6 +28,7 @@ Trang mẫu gồm:
 - Layout (topbar, sidebar 20 bài HSK4, trang chủ) và trang `/[course]/bai/[id]` với 4 tab: Từ vựng, Bài khóa, Ngữ pháp, Bài tập. Có nút 🔊 đọc tiếng Trung bằng Web Speech API (`use-speech`). Tiến độ lưu localStorage (`use-stored-state`), không đăng nhập.
 - Dữ liệu cả 20 bài: Bài 1 viết tay trong `bai-01.ts`, Bài 2-20 sinh tự động từ PDF thành `bai-NN.json` (`src/data/courses/hsk4/`). `lessons.test.ts` kiểm tra tính hợp lệ của cả 20 bài.
 - Nguồn: `Tài Liệu HSK4-HS/HSK4 PDF/HSK4 Bài N.pdf` (nằm ngoài repo). Bài 1-10 là slide cũ (đáp án tô đỏ `#c00000`), Bài 11-20 là slide mới có nhãn trang và trang đáp án riêng. Trích bằng PyMuPDF; chữ Việt trong PDF hay mất dấu cách ("thịthực") nên đã sửa bằng script + bảng sửa tay.
+- Sách scan 新HSK教程4下 (137 trang): ảnh WebP trong `public/sach/hsk4-ha/` (`001.webp`…), mốc trang từng bài ở `src/data/courses/hsk4/books.ts` (`BookSection.lesson`). Hiện thành tab "Sách" trong Bài 11-20 (`components/book/book-reader.tsx`), không có trang sách riêng. PDF gốc ~100MB nằm ngoài repo (GitHub giới hạn 100MB).
 - Chưa làm: audio mp3 thật (thư mục `file sách. file nghe thượng` chỉ có giáo trình 4 上, chưa khớp slide), bài nối hình, đặt câu theo tranh (cần ảnh), nét bút.
 - Đáp án nghe của Bài 11 do suy ra từ bài khóa (slide không có). Phần ngữ pháp Bài 2-10 trích tự động nên có thể còn thiếu giải thích tiếng Việt.
 
